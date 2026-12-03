@@ -1,22 +1,97 @@
 {
-    "affine":  {
-                   "stars":  82050,
-                   "license":  "",
-                   "updated_at":  "2026-12-03"
-               },
-    "bruno":  {
-                  "stars":  48716,
-                  "license":  "MIT",
-                  "updated_at":  "2026-12-03"
-              },
-    "caddy":  {
-                  "stars":  79910,
-                  "license":  "Apache-2.0",
-                  "updated_at":  "2026-12-03"
-              },
-    "coolify":  {
-                    "stars":  67606,
-                    "license":  "Apache-2.0",
-                    "updated_at":  "2026-12-03"
-                }
+  "affine": {
+    "stars": 82055,
+    "license": "",
+    "updated_at": "2026-12-03"
+  },
+  "bruno": {
+    "stars": 48716,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "caddy": {
+    "stars": 79910,
+    "license": "Apache-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "coolify": {
+    "stars": 67606,
+    "license": "Apache-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "cyberchef": {
+    "stars": 36654,
+    "license": "Apache-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "devtoys": {
+    "stars": 32353,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "excalidraw": {
+    "stars": 136843,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "hoppscotch": {
+    "stars": 81035,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "it-tools": {
+    "stars": 41417,
+    "license": "GPL-3.0",
+    "updated_at": "2026-12-03"
+  },
+  "logseq": {
+    "stars": 45782,
+    "license": "AGPL-3.0",
+    "updated_at": "2026-12-03"
+  },
+  "lucide": {
+    "stars": 26250,
+    "license": "",
+    "updated_at": "2026-12-03"
+  },
+  "ollama": {
+    "stars": 189004,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "open-webui": {
+    "stars": 160145,
+    "license": "",
+    "updated_at": "2026-12-03"
+  },
+  "penpot": {
+    "stars": 63118,
+    "license": "MPL-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "plausible": {
+    "stars": 29995,
+    "license": "AGPL-3.0",
+    "updated_at": "2026-12-03"
+  },
+  "pocketbase": {
+    "stars": 61630,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  },
+  "squoosh": {
+    "stars": 26259,
+    "license": "Apache-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "supabase": {
+    "stars": 115823,
+    "license": "Apache-2.0",
+    "updated_at": "2026-12-03"
+  },
+  "umami": {
+    "stars": 40562,
+    "license": "MIT",
+    "updated_at": "2026-12-03"
+  }
 }
