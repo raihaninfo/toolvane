@@ -71,11 +71,17 @@ func TestRunBuildEndToEnd(t *testing.T) {
 		filepath.Join(outDir, "robots.txt"),
 		filepath.Join(outDir, defaultIndexNowKey+".txt"),
 		filepath.Join(outDir, "_headers"),
+		filepath.Join(outDir, "favicon.ico"),
 		filepath.Join(outDir, "static", "styles.css"),
 		filepath.Join(outDir, "static", "app.js"),
 		filepath.Join(outDir, "static", "badge.svg"),
 		filepath.Join(outDir, "static", "badge-light.svg"),
 		filepath.Join(outDir, "static", "favicon.svg"),
+		filepath.Join(outDir, "static", "favicon-48x48.png"),
+		filepath.Join(outDir, "static", "favicon-96x96.png"),
+		filepath.Join(outDir, "static", "apple-touch-icon.png"),
+		filepath.Join(outDir, "static", "icon-192.png"),
+		filepath.Join(outDir, "static", "icon-512.png"),
 		filepath.Join(outDir, "static", "og-image.png"),
 	}
 	for _, f := range expectedFiles {
@@ -134,8 +140,15 @@ func TestRunBuildEndToEnd(t *testing.T) {
 	if stats.StacksCount > 0 {
 		stackURLs = 1 + stats.StacksCount
 	}
-	if len(urlSet.URLs) != 14+stats.CategoriesCount+stats.AlternativesCount+stats.ComparisonsCount+stackURLs+stats.TagsCount+stats.ToolsCount {
+	if len(urlSet.URLs) != 14+stats.CategoriesCount+stats.IndexableAlternativesCount+stats.ComparisonsCount+stackURLs+stats.TagsCount+stats.ToolsCount {
 		t.Fatalf("unexpected sitemap URL count: got %d", len(urlSet.URLs))
+	}
+	sitemapStr := string(sitemapBytes)
+	if !strings.Contains(sitemapStr, "https://toolvane.example.com/alternatives/postman/") {
+		t.Errorf("sitemap.xml missing multi-tool alternatives/postman/")
+	}
+	if strings.Contains(sitemapStr, "https://toolvane.example.com/alternatives/airdrop/") {
+		t.Errorf("sitemap.xml should omit 1-tool thin alternatives/airdrop/")
 	}
 	for _, u := range urlSet.URLs {
 		if strings.Contains(u.Loc, `\`) {
@@ -226,10 +239,18 @@ func TestRunBuildEndToEnd(t *testing.T) {
 		t.Fatalf("read alternatives/postman/index.html: %v", err)
 	}
 	altHTML := string(altHTMLBytes)
-	for _, want := range []string{`"BreadcrumbList"`, `"CollectionPage"`, `Bruno`, `Hoppscotch`} {
+	for _, want := range []string{`"BreadcrumbList"`, `"CollectionPage"`, `Bruno`, `Hoppscotch`, `name="robots" content="index, follow`} {
 		if !strings.Contains(altHTML, want) {
 			t.Errorf("alternatives page missing %q", want)
 		}
+	}
+
+	thinAltBytes, err := os.ReadFile(filepath.Join(outDir, "alternatives", "airdrop", "index.html"))
+	if err != nil {
+		t.Fatalf("read alternatives/airdrop/index.html: %v", err)
+	}
+	if !strings.Contains(string(thinAltBytes), `<meta name="robots" content="noindex, follow">`) {
+		t.Errorf("thin 1-tool alternatives page missing noindex, follow directive")
 	}
 
 	// Verify GitHub stars on bruno tool page dynamically from data/github-stats.json
@@ -358,8 +379,11 @@ func TestRunBuildEndToEnd(t *testing.T) {
 	if err != nil {
 		t.Fatalf("read manifest.webmanifest: %v", err)
 	}
-	if !strings.Contains(string(manifestBytes), "/static/favicon.svg") {
-		t.Errorf("manifest.webmanifest missing /static/favicon.svg icon")
+	manifestStr := string(manifestBytes)
+	for _, wantIcon := range []string{"/static/favicon.svg", "/static/icon-192.png", "/static/icon-512.png"} {
+		if !strings.Contains(manifestStr, wantIcon) {
+			t.Errorf("manifest.webmanifest missing %q icon", wantIcon)
+		}
 	}
 }
 

@@ -67,7 +67,7 @@
           </span>
 
           {{if .Logo}}
-          <img src="{{.Logo}}" alt="{{.Name}} logo" class="h-11 w-11 shrink-0 rounded-xl border border-slate-200 bg-white object-contain p-1 dark:border-slate-700 dark:bg-slate-800" loading="lazy" referrerpolicy="no-referrer" decoding="async" onerror="this.classList.add('hidden');if(this.nextElementSibling)this.nextElementSibling.classList.remove('hidden')">
+          <img src="{{.Logo}}" alt="{{.Name}} logo" width="44" height="44" class="h-11 w-11 shrink-0 rounded-xl border border-slate-200 bg-white object-contain p-1 dark:border-slate-700 dark:bg-slate-800" loading="lazy" referrerpolicy="no-referrer" decoding="async" onerror="this.classList.add('hidden');if(this.nextElementSibling)this.nextElementSibling.classList.remove('hidden')">
           <div class="hidden flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br {{.AvatarGradient}} text-xs font-extrabold text-white shadow-sm">
             {{.Initials}}
           </div>

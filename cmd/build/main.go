@@ -24,8 +24,9 @@ import (
 )
 
 const (
-	toolsPerPage       = 18
-	defaultIndexNowKey = "d14b7ea84424455a8f006e42eb6e6dec"
+	toolsPerPage                 = 18
+	defaultIndexNowKey           = "d14b7ea84424455a8f006e42eb6e6dec"
+	minIndexableAlternativeTools = 2
 )
 
 var (
@@ -556,14 +557,15 @@ type pageTemplates struct {
 }
 
 type buildStats struct {
-	ToolsCount        int
-	FeaturedCount     int
-	CategoriesCount   int
-	AlternativesCount int
-	ComparisonsCount  int
-	StacksCount       int
-	TagsCount         int
-	Elapsed           time.Duration
+	ToolsCount                 int
+	FeaturedCount              int
+	CategoriesCount            int
+	AlternativesCount          int
+	IndexableAlternativesCount int
+	ComparisonsCount           int
+	StacksCount                int
+	TagsCount                  int
+	Elapsed                    time.Duration
 }
 
 func main() {
@@ -664,6 +666,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 	stats.FeaturedCount = len(featuredTools)
 	stats.CategoriesCount = len(categories)
 	stats.AlternativesCount = len(alternatives)
+	for _, alt := range alternatives {
+		if alt.Count >= minIndexableAlternativeTools {
+			stats.IndexableAlternativesCount++
+		}
+	}
 	stats.ComparisonsCount = len(comparisons)
 	stats.StacksCount = len(stacks)
 	stats.TagsCount = len(tags)
@@ -684,6 +691,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 
 	if err := copyStaticAssets(cfg.StaticDir, filepath.Join(cfg.OutDir, "static")); err != nil {
 		return stats, err
+	}
+	if icoData, err := os.ReadFile(filepath.Join(cfg.StaticDir, "favicon.ico")); err == nil {
+		if err := os.WriteFile(filepath.Join(cfg.OutDir, "favicon.ico"), icoData, 0644); err != nil {
+			return stats, fmt.Errorf("write root favicon.ico: %w", err)
+		}
 	}
 
 	site := SiteConfig{
@@ -720,14 +732,17 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 		pageTools := tools[startIdx:endIdx]
 		pagination := buildPagination(len(tools), toolsPerPage, page)
 
-		pageTitle := "ToolVane — Curated Directory of Free & Open-Source Developer Tools"
+		pageTitle := "ToolVane — Free & Open-Source Developer Tools Directory"
 		pageDesc := site.Description
 		var pageFeatured []Tool
 		outPath := filepath.Join(cfg.OutDir, "index.html")
 		if page == 1 {
 			pageFeatured = featuredTools
 		} else {
-			pageTitle = fmt.Sprintf("ToolVane — Developer Tools Directory (Page %d of %d)", page, totalPages)
+			pageTitle = fitTitle(
+				fmt.Sprintf("ToolVane — Developer Tools Directory (Page %d of %d)", page, totalPages),
+				fmt.Sprintf("Developer Tools Directory (Page %d of %d) | ToolVane", page, totalPages),
+			)
 			pageDesc = fmt.Sprintf("Browse page %d of %d in the ToolVane directory of curated free and open-source developer tools.", page, totalPages)
 			outPath = filepath.Join(cfg.OutDir, "page", fmt.Sprintf("%d", page), "index.html")
 		}
@@ -799,8 +814,12 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 		toolData := ToolPageData{
 			Site: site,
 			Meta: PageMeta{
-				Title:        fmt.Sprintf("%s — %s %s Tool | ToolVane", tool.Name, tool.Pricing, tool.Category),
-				Description:  tool.Tagline,
+				Title: fitTitle(
+					fmt.Sprintf("%s — %s %s Tool | ToolVane", tool.Name, tool.Pricing, tool.Category),
+					fmt.Sprintf("%s — %s Tool | ToolVane", tool.Name, tool.Pricing),
+					fmt.Sprintf("%s | ToolVane", tool.Name),
+				),
+				Description:  fitToolMetaDesc(tool),
 				CanonicalURL: tool.CanonicalURL,
 				OGType:       "article",
 				OGImage:      ogImageURL,
@@ -831,7 +850,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 		catData := CategoryPageData{
 			Site: site,
 			Meta: PageMeta{
-				Title:        fmt.Sprintf("Best %s Tools (%d Curated Picks) | ToolVane", cat.Name, cat.Count),
+				Title: fitTitle(
+					fmt.Sprintf("Best %s Tools (%d Curated Picks) | ToolVane", cat.Name, cat.Count),
+					fmt.Sprintf("Best %s Tools (%d Picks) | ToolVane", cat.Name, cat.Count),
+					fmt.Sprintf("Best %s Tools | ToolVane", cat.Name),
+				),
 				Description:  cat.Description,
 				CanonicalURL: cat.CanonicalURL,
 				OGType:       "website",
@@ -857,16 +880,26 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			return stats, fmt.Errorf("build JSON-LD for alternative %s: %w", alt.Slug, err)
 		}
 
+		altUnit := pluralize(alt.Count, "Tool", "Tools")
+		altRobots := defaultRobots
+		if alt.Count < minIndexableAlternativeTools {
+			altRobots = "noindex, follow"
+		}
 		altData := AlternativePageData{
 			Site: site,
 			Meta: PageMeta{
-				Title:        fmt.Sprintf("Best Free & Open-Source %s Alternatives (%d Tools) | ToolVane", alt.Name, alt.Count),
+				Title: fitTitle(
+					fmt.Sprintf("Best %s Alternatives (%d Free %s) | ToolVane", alt.Name, alt.Count, altUnit),
+					fmt.Sprintf("Best %s Alternatives (%d %s) | ToolVane", alt.Name, alt.Count, altUnit),
+					fmt.Sprintf("%s Alternatives (%d %s) | ToolVane", alt.Name, alt.Count, altUnit),
+					fmt.Sprintf("%s Alternatives | ToolVane", alt.Name),
+				),
 				Description:  alt.Description,
 				CanonicalURL: alt.CanonicalURL,
 				OGType:       "website",
 				OGImage:      ogImageURL,
 				OGImageAlt:   fmt.Sprintf("Best %s Alternatives on ToolVane", alt.Name),
-				Robots:       defaultRobots,
+				Robots:       altRobots,
 			},
 			JSONLD:       altJSONLD,
 			Alternative:  alt,
@@ -890,7 +923,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 		cmpData := ComparePageData{
 			Site: site,
 			Meta: PageMeta{
-				Title:        fmt.Sprintf("%s vs %s — Free & Open-Source Comparison | ToolVane", cmp.ToolA.Name, cmp.ToolB.Name),
+				Title: fitTitle(
+					fmt.Sprintf("%s vs %s — Tool Comparison | ToolVane", cmp.ToolA.Name, cmp.ToolB.Name),
+					fmt.Sprintf("%s vs %s Comparison | ToolVane", cmp.ToolA.Name, cmp.ToolB.Name),
+					fmt.Sprintf("%s vs %s | ToolVane", cmp.ToolA.Name, cmp.ToolB.Name),
+				),
 				Description:  cmp.Description,
 				CanonicalURL: cmp.CanonicalURL,
 				OGType:       "article",
@@ -944,8 +981,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			stackData := StackPageData{
 				Site: site,
 				Meta: PageMeta{
-					Title:        fmt.Sprintf("%s (%d Tools) | ToolVane", s.Name, s.Count),
-					Description:  s.Description,
+					Title: fitTitle(
+						fmt.Sprintf("%s (%d Tools) | ToolVane", s.Name, s.Count),
+						fmt.Sprintf("%s | ToolVane", s.Name),
+					),
+					Description: s.Description,
 					CanonicalURL: s.CanonicalURL,
 					OGType:       "website",
 					OGImage:      ogImageURL,
@@ -975,8 +1015,12 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 		tagData := TagPageData{
 			Site: site,
 			Meta: PageMeta{
-				Title:        fmt.Sprintf("Best #%s Tools (%d Curated Picks) | ToolVane", tg.Name, tg.Count),
-				Description:  tg.Description,
+				Title: fitTitle(
+					fmt.Sprintf("Best #%s Tools (%d Curated Picks) | ToolVane", tg.Name, tg.Count),
+					fmt.Sprintf("Best #%s Tools (%d Picks) | ToolVane", tg.Name, tg.Count),
+					fmt.Sprintf("#%s Tools | ToolVane", tg.Name),
+				),
+				Description: tg.Description,
 				CanonicalURL: tg.CanonicalURL,
 				OGType:       "website",
 				OGImage:      ogImageURL,
@@ -1002,8 +1046,12 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 	changelogData := ChangelogPageData{
 		Site: site,
 		Meta: PageMeta{
-			Title:        fmt.Sprintf("Changelog — New Tools Timeline (%d Listed) | ToolVane", len(tools)),
-			Description:  "Chronological timeline of all developer, AI, DevOps, design, and productivity tools added to ToolVane.",
+			Title: fitTitle(
+				fmt.Sprintf("Changelog — New Tools Timeline (%d Listed) | ToolVane", len(tools)),
+				fmt.Sprintf("Changelog — New Tools (%d Listed) | ToolVane", len(tools)),
+				"Changelog — New Tools Timeline | ToolVane",
+			),
+			Description: "Chronological timeline of all developer, AI, DevOps, design, and productivity tools added to ToolVane.",
 			CanonicalURL: site.BaseURL + "/changelog/",
 			OGType:       "website",
 			OGImage:      ogImageURL,
@@ -1050,8 +1098,12 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 	if err := renderPage(tmpls.AlternativesIndex, filepath.Join(cfg.OutDir, "alternatives", "index.html"), AlternativesIndexPageData{
 		Site: site,
 		Meta: PageMeta{
-			Title:        fmt.Sprintf("Open-Source & Free Alternatives Directory (%d Guides) | ToolVane", len(alternatives)),
-			Description:  "Browse free, open-source, and self-hosted alternatives to commercial developer, design, AI, and productivity software.",
+			Title: fitTitle(
+				fmt.Sprintf("Free & Open-Source Alternatives (%d Guides) | ToolVane", len(alternatives)),
+				fmt.Sprintf("Open-Source Alternatives (%d Guides) | ToolVane", len(alternatives)),
+				"Open-Source Alternatives Directory | ToolVane",
+			),
+			Description: "Browse free, open-source, and self-hosted alternatives to commercial developer, design, AI, and productivity software.",
 			CanonicalURL: site.BaseURL + "/alternatives/",
 			OGType:       "website",
 			OGImage:      ogImageURL,
@@ -1072,8 +1124,11 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 	if err := renderPage(tmpls.CompareIndex, filepath.Join(cfg.OutDir, "compare", "index.html"), CompareIndexPageData{
 		Site: site,
 		Meta: PageMeta{
-			Title:        fmt.Sprintf("Compare Tools Side-by-Side (%d Pre-Built + Interactive Picker) | ToolVane", len(comparisons)),
-			Description:  "Compare any two curated developer, AI, DevOps, or design tools side-by-side by pricing, license, GitHub stars, and repo health.",
+			Title: fitTitle(
+				fmt.Sprintf("Compare Developer Tools (%d Guides) | ToolVane", len(comparisons)),
+				"Compare Developer Tools Side-by-Side | ToolVane",
+			),
+			Description: "Compare any two curated developer, AI, DevOps, or design tools side-by-side by pricing, license, GitHub stars, and repo health.",
 			CanonicalURL: site.BaseURL + "/compare/",
 			OGType:       "website",
 			OGImage:      ogImageURL,
@@ -1136,7 +1191,7 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			breadcrumb:  "Open Source",
 			badge:       fmt.Sprintf("%d Open-Source Projects", len(openSourceTools)),
 			heading:     "Best Open-Source Developer & Privacy Tools",
-			title:       fmt.Sprintf("Best Open-Source Developer & Self-Hosted Tools (%d Listed) | ToolVane", len(openSourceTools)),
+			title:       fitTitle(fmt.Sprintf("Best Open-Source Developer Tools (%d) | ToolVane", len(openSourceTools)), "Best Open-Source Developer Tools | ToolVane"),
 			description: "Curated open-source developer tools, DevOps platforms, AI utilities, and privacy software with transparent GitHub/GitLab repositories.",
 			items:       openSourceTools,
 		},
@@ -1145,7 +1200,7 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			breadcrumb:  "Free Tools",
 			badge:       fmt.Sprintf("%d Free & Open-Source Picks", len(freeTools)),
 			heading:     "Best Free & Zero-Cost Tools",
-			title:       fmt.Sprintf("Best Free & Zero-Cost Developer Tools (%d Listed) | ToolVane", len(freeTools)),
+			title:       fitTitle(fmt.Sprintf("Best Free & Zero-Cost Dev Tools (%d) | ToolVane", len(freeTools)), "Best Free Developer Tools | ToolVane"),
 			description: "Zero-cost web utilities, open-source software, and developer tools you can use without paid subscriptions.",
 			items:       freeTools,
 		},
@@ -1256,7 +1311,7 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			slug:        "privacy",
 			schemaType:  "WebPage",
 			breadcrumb:  "Privacy Policy",
-			title:       "Privacy Policy | ToolVane",
+			title:       "Privacy Policy — Static Zero-Account Directory | ToolVane",
 			description: "How ToolVane handles zero-account static browsing, local browser storage preferences, and infrastructure privacy.",
 		},
 		{
@@ -1264,7 +1319,7 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 			slug:        "terms",
 			schemaType:  "WebPage",
 			breadcrumb:  "Terms of Use",
-			title:       "Terms of Use | ToolVane",
+			title:       "Terms of Use & Open-Source Guidelines | ToolVane",
 			description: "Terms, MIT open-source license scope, submission rules, and trademark guidelines for using ToolVane.",
 		},
 		{
@@ -1326,7 +1381,10 @@ func runBuild(cfg buildConfig) (buildStats, error) {
 	if err := renderPage(tmpls.Top, filepath.Join(cfg.OutDir, "top", "index.html"), TopPageData{
 		Site: site,
 		Meta: PageMeta{
-			Title:        fmt.Sprintf("Top Open-Source Tools Leaderboard (%d Ranked by Stars) | ToolVane", len(topEntries)),
+			Title: fitTitle(
+				fmt.Sprintf("Top Open-Source Tools by GitHub Stars (%d) | ToolVane", len(topEntries)),
+				"Top Open-Source Tools by GitHub Stars | ToolVane",
+			),
 			Description:  topDesc,
 			CanonicalURL: site.BaseURL + "/top/",
 			OGType:       "website",
@@ -1396,6 +1454,9 @@ func runBuild(cfg buildConfig) (buildStats, error) {
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 /static/*
+  Cache-Control: public, max-age=86400
+
+/favicon.ico
   Cache-Control: public, max-age=86400
 
 /search-index.json
@@ -2069,11 +2130,15 @@ func buildIndexJSONLD(site SiteConfig, tools []Tool) (template.HTML, error) {
 		"@context": "https://schema.org",
 		"@graph": []map[string]any{
 			{
-				"@type":       "WebSite",
-				"@id":         site.BaseURL + "/#website",
-				"name":        site.Name,
-				"description": site.Description,
-				"url":         site.BaseURL + "/",
+				"@type":         "WebSite",
+				"@id":           site.BaseURL + "/#website",
+				"name":          site.Name,
+				"alternateName": "vane.toolsaid.com",
+				"description":   site.Description,
+				"url":           site.BaseURL + "/",
+				"publisher": map[string]any{
+					"@id": site.BaseURL + "/#organization",
+				},
 				"potentialAction": map[string]any{
 					"@type":       "SearchAction",
 					"target":      site.BaseURL + "/?q={search_term_string}",
@@ -2081,11 +2146,16 @@ func buildIndexJSONLD(site SiteConfig, tools []Tool) (template.HTML, error) {
 				},
 			},
 			{
-				"@type":  "Organization",
-				"@id":    site.BaseURL + "/#organization",
-				"name":   site.Name,
-				"url":    site.BaseURL + "/",
-				"logo":   site.BaseURL + "/static/og-image.png",
+				"@type": "Organization",
+				"@id":   site.BaseURL + "/#organization",
+				"name":  site.Name,
+				"url":   site.BaseURL + "/",
+				"logo": map[string]any{
+					"@type":  "ImageObject",
+					"url":    site.BaseURL + "/static/icon-512.png",
+					"width":  512,
+					"height": 512,
+				},
 				"sameAs": []string{site.RepoURL},
 			},
 			{
@@ -2226,7 +2296,11 @@ func buildAlternativeGroups(tools []Tool, baseURL string) ([]AlternativeGroup, e
 
 	groups := make([]AlternativeGroup, 0, len(altMap))
 	for _, g := range altMap {
-		g.Description = fmt.Sprintf("Compare %d curated free and open-source %s alternatives on ToolVane—privacy-first tools vetted via GitHub PRs.", g.Count, g.Name)
+		if g.Count == 1 {
+			g.Description = trimMetaDesc(fmt.Sprintf("Explore 1 curated free and open-source %s alternative on ToolVane—vetted via GitHub PRs with pricing and features.", g.Name), 158)
+		} else {
+			g.Description = trimMetaDesc(fmt.Sprintf("Compare %d curated free and open-source %s alternatives on ToolVane—privacy-first tools vetted via GitHub PRs.", g.Count, g.Name), 158)
+		}
 		groups = append(groups, *g)
 	}
 
@@ -2306,10 +2380,31 @@ func buildComparisons(alternatives []AlternativeGroup, tools []Tool, baseURL str
 	for _, cmp := range pairMap {
 		sort.Strings(cmp.SharedAlternatives)
 		sharedLabel := strings.Join(cmp.SharedAlternatives, ", ")
-		cmp.Description = fmt.Sprintf(
+		fullDesc := fmt.Sprintf(
 			"Compare %s vs %s side-by-side (%s alternatives): pricing, open-source status, GitHub stars, license, and key features on ToolVane.",
 			cmp.ToolA.Name, cmp.ToolB.Name, sharedLabel,
 		)
+		if utf8.RuneCountInString(fullDesc) <= 158 {
+			cmp.Description = fullDesc
+		} else if len(cmp.SharedAlternatives) > 0 {
+			oneAltDesc := fmt.Sprintf(
+				"Compare %s vs %s side-by-side (%s alternative): pricing, open-source status, GitHub stars, license, and key features on ToolVane.",
+				cmp.ToolA.Name, cmp.ToolB.Name, cmp.SharedAlternatives[0],
+			)
+			if utf8.RuneCountInString(oneAltDesc) <= 158 {
+				cmp.Description = oneAltDesc
+			} else {
+				cmp.Description = trimMetaDesc(fmt.Sprintf(
+					"Compare %s vs %s side-by-side: pricing, open-source license, GitHub stars, and key features on ToolVane.",
+					cmp.ToolA.Name, cmp.ToolB.Name,
+				), 158)
+			}
+		} else {
+			cmp.Description = trimMetaDesc(fmt.Sprintf(
+				"Compare %s vs %s side-by-side: pricing, open-source license, GitHub stars, and key features on ToolVane.",
+				cmp.ToolA.Name, cmp.ToolB.Name,
+			), 158)
+		}
 		comparisons = append(comparisons, *cmp)
 	}
 
@@ -2653,6 +2748,132 @@ func buildCategoryJSONLD(site SiteConfig, cat Category) (template.HTML, error) {
 	return buildJSONLDScript(graph)
 }
 
+func pluralize(n int, singular, plural string) string {
+	if n == 1 {
+		return singular
+	}
+	return plural
+}
+
+func fitTitle(candidates ...string) string {
+	const maxLen = 60
+	const brandSuffix = " | ToolVane"
+	for _, c := range candidates {
+		if utf8.RuneCountInString(c) <= maxLen {
+			return c
+		}
+	}
+	if len(candidates) == 0 {
+		return "ToolVane"
+	}
+	last := candidates[len(candidates)-1]
+	hasSuffix := strings.HasSuffix(last, brandSuffix)
+	if hasSuffix {
+		base := strings.TrimSuffix(last, brandSuffix)
+		limit := maxLen - utf8.RuneCountInString(brandSuffix)
+		if limit > 0 {
+			trimmed := trimWordBoundary(base, limit)
+			if trimmed != "" {
+				return trimmed + brandSuffix
+			}
+		}
+	}
+	return trimWordBoundary(last, maxLen)
+}
+
+func trimWordBoundary(s string, max int) string {
+	s = strings.TrimSpace(s)
+	runes := []rune(s)
+	if len(runes) <= max {
+		return s
+	}
+	if max <= 1 {
+		return string(runes[:max])
+	}
+	cut := string(runes[:max])
+	if idx := strings.LastIndexAny(cut, " -/"); idx > max/2 {
+		cut = strings.TrimRight(cut[:idx], " -/,:")
+	}
+	return strings.TrimSpace(cut)
+}
+
+func trimMetaDesc(s string, max int) string {
+	s = strings.TrimSpace(s)
+	runes := []rune(s)
+	if len(runes) <= max {
+		return s
+	}
+	trimmed := trimWordBoundary(s, max-1)
+	trimmed = strings.TrimRight(trimmed, ".,;:- ")
+	return trimmed + "…"
+}
+
+func fitToolMetaDesc(tool Tool) string {
+	tagline := strings.TrimSpace(tool.Tagline)
+	n := utf8.RuneCountInString(tagline)
+	if n >= 70 && n <= 160 {
+		return tagline
+	}
+	if n < 70 {
+		expanded := fmt.Sprintf("%s Discover %s (%s) on ToolVane.", tagline, tool.Name, tool.Pricing)
+		if utf8.RuneCountInString(expanded) < 70 {
+			expanded = fmt.Sprintf("%s Explore %s (%s %s tool) on ToolVane.", tagline, tool.Name, tool.Pricing, tool.Category)
+		}
+		return trimMetaDesc(expanded, 158)
+	}
+	return trimMetaDesc(tagline, 158)
+}
+
+func schemaApplicationCategory(category string) string {
+	switch category {
+	case "Developer Tools", "DevOps", "AI & ML":
+		return "DeveloperApplication"
+	case "Design":
+		return "DesignApplication"
+	case "Security & Privacy":
+		return "SecurityApplication"
+	case "Analytics", "Productivity":
+		return "BusinessApplication"
+	case "Education":
+		return "EducationalApplication"
+	default:
+		return "UtilitiesApplication"
+	}
+}
+
+func schemaOperatingSystem(tool Tool) string {
+	haystack := strings.ToLower(strings.Join([]string{
+		tool.Tagline,
+		tool.Description,
+		strings.Join(tool.Tags, " "),
+	}, " "))
+
+	localSignals := []string{"cli", "terminal", "desktop", "self-hosted", "docker", "kubernetes", "linux", "macos", "windows", "editor", "ide", "3d", "native"}
+	webSignals := []string{"web", "browser", "saas", "online", "cloud"}
+
+	hasLocal := false
+	for _, kw := range localSignals {
+		if strings.Contains(haystack, kw) {
+			hasLocal = true
+			break
+		}
+	}
+	hasWeb := false
+	for _, kw := range webSignals {
+		if strings.Contains(haystack, kw) {
+			hasWeb = true
+			break
+		}
+	}
+	if hasLocal && hasWeb {
+		return "Web, Windows, macOS, Linux"
+	}
+	if hasLocal {
+		return "Windows, macOS, Linux"
+	}
+	return "Web"
+}
+
 func buildToolJSONLD(site SiteConfig, tool Tool) (template.HTML, error) {
 	app := map[string]any{
 		"@type":               "SoftwareApplication",
@@ -2660,8 +2881,8 @@ func buildToolJSONLD(site SiteConfig, tool Tool) (template.HTML, error) {
 		"name":                tool.Name,
 		"description":         tool.Description,
 		"url":                 tool.CanonicalURL,
-		"applicationCategory": tool.Category,
-		"operatingSystem":     "Web",
+		"applicationCategory": schemaApplicationCategory(tool.Category),
+		"operatingSystem":     schemaOperatingSystem(tool),
 		"datePublished":       tool.SubmittedAt,
 		"sameAs":              tool.URL,
 		"keywords":            strings.Join(tool.Tags, ", "),
@@ -2685,7 +2906,7 @@ func buildToolJSONLD(site SiteConfig, tool Tool) (template.HTML, error) {
 
 	freeAnswer := fmt.Sprintf("%s uses a %s pricing model and can be accessed at %s.", tool.Name, tool.Pricing, tool.Domain)
 	if tool.Pricing == "Free" || tool.Pricing == "Open Source" {
-		freeAnswer = fmt.Sprintf("Yes, %s is %s to use online at %s.", tool.Name, strings.ToLower(tool.Pricing), tool.Domain)
+		freeAnswer = fmt.Sprintf("Yes, %s is %s and available at %s.", tool.Name, strings.ToLower(tool.Pricing), tool.Domain)
 	}
 	ossAnswer := fmt.Sprintf("%s is currently not listed with a public open-source repository.", tool.Name)
 	if tool.OpenSource && tool.RepoURL != "" {
@@ -2805,7 +3026,7 @@ func buildTagGroups(tools []Tool, baseURL string, minCount int) []TagGroup {
 			continue
 		}
 		qualifying[grp.Slug] = true
-		grp.Description = fmt.Sprintf("Browse %d curated free and open-source #%s tools on ToolVane.", grp.Count, grp.Name)
+		grp.Description = trimMetaDesc(fmt.Sprintf("Explore %d curated free and open-source #%s tools on ToolVane—compare pricing, GitHub stars, licenses, and self-hosted options.", grp.Count, grp.Name), 158)
 		groups = append(groups, *grp)
 	}
 
@@ -3447,6 +3668,9 @@ func writeSitemap(outPath, baseURL string, tools []Tool, categories []Category, 
 	}
 
 	for _, alt := range alternatives {
+		if alt.Count < minIndexableAlternativeTools {
+			continue
+		}
 		altLastMod := latestDate
 		if len(alt.Tools) > 0 {
 			altLastMod = alt.Tools[0].SubmittedAt
@@ -3609,6 +3833,18 @@ func writeManifest(outPath string, site SiteConfig) error {
 				"src":     "/static/favicon.svg",
 				"sizes":   "any",
 				"type":    "image/svg+xml",
+				"purpose": "any maskable",
+			},
+			{
+				"src":     "/static/icon-192.png",
+				"sizes":   "192x192",
+				"type":    "image/png",
+				"purpose": "any",
+			},
+			{
+				"src":     "/static/icon-512.png",
+				"sizes":   "512x512",
+				"type":    "image/png",
 				"purpose": "any maskable",
 			},
 		},
