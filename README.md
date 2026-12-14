@@ -81,16 +81,16 @@ Want to list your tool? Use the interactive generator at [vane.toolsaid.com/subm
 
 <!-- TOOLVANE:CATALOG:START -->
 
-**109 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
+**115 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
 
 Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tools](https://vane.toolsaid.com/free/) · [Stacks](https://vane.toolsaid.com/stacks/) · [Alternatives](https://vane.toolsaid.com/alternatives/) · [Compare](https://vane.toolsaid.com/compare/) · [Tags](https://vane.toolsaid.com/tags/) · [Changelog](https://vane.toolsaid.com/changelog/) · [Submit a Tool](https://vane.toolsaid.com/submit/)
 
 ### Contents
 
-- [AI & ML (13)](#ai-ml)
+- [AI & ML (14)](#ai-ml)
 - [Analytics (9)](#analytics)
-- [Design (14)](#design)
-- [Developer Tools (29)](#developer-tools)
+- [Design (15)](#design)
+- [Developer Tools (33)](#developer-tools)
 - [DevOps (14)](#devops)
 - [Education (1)](#education)
 - [Productivity (16)](#productivity)
@@ -103,17 +103,18 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 | --- | --- | --- | --- |
 | [Aider](https://aider.chat) ([details](https://vane.toolsaid.com/tool/aider/)) | Open Source | ★ 50.5k · Apache-2.0 | Terminal AI pair programmer that edits local Git repositories and commits clean diffs. |
 | [AnythingLLM](https://anythingllm.com) ([details](https://vane.toolsaid.com/tool/anythingllm/)) | Open Source | ★ 69.2k · MIT | All-in-one desktop and self-hosted AI workspace for private RAG document chat and agents. |
+| [ArtiGram](https://artigram.cafeboon.com) ([details](https://vane.toolsaid.com/tool/artigram/)) | Free | — | A place to share the small apps, games and tools you made with AI, try what others made and remix it. |
 | [ComfyUI](https://www.comfy.org) ([details](https://vane.toolsaid.com/tool/comfyui/)) | Open Source | ★ 151k · GPL-3.0 | Powerful node-based workflow engine for local Stable Diffusion, Flux, and video AI models. |
 | [Continue](https://www.continue.dev) ([details](https://vane.toolsaid.com/tool/continue/)) | Open Source | ★ 36.7k · Apache-2.0 | Open-source AI code assistant for VS Code and JetBrains supporting any LLM. |
 | [Dify](https://dify.ai) ([details](https://vane.toolsaid.com/tool/dify/)) | Freemium | ★ 163k · OSS | Open-source LLM app development platform with visual AI workflows and RAG pipelines. |
 | [Flowise](https://flowiseai.com) ([details](https://vane.toolsaid.com/tool/flowise/)) | Open Source | ★ 55.6k · OSS | Visual drag-and-drop builder for LLM agents, RAG chatbots, and AI API workflows. |
-| [Jan](https://jan.ai) ([details](https://vane.toolsaid.com/tool/jan/)) | Open Source | ★ 46.6k · OSS | Open-source ChatGPT alternative that runs 100% offline on your computer. |
-| [Langfuse](https://langfuse.com) ([details](https://vane.toolsaid.com/tool/langfuse/)) | Open Source | ★ 38.5k · OSS | Open-source LLM engineering platform for prompt versioning, tracing, and evals. |
+| [Jan](https://jan.ai) ([details](https://vane.toolsaid.com/tool/jan/)) | Open Source | ★ 46.7k · OSS | Open-source ChatGPT alternative that runs 100% offline on your computer. |
+| [Langfuse](https://langfuse.com) ([details](https://vane.toolsaid.com/tool/langfuse/)) | Open Source | ★ 38.6k · OSS | Open-source LLM engineering platform for prompt versioning, tracing, and evals. |
 | [LM Studio](https://lmstudio.ai) ([details](https://vane.toolsaid.com/tool/lm-studio/)) | Free | — | Discover, download, and run local LLMs on your desktop with a clean offline GUI. |
 | [Ollama](https://ollama.com) ([details](https://vane.toolsaid.com/tool/ollama/)) | Open Source | ★ 190k · MIT | Run open-weight large language models locally on macOS, Linux, and Windows via CLI. |
 | [Open WebUI](https://openwebui.com) ([details](https://vane.toolsaid.com/tool/open-webui/)) | Open Source | ★ 161k · OSS | Extensible, self-hosted AI chat interface supporting Ollama and OpenAI-compatible APIs. |
 | [Transformer.gg](https://transformer.gg) ([details](https://vane.toolsaid.com/tool/transformer-gg/)) | Freemium | MIT | AI-powered creator marketplace and MCP server for buying sponsored posts on X, YouTube, TikTok, Instagram, and LinkedIn. |
-| [vLLM](https://docs.vllm.ai) ([details](https://vane.toolsaid.com/tool/vllm/)) | Open Source | ★ 98.8k · Apache-2.0 | High-throughput, memory-efficient inference engine for serving open-weight LLMs. |
+| [vLLM](https://docs.vllm.ai) ([details](https://vane.toolsaid.com/tool/vllm/)) | Open Source | ★ 98.9k · Apache-2.0 | High-throughput, memory-efficient inference engine for serving open-weight LLMs. |
 
 ### Analytics
 
@@ -124,7 +125,7 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 | [Matomo](https://matomo.org) ([details](https://vane.toolsaid.com/tool/matomo/)) | Open Source | ★ 22.1k · GPL-3.0 | Privacy-focused open-source web analytics platform with 100% data ownership. |
 | [Metabase](https://www.metabase.com) ([details](https://vane.toolsaid.com/tool/metabase/)) | Open Source | ★ 50.9k · OSS | Open-source business intelligence and self-hosted SQL dashboard builder for teams. |
 | [Plausible Analytics](https://plausible.io) ([details](https://vane.toolsaid.com/tool/plausible/)) | Freemium | ★ 30.1k · AGPL-3.0 | Lightweight, cookie-free open-source web analytics with a <1KB tracking script. |
-| [PostHog](https://posthog.com) ([details](https://vane.toolsaid.com/tool/posthog/)) | Freemium | ★ 41.5k · OSS | Open-source product analytics, session replay, feature flags, and A/B testing suite. |
+| [PostHog](https://posthog.com) ([details](https://vane.toolsaid.com/tool/posthog/)) | Freemium | ★ 41.6k · OSS | Open-source product analytics, session replay, feature flags, and A/B testing suite. |
 | [SEOTyde](https://toolsaid.com/extensions/seotyde) ([details](https://vane.toolsaid.com/tool/seotyde/)) | Free | Verified | Instant on-page SEO audit for Chrome & Firefox — 100% local. |
 | [ToolsAid SEO Checker](https://toolsaid.com/seo-checker) ([details](https://vane.toolsaid.com/tool/toolsaid-seo-checker/)) | Free | — | Instant on-page SEO audit for title tags, meta descriptions, headings, Open Graph, and schema. |
 | [Umami](https://umami.is) ([details](https://vane.toolsaid.com/tool/umami/)) | Open Source | ★ 40.8k · MIT | Simple, fast, privacy-focused open-source web analytics alternative to Google Analytics. |
@@ -133,28 +134,30 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 
 | Tool | Pricing | Highlights | Summary |
 | --- | --- | --- | --- |
-| [Blender](https://www.blender.org) ([details](https://vane.toolsaid.com/tool/blender/)) | Open Source | ★ 23.5k · OSS | Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. |
+| [Blender](https://www.blender.org) ([details](https://vane.toolsaid.com/tool/blender/)) | Open Source | ★ 23.6k · OSS | Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. |
 | [Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html) ([details](https://vane.toolsaid.com/tool/digital-scholar-facebook-ad-mockup-generator/)) | Free | — | Preview Facebook ad copy, images and calls to action in desktop and mobile layouts before sharing a creative draft. |
 | [Excalidraw](https://excalidraw.com) ([details](https://vane.toolsaid.com/tool/excalidraw/)) | Open Source | ★ 137k · MIT | Virtual collaborative whiteboard for sketching hand-drawn-like diagrams and wireframes. |
 | [GIMP](https://www.gimp.org) ([details](https://vane.toolsaid.com/tool/gimp/)) | Open Source | OSS | Free and open-source raster image editor for photo retouching, layers, and artwork. |
 | [Heroicons](https://heroicons.com) ([details](https://vane.toolsaid.com/tool/heroicons/)) | Open Source | ★ 23.9k · MIT | Hand-crafted MIT-licensed outline and solid SVG icons by the makers of Tailwind CSS. |
 | [Inkscape](https://inkscape.org) ([details](https://vane.toolsaid.com/tool/inkscape/)) | Open Source | OSS | Professional open-source vector graphics editor built natively on the SVG standard. |
-| [Krita](https://krita.org) ([details](https://vane.toolsaid.com/tool/krita/)) | Open Source | ★ 10.9k · GPL-3.0 | Free open-source digital painting studio crafted for illustrators and concept artists. |
+| [Krita](https://krita.org) ([details](https://vane.toolsaid.com/tool/krita/)) | Open Source | ★ 11.0k · GPL-3.0 | Free open-source digital painting studio crafted for illustrators and concept artists. |
 | [Lucide](https://lucide.dev) ([details](https://vane.toolsaid.com/tool/lucide/)) | Open Source | ★ 26.5k · OSS | Beautiful, consistent open-source SVG icon toolkit with 1,500+ community-crafted icons. |
 | [Penpot](https://penpot.app) ([details](https://vane.toolsaid.com/tool/penpot/)) | Open Source | ★ 63.5k · MPL-2.0 | Open-source design and prototyping platform built on open web standards like SVG and CSS. |
 | [Photopea](https://www.photopea.com) ([details](https://vane.toolsaid.com/tool/photopea/)) | Freemium | — | Free browser-based photo and vector editor supporting PSD, AI, XD, Sketch, and Figma files. |
 | [Squoosh](https://squoosh.app) ([details](https://vane.toolsaid.com/tool/squoosh/)) | Open Source | ★ 26.3k · Apache-2.0 | Client-side image compressor comparing WebP, AVIF, MozJPEG, and OxiPNG side by side. |
-| [tldraw](https://www.tldraw.com) ([details](https://vane.toolsaid.com/tool/tldraw/)) | Free | ★ 51.8k · OSS | Fast, infinite multiplayer whiteboard and embeddable canvas SDK for the web. |
+| [tldraw](https://www.tldraw.com) ([details](https://vane.toolsaid.com/tool/tldraw/)) | Free | ★ 51.9k · OSS | Fast, infinite multiplayer whiteboard and embeddable canvas SDK for the web. |
 | [ToolsAid AI Background Remover](https://toolsaid.com/image-background-remover) ([details](https://vane.toolsaid.com/tool/toolsaid-background-remover/)) | Free | — | Remove image backgrounds free online with local AI, zero sign-up, and HD transparent PNG export. |
 | [ToolsAid Flexbox Playground](https://toolsaid.com/flexbox-playground) ([details](https://vane.toolsaid.com/tool/toolsaid-flexbox-playground/)) | Free | — | Interactive visual CSS Flexbox builder to test alignments and generate cross-browser CSS. |
+| [TrueDraft CAD](https://www.truedraftcad.com) ([details](https://vane.toolsaid.com/tool/truedraft-cad/)) | Freemium | ★ 8 · AGPL-3.0 | Open-source browser 2D/3D architectural floor plan CAD studio with AI sketch tracing and DXF/STL export. |
 
 ### Developer Tools
 
 | Tool | Pricing | Highlights | Summary |
 | --- | --- | --- | --- |
-| [Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer) ([details](https://vane.toolsaid.com/tool/akii-seo-ai-search-optimizer/)) | Open Source | ★ 82 · MIT | Free Claude Code plugin for technical SEO, AI search visibility, structured data and link checks. |
+| [Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer) ([details](https://vane.toolsaid.com/tool/akii-seo-ai-search-optimizer/)) | Open Source | ★ 85 · MIT | Free Claude Code plugin for technical SEO, AI search visibility, structured data and link checks. |
 | [Appwrite](https://appwrite.io) ([details](https://vane.toolsaid.com/tool/appwrite/)) | Open Source | ★ 58.9k · BSD-3-Clause | Open-source backend platform with auth, databases, storage, and serverless functions. |
-| [Astro](https://astro.build) ([details](https://vane.toolsaid.com/tool/astro/)) | Open Source | ★ 64.6k · OSS | Content-focused web framework shipping zero client JavaScript by default with Islands architecture. |
+| [Astro](https://astro.build) ([details](https://vane.toolsaid.com/tool/astro/)) | Open Source | ★ 64.7k · OSS | Content-focused web framework shipping zero client JavaScript by default with Islands architecture. |
+| [Beiluo API / 北洛API](https://beiluoxi.xyz/) ([details](https://vane.toolsaid.com/tool/beiluo-api/)) | Paid | — | Paid third-party API gateway for multiple model families with usage-based billing. |
 | [Biome](https://biomejs.dev) ([details](https://vane.toolsaid.com/tool/biome/)) | Open Source | ★ 26.4k · Apache-2.0 | Fast Rust-powered formatter and linter for JavaScript, TypeScript, JSON, and CSS. |
 | [Bruno](https://www.usebruno.com) ([details](https://vane.toolsaid.com/tool/bruno/)) | Open Source | ★ 48.9k · MIT | Fast, Git-friendly open-source API client storing collections directly on your filesystem. |
 | [Bun](https://bun.sh) ([details](https://vane.toolsaid.com/tool/bun/)) | Open Source | ★ 97.4k · OSS | All-in-one JavaScript runtime, package manager, bundler, and test runner built for speed. |
@@ -165,11 +168,13 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 | [Forgejo](https://forgejo.org) ([details](https://vane.toolsaid.com/tool/forgejo/)) | Open Source | OSS | Community-governed, lightweight self-hosted Git software forge focused on independence. |
 | [Ghostty](https://ghostty.org) ([details](https://vane.toolsaid.com/tool/ghostty/)) | Open Source | ★ 65.2k · MIT | Fast, feature-rich, native cross-platform terminal emulator built in Zig. |
 | [Gitea](https://about.gitea.com) ([details](https://vane.toolsaid.com/tool/gitea/)) | Open Source | ★ 59.6k · MIT | Lightweight self-hosted Git forge in Go with issues, pull requests, packages, and CI Actions. |
+| [Hearl](https://hearl.org) ([details](https://vane.toolsaid.com/tool/hearl/)) | Freemium | ★ 1 · MIT | Track every post about your product from X, Reddit and Hacker News to resolution |
 | [Hoppscotch](https://hoppscotch.io) ([details](https://vane.toolsaid.com/tool/hoppscotch/)) | Open Source | ★ 81.1k · MIT | Open-source API development ecosystem for testing REST, GraphQL, WebSocket, and MQTT. |
 | [Laravel Go](https://laravel.com/go/) ([details](https://vane.toolsaid.com/tool/laravel-go/)) | Open Source | ★ 2.2k · MIT | Laravel's developer experience meets the speed and concurrency of Go. |
+| [MD Convert – Paste to Markdown](https://mdconvert.net/paste-to-markdown) ([details](https://vane.toolsaid.com/tool/mdconvert-paste-to-markdown/)) | Free | — | Turn copied web headings, lists, links, and simple tables into Markdown in your browser. |
 | [Meilisearch](https://www.meilisearch.com) ([details](https://vane.toolsaid.com/tool/meilisearch/)) | Open Source | ★ 60.2k · OSS | Lightning-fast, typo-tolerant open-source search engine written in Rust. |
 | [Neovim](https://neovim.io) ([details](https://vane.toolsaid.com/tool/neovim/)) | Open Source | ★ 104k · OSS | Hyperextensible Vim-based modal text editor built for speed, LSP, and Lua plugins. |
-| [Playwright](https://playwright.dev) ([details](https://vane.toolsaid.com/tool/playwright/)) | Open Source | ★ 102k · Apache-2.0 | Reliable cross-browser end-to-end testing and automation for Chromium, Firefox, and WebKit. |
+| [Playwright](https://playwright.dev) ([details](https://vane.toolsaid.com/tool/playwright/)) | Open Source | ★ 103k · Apache-2.0 | Reliable cross-browser end-to-end testing and automation for Chromium, Firefox, and WebKit. |
 | [PocketBase](https://pocketbase.io) ([details](https://vane.toolsaid.com/tool/pocketbase/)) | Open Source | ★ 61.5k · MIT | Open-source Go backend in a single file with embedded SQLite, realtime APIs, and admin UI. |
 | [Soloknuckle](https://github.com/z99wE/soloknuckle) ([details](https://vane.toolsaid.com/tool/soloknuckle/)) | Open Source | ISC | Zero-config production hygiene checks before AI coding agents ship. |
 | [Supabase](https://supabase.com) ([details](https://vane.toolsaid.com/tool/supabase/)) | Freemium | ★ 116k · Apache-2.0 | Open-source Postgres development platform with auth, instant APIs, storage, and edge functions. |
@@ -178,9 +183,10 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 | [ToolsAid cURL to Code](https://toolsaid.com/curl-to-code) ([details](https://vane.toolsaid.com/tool/toolsaid-curl-to-code/)) | Free | — | Convert cURL commands to Fetch, Axios, Python, Go, PHP, Rust, Java, and C# privately. |
 | [ToolsAid JSON Formatter](https://toolsaid.com/json-formatter) ([details](https://vane.toolsaid.com/tool/toolsaid-json-formatter/)) | Free | — | Beautify, validate, and minify JSON instantly in your browser with 100% client-side privacy. |
 | [ToolsAid JWT Decoder](https://toolsaid.com/jwt-decoder) ([details](https://vane.toolsaid.com/tool/toolsaid-jwt-decoder/)) | Free | — | Free JWT decoder and debugger to securely inspect token headers and payload claims locally. |
-| [Vite](https://vite.dev) ([details](https://vane.toolsaid.com/tool/vite/)) | Open Source | ★ 84.5k · MIT | Next-generation frontend build tool with instant ESM dev server and Rollup bundling. |
+| [TronixRent](https://tronix.rent/) ([details](https://vane.toolsaid.com/tool/tronixrent/)) | Freemium | — | Preview TRON resource costs before sending USDT and compare Energy and Bandwidth rental quotes with estimated TRX burn. |
+| [Vite](https://vite.dev) ([details](https://vane.toolsaid.com/tool/vite/)) | Open Source | ★ 84.6k · MIT | Next-generation frontend build tool with instant ESM dev server and Rollup bundling. |
 | [VSCodium](https://vscodium.com) ([details](https://vane.toolsaid.com/tool/vscodium/)) | Open Source | ★ 34.5k · MIT | Community-driven, telemetry-free MIT binary builds of Visual Studio Code. |
-| [Zed](https://zed.dev) ([details](https://vane.toolsaid.com/tool/zed/)) | Open Source | ★ 96.7k · OSS | High-performance, multiplayer open-source code editor written in Rust. |
+| [Zed](https://zed.dev) ([details](https://vane.toolsaid.com/tool/zed/)) | Open Source | ★ 96.8k · OSS | High-performance, multiplayer open-source code editor written in Rust. |
 
 ### DevOps
 
@@ -192,12 +198,12 @@ Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tool
 | [Docker Engine](https://www.docker.com) ([details](https://vane.toolsaid.com/tool/docker/)) | Freemium | ★ 72.4k · Apache-2.0 | Industry-standard containerization runtime and CLI for packaging reproducible apps. |
 | [Dokploy](https://dokploy.com) ([details](https://vane.toolsaid.com/tool/dokploy/)) | Open Source | ★ 39.1k · OSS | Open-source self-hosted deployment platform for apps, Docker Compose, and databases. |
 | [Grafana](https://grafana.com) ([details](https://vane.toolsaid.com/tool/grafana/)) | Open Source | ★ 78.5k · AGPL-3.0 | Open-source observability dashboards for visualizing metrics, logs, and traces. |
-| [Headscale](https://headscale.net) ([details](https://vane.toolsaid.com/tool/headscale/)) | Open Source | ★ 46.8k · BSD-3-Clause | Open-source, self-hosted control server implementation for standard Tailscale clients. |
+| [Headscale](https://headscale.net) ([details](https://vane.toolsaid.com/tool/headscale/)) | Open Source | ★ 46.9k · BSD-3-Clause | Open-source, self-hosted control server implementation for standard Tailscale clients. |
 | [Nginx Proxy Manager](https://nginxproxymanager.com) ([details](https://vane.toolsaid.com/tool/nginx-proxy-manager/)) | Open Source | ★ 35.0k · MIT | Simple web UI for managing Nginx reverse proxies and automatic Let's Encrypt SSL certs. |
 | [Podman](https://podman.io) ([details](https://vane.toolsaid.com/tool/podman/)) | Open Source | ★ 33.5k · Apache-2.0 | Daemonless, rootless OCI container engine with drop-in Docker CLI compatibility. |
 | [Portainer](https://www.portainer.io) ([details](https://vane.toolsaid.com/tool/portainer/)) | Freemium | ★ 39.0k · Zlib | Lightweight container management UI for Docker, Docker Swarm, and Kubernetes. |
-| [Prometheus](https://prometheus.io) ([details](https://vane.toolsaid.com/tool/prometheus/)) | Open Source | ★ 68.4k · Apache-2.0 | Cloud-native time-series monitoring system with PromQL querying and pull-based alerts. |
-| [Tailscale](https://tailscale.com) ([details](https://vane.toolsaid.com/tool/tailscale/)) | Freemium | ★ 40.8k · BSD-3-Clause | Zero-config WireGuard mesh VPN for connecting devices, homelabs, and private servers. |
+| [Prometheus](https://prometheus.io) ([details](https://vane.toolsaid.com/tool/prometheus/)) | Open Source | ★ 68.5k · Apache-2.0 | Cloud-native time-series monitoring system with PromQL querying and pull-based alerts. |
+| [Tailscale](https://tailscale.com) ([details](https://vane.toolsaid.com/tool/tailscale/)) | Freemium | ★ 40.9k · BSD-3-Clause | Zero-config WireGuard mesh VPN for connecting devices, homelabs, and private servers. |
 | [Traefik](https://traefik.io) ([details](https://vane.toolsaid.com/tool/traefik/)) | Open Source | ★ 66.0k · MIT | Cloud-native open-source reverse proxy and edge router with automatic HTTPS. |
 | [Uptime Kuma](https://uptime.kuma.pet) ([details](https://vane.toolsaid.com/tool/uptime-kuma/)) | Open Source | ★ 95.5k · MIT | Fancy self-hosted uptime monitoring tool with status pages and 90+ alert channels. |
 
