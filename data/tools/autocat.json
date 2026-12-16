@@ -1,0 +1,14 @@
+{
+  "name": "AutoCat",
+  "slug": "autocat",
+  "url": "https://autocatsol.com/",
+  "tagline": "Free Solana token scanner and MCP server: RugCheck score, mint and freeze authority, LP lock, top holder, plus 50 decoded errors.",
+  "description": "AutoCat answers the question before you buy a Solana token: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP locked, top holder and the Token-2022 transfer fee, with the RugCheck score and its open risk flags. The same data is available to Claude, Cursor and Windsurf through a read-only stdio MCP server (npx -y github:ij8055563-wq/Autocat-mec; MIT, no wallet, API key or sign-up), and the site adds 176 free browser tools and 50 decoded Solana errors with fixes.",
+  "category": "AI & ML",
+  "pricing": "Free",
+  "open_source": true,
+  "repo_url": "https://github.com/ij8055563-wq/Autocat-mec",
+  "tags": ["solana", "crypto", "mcp", "token-security", "rugcheck"],
+  "featured": false,
+  "submitted_at": "2026-12-16"
+}
