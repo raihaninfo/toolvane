@@ -1,0 +1,19 @@
+{
+  "name": "4TEEN Wallet",
+  "slug": "4teen-wallet",
+  "url": "https://4teen.me/app",
+  "tagline": "Self-custody TRON wallet for iOS and Android",
+  "description": "4TEEN Wallet lets users create or import a TRON wallet, send and receive supported TRC-20 tokens, and watch public addresses without importing their private keys. The product page links to the official App Store and Google Play listings. The app is free to download. Network costs can apply to transfers. Submitted by the 4TEEN Wallet team.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "tron",
+    "mobile wallet",
+    "self-custody",
+    "trc-20"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-16"
+}
