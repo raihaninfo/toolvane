@@ -1,0 +1,25 @@
+{
+  "name": "MartLLM",
+  "slug": "martllm",
+  "url": "https://martllm.com",
+  "tagline": "One OpenAI-compatible key for hundreds of image, video and chat models, with the live per-unit price on every model page.",
+  "description": "MartLLM puts hundreds of image, video, chat, music and speech models behind a single OpenAI- and Anthropic-compatible endpoint. Each model page publishes the cheapest live seller price per unit before anything runs, and a request can carry a max_cost cap it cannot exceed. Billing is a prepaid balance, failed requests are not billed, and there is no subscription. Keys work with the usual OpenAI SDKs by changing the base URL.",
+  "category": "Developer Tools",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "api",
+    "image-generation",
+    "video-generation",
+    "ai-models",
+    "pricing"
+  ],
+  "alternatives_to": [
+    "OpenRouter",
+    "Replicate",
+    "fal.ai"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
