@@ -1,0 +1,19 @@
+{
+  "name": "CodeKru Playwright Compiler",
+  "slug": "codekru-playwright-compiler",
+  "url": "https://tools.codekru.com/playwright-compiler",
+  "tagline": "Run Playwright scripts online against a real browser, with nothing to install.",
+  "description": "CodeKru Playwright Compiler runs Playwright scripts from a web page. Write a script in TypeScript or JavaScript, press Run, and it executes against a real browser on the server and shows the console output. It is made for testers and developers who want to try Playwright or check a short script without setting up Node or browsers. It is free and works without an account. Signing in is only needed to save scripts.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "playwright",
+    "testing",
+    "online-compiler",
+    "browser-automation"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
