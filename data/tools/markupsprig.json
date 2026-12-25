@@ -1,0 +1,20 @@
+{
+  "name": "MarkupSprig XML to JSON",
+  "slug": "markupsprig",
+  "url": "https://markupsprig.com/",
+  "tagline": "Convert well-formed XML to JSON or CSV in your browser, with the mapping rules written out.",
+  "description": "MarkupSprig converts XML to JSON and, on a separate page, repeating XML records to CSV. The mapping is deterministic: attributes get an @ prefix, character data stays text, so a value like 001240.50 keeps its zeros, and repeated siblings become ordered arrays. It is meant for reading exports and responses from systems that only speak XML. DTDs, entity expansion and processing instructions are rejected. Conversion runs in the browser tab. No account and no ads. Submitted by its maintainer.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "xml",
+    "json",
+    "csv",
+    "converter",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}

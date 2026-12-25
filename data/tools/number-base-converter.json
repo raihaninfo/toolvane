@@ -1,0 +1,19 @@
+{
+  "name": "Number Base Converter",
+  "slug": "number-base-converter",
+  "url": "https://base-converter.com/",
+  "tagline": "Convert integers between binary, decimal and hexadecimal, exact beyond 64 bits.",
+  "description": "Number Base Converter takes a binary, decimal or hexadecimal integer and shows the exact value in the other two bases. It uses arbitrary-precision arithmetic, so results stay exact above 2^53, where ordinary JavaScript number conversion loses digits. The page also works through the positional method for students. Integers only, no fractions, and no bases other than 2, 10 and 16. Runs in the browser. No account and no ads. Submitted by its maintainer.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "binary",
+    "hexadecimal",
+    "converter",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}

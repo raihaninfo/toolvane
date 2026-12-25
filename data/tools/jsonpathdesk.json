@@ -1,0 +1,19 @@
+{
+  "name": "JSONPathDesk",
+  "slug": "jsonpathdesk",
+  "url": "https://jsonpathdesk.com/",
+  "tagline": "Run a JSONPath expression against a JSON document in your browser and see every match with its path.",
+  "description": "JSONPathDesk finds values in a JSON document with a documented subset of JSONPath. Paste text or open a .json file, run an expression and copy or download the matches. Numbers keep the exact text they had in the source, so an integer such as 9007199254740993 is not rounded. The query runs in a browser worker. It does not cover the whole JSONPath standard; the supported syntax is listed on the page. No account and no ads. Submitted by its maintainer.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "json",
+    "jsonpath",
+    "query",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
