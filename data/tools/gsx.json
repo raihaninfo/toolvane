@@ -1,0 +1,18 @@
+{
+  "name": "GSX",
+  "slug": "gsx",
+  "url": "https://github.com/meritt/gsx.rs",
+  "tagline": "Convert a Markdown-style draft into platform-specific publishing formats and see what changed.",
+  "description": "GSX projects one source document into formats for publishing destinations, including Telegram Bot API HTML and Discord Markdown. It reports formatting changes, fits fields to configured limits, and avoids cutting links in half. One Rust core with JavaScript, Swift and Python bindings. GSX prepares the output; the calling application publishes it.",
+  "category": "Developer Tools",
+  "pricing": "Open Source",
+  "open_source": true,
+  "repo_url": "https://github.com/meritt/gsx.rs",
+  "tags": [
+    "markdown",
+    "rust",
+    "publishing"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
