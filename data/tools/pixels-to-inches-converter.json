@@ -1,0 +1,20 @@
+{
+  "name": "Pixels to Inches Converter",
+  "slug": "pixels-to-inches-converter",
+  "url": "https://pixels-to-inches-converter.com/",
+  "tagline": "Work out how large an image prints at a given PPI, or how many pixels a print size needs.",
+  "description": "Pixels to Inches Converter turns a pixel size into inches, centimetres and millimetres at a PPI you choose, and turns a print size back into pixels. A separate block calculates the pixel density of a screen from its resolution and diagonal, and a table lists common sizes at 96, 150 and 300 PPI. You type the numbers in: the page does not open an image or read its metadata. No account and no ads. Submitted by its maintainer.",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "print",
+    "ppi",
+    "pixels",
+    "calculator",
+    "design"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
