@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g-fancy" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6247F"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g-fancy)"/>
+  <text x="31" y="46" font-size="40" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif" font-style="italic" font-weight="700">F</text>
+  <path d="M48 14L49.6 18.4L54 20L49.6 21.6L48 26L46.4 21.6L42 20L46.4 18.4L48 14Z" fill="#FFFFFF"/>
+</svg>

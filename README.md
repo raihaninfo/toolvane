@@ -81,7 +81,7 @@ Want to list your tool? Use the interactive generator at [vane.toolsaid.com/subm
 
 <!-- TOOLVANE:CATALOG:START -->
 
-**151 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
+**158 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
 
 Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tools](https://vane.toolsaid.com/free/) · [Stacks](https://vane.toolsaid.com/stacks/) · [Alternatives](https://vane.toolsaid.com/alternatives/) · [Compare](https://vane.toolsaid.com/compare/) · [Tags](https://vane.toolsaid.com/tags/) · [Changelog](https://vane.toolsaid.com/changelog/) · [Submit a Tool](https://vane.toolsaid.com/submit/)
 
@@ -129,21 +129,24 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Design</strong> (18 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
+<summary><strong>Design</strong> (21 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
 
 - **[AI Background Remover](https://toolsaid.com/image-background-remover)** — Remove image backgrounds free online with local AI, zero sign-up, and HD transparent PNG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-background-remover/)
 - **[Blender](https://www.blender.org)** — Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. (Open Source · ★ 24.2k) · [details](https://vane.toolsaid.com/tool/blender/)
+- **[CadToPage DXF and DWG to PDF](https://cadtopage.com/)** — Open a 2D DXF or DWG drawing in your browser and export it as a fitted A4 PDF. (Free) · [details](https://vane.toolsaid.com/tool/cadtopage/)
 - **[CutPath](https://rel8ble.github.io/cutpath/)** — Turn a PNG or JPG into layered SVG or DXF cut files for Cricut and Silhouette, in your browser. (Freemium · Verified) · [details](https://vane.toolsaid.com/tool/cutpath/)
 - **[Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html)** — Preview Facebook ad copy, images and calls to action in desktop and mobile layouts before sharing a creative draft. (Free) · [details](https://vane.toolsaid.com/tool/digital-scholar-facebook-ad-mockup-generator/)
 - **[Excalidraw](https://excalidraw.com)** — Virtual collaborative whiteboard for sketching hand-drawn-like diagrams and wireframes. (Open Source · ★ 138k · MIT) · [details](https://vane.toolsaid.com/tool/excalidraw/)
 - **[Flexbox Playground](https://toolsaid.com/flexbox-playground)** — Interactive visual CSS Flexbox builder to test alignments and generate cross-browser CSS. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-flexbox-playground/)
 - **[GIMP](https://www.gimp.org)** — Free and open-source raster image editor for photo retouching, layers, and artwork. (Open Source) · [details](https://vane.toolsaid.com/tool/gimp/)
 - **[Heroicons](https://heroicons.com)** — Hand-crafted MIT-licensed outline and solid SVG icons by the makers of Tailwind CSS. (Open Source · ★ 24.0k · MIT) · [details](https://vane.toolsaid.com/tool/heroicons/)
+- **[Image Format Converter](https://image-format-converter.com/)** — Convert a single PNG, JPEG or static WebP image between the three formats without uploading it. (Free) · [details](https://vane.toolsaid.com/tool/image-format-converter/)
 - **[Inkscape](https://inkscape.org)** — Professional open-source vector graphics editor built natively on the SVG standard. (Open Source) · [details](https://vane.toolsaid.com/tool/inkscape/)
 - **[Krita](https://krita.org)** — Free open-source digital painting studio crafted for illustrators and concept artists. (Open Source · ★ 11.0k · GPL-3.0) · [details](https://vane.toolsaid.com/tool/krita/)
 - **[Lucide](https://lucide.dev)** — Beautiful, consistent open-source SVG icon toolkit with 1,500+ community-crafted icons. (Open Source · ★ 26.7k) · [details](https://vane.toolsaid.com/tool/lucide/)
 - **[Penpot](https://penpot.app)** — Open-source design and prototyping platform built on open web standards like SVG and CSS. (Open Source · ★ 63.7k · MPL-2.0) · [details](https://vane.toolsaid.com/tool/penpot/)
 - **[Photopea](https://www.photopea.com)** — Free browser-based photo and vector editor supporting PSD, AI, XD, Sketch, and Figma files. (Freemium) · [details](https://vane.toolsaid.com/tool/photopea/)
+- **[Pixels to Inches Converter](https://pixels-to-inches-converter.com/)** — Work out how large an image prints at a given PPI, or how many pixels a print size needs. (Free) · [details](https://vane.toolsaid.com/tool/pixels-to-inches-converter/)
 - **[Squoosh](https://squoosh.app)** — Client-side image compressor comparing WebP, AVIF, MozJPEG, and OxiPNG side by side. (Open Source · ★ 26.3k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/squoosh/)
 - **[Stencil Maker with Bridges](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/)** — Turn text or a picture into a stencil with bridges added, and save it as SVG or DXF, free. (Free) · [details](https://vane.toolsaid.com/tool/stencil-maker-with-bridges/)
 - **[SVG to DXF for Silhouette](https://rel8ble.github.io/cutpath/svg-to-dxf-for-silhouette/)** — Convert an SVG cut file to DXF for Silhouette Studio Basic Edition, in your browser, free. (Free · Verified) · [details](https://vane.toolsaid.com/tool/svg-to-dxf-for-silhouette/)
@@ -153,7 +156,7 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Developer Tools</strong> (48 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
+<summary><strong>Developer Tools</strong> (49 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
 
 - **[Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer)** — Free Claude Code plugin for technical SEO, AI search visibility, structured data and link checks. (Open Source · ★ 86 · MIT) · [details](https://vane.toolsaid.com/tool/akii-seo-ai-search-optimizer/)
 - **[Appwrite](https://appwrite.io)** — Open-source backend platform with auth, databases, storage, and serverless functions. (Open Source · ★ 59.3k · BSD-3-Clause) · [details](https://vane.toolsaid.com/tool/appwrite/)
@@ -165,6 +168,7 @@ _Click any category below to expand its tools._
 - **[Buidl Now!](https://buidl.pzza.works)** — 109 free developer tools that run in your browser: converters, encoders, formatters, generators and text helpers. (Free · ★ 1 · MIT) · [details](https://vane.toolsaid.com/tool/buidl-now/)
 - **[Bun](https://bun.sh)** — All-in-one JavaScript runtime, package manager, bundler, and test runner built for speed. (Open Source · ★ 97.5k) · [details](https://vane.toolsaid.com/tool/bun/)
 - **[Byheart](https://byheart.pzza.works)** — Tells code a coding agent looked up from code it wrote from memory, and checks the memory. (Open Source · MIT) · [details](https://vane.toolsaid.com/tool/byheart/)
+- **[CodeKru Playwright Compiler](https://tools.codekru.com/playwright-compiler)** — Run Playwright scripts online against a real browser, with nothing to install. (Free) · [details](https://vane.toolsaid.com/tool/codekru-playwright-compiler/)
 - **[cURL to Code](https://toolsaid.com/curl-to-code)** — Convert cURL commands to Fetch, Axios, Python, Go, PHP, Rust, Java, and C# privately. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-curl-to-code/)
 - **[DBeaver](https://dbeaver.io)** — Free universal open-source SQL client and database manager for 100+ databases. (Open Source · ★ 52.8k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/dbeaver/)
 - **[Deno](https://deno.com)** — Secure, modern runtime for JavaScript and TypeScript with built-in tooling and web APIs. (Open Source · ★ 109k · MIT) · [details](https://vane.toolsaid.com/tool/deno/)
@@ -237,7 +241,7 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Productivity</strong> (22 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
+<summary><strong>Productivity</strong> (23 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
 
 - **[AFFiNE](https://affine.pro)** — Open-source workspace combining docs, whiteboards, and databases in a local-first app. (Freemium · ★ 83.3k · OSS) · [details](https://vane.toolsaid.com/tool/affine/)
 - **[Anytype](https://anytype.io)** — Encrypted, peer-to-peer local-first workspace for notes, objects, and personal wikis. (Free · ★ 9.2k · OSS) · [details](https://vane.toolsaid.com/tool/anytype/)
@@ -258,6 +262,7 @@ _Click any category below to expand its tools._
 - **[PDF Merger](https://toolsaid.com/pdf-merger)** — Combine multiple PDF files securely in your browser with drag-and-drop reordering and zero uploads. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-pdf-merger/)
 - **[PDFFields](https://www.pdffields.com/)** — 151 browser-local PDF, document & accounting tools that run 100% in browser RAM with 0 KB uploaded (Freemium) · [details](https://vane.toolsaid.com/tool/pdffields/)
 - **[Plane](https://plane.so)** — Open-source project management tool for tracking issues, sprints, and product roadmaps. (Freemium · ★ 64.6k · AGPL-3.0) · [details](https://vane.toolsaid.com/tool/plane/)
+- **[SellerUnitMath FBA Profit Calculator](https://sellerunitmath.com/)** — Work out what one Amazon FBA sale leaves you, using the fees from your own Seller Central report. (Free) · [details](https://vane.toolsaid.com/tool/sellerunitmath/)
 - **[Sign PDF](https://toolsaid.com/sign-pdf)** — Sign PDF documents free in your browser—draw, type, or upload signatures with zero watermarks or uploads. (Free) · [details](https://vane.toolsaid.com/tool/sign-pdf/)
 - **[Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/)** — 38 free pricing, profit and tax calculators for US service businesses. (Free) · [details](https://vane.toolsaid.com/tool/small-biz-pricing-tools/)
 - **[ToolsAid Typing](https://typing.toolsaid.com)** — Free, zero-signup typing tutor with Bangla, Bijoy & Hindi support. (Free · Verified) · [details](https://vane.toolsaid.com/tool/toolsaid-typing/)
@@ -278,15 +283,17 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Utilities</strong> (9 tools) &middot; <a href="https://vane.toolsaid.com/category/utilities/">Browse on ToolVane</a></summary>
+<summary><strong>Utilities</strong> (11 tools) &middot; <a href="https://vane.toolsaid.com/category/utilities/">Browse on ToolVane</a></summary>
 
 - **[CyberChef](https://gchq.github.io/CyberChef)** — Browser-based cyber Swiss Army knife for encryption, encoding, compression, and data analysis. (Open Source · ★ 36.8k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/cyberchef/)
+- **[Fancy Text Generator](https://fancytext.toolsaid.com)** — Generate 80+ stylish Unicode fonts instantly—bold, cursive, gothic, small caps, and aesthetic text to copy and paste free. (Free) · [details](https://vane.toolsaid.com/tool/fancy-text-generator/)
 - **[IT-Tools](https://it-tools.tech)** — Collection of 70+ handy browser-based utilities for developers and IT professionals. (Open Source · ★ 41.6k · GPL-3.0) · [details](https://vane.toolsaid.com/tool/it-tools/)
 - **[Klakk](https://tryklakk.com/en/download/)** — Hear mechanical keyboard sounds as you type on a Mac or Windows PC. (Paid) · [details](https://vane.toolsaid.com/tool/klakk/)
 - **[LocalSend](https://localsend.org)** — Free, open-source cross-platform file sharing over local Wi-Fi—no internet required. (Open Source · ★ 106k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/localsend/)
 - **[Mondkalender](https://sternzeichenrechner.de/mondkalender)** — German moon calendar: phase and zodiac sign for today, all dates of the next six weeks, no account. (Free) · [details](https://vane.toolsaid.com/tool/mondkalender/)
 - **[Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/)** — Check JPEG capture dates against Google Photos Takeout metadata before moving a photo library. (Free) · [details](https://vane.toolsaid.com/tool/photo-time-check/)
 - **[QR Code Generator](https://toolsaid.com/qr-code-generator)** — Free custom QR code generator with logo support, custom colors, frames, and crisp SVG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-qr-code-generator/)
+- **[SemitoneDock WAV Pitch Changer](https://semitonedock.com/)** — Shift the pitch of a WAV file by whole semitones in your browser, keeping its duration. (Free) · [details](https://vane.toolsaid.com/tool/semitonedock/)
 - **[Stirling-PDF](https://www.stirlingpdf.com)** — Self-hosted all-in-one local web app for merging, splitting, OCR, and editing PDFs. (Open Source · ★ 99.7k) · [details](https://vane.toolsaid.com/tool/stirling-pdf/)
 - **[Syncthing](https://syncthing.net)** — Continuous, encrypted peer-to-peer file synchronization across all your devices. (Open Source · ★ 92.1k · MPL-2.0) · [details](https://vane.toolsaid.com/tool/syncthing/)
 

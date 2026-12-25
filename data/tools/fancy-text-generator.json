@@ -1,0 +1,21 @@
+{
+  "name": "Fancy Text Generator",
+  "slug": "fancy-text-generator",
+  "url": "https://fancytext.toolsaid.com",
+  "tagline": "Generate 80+ stylish Unicode fonts instantly—bold, cursive, gothic, small caps, and aesthetic text to copy and paste free.",
+  "description": "Free client-side Unicode fancy text generator with 80+ copy-and-paste font styles including bold, italic, cursive, gothic, glitch, and small caps. Built for Instagram bios, TikTok profiles, Discord usernames, and gaming nicknames with zero signup or font installs required.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "logo": "https://vane.toolsaid.com/static/logos/fancy-text-generator.svg",
+  "tags": [
+    "text",
+    "unicode",
+    "fonts",
+    "generator",
+    "social-media"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
