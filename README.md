@@ -81,14 +81,14 @@ Want to list your tool? Use the interactive generator at [vane.toolsaid.com/subm
 
 <!-- TOOLVANE:CATALOG:START -->
 
-**146 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
+**151 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
 
 Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tools](https://vane.toolsaid.com/free/) · [Stacks](https://vane.toolsaid.com/stacks/) · [Alternatives](https://vane.toolsaid.com/alternatives/) · [Compare](https://vane.toolsaid.com/compare/) · [Tags](https://vane.toolsaid.com/tags/) · [Changelog](https://vane.toolsaid.com/changelog/) · [Submit a Tool](https://vane.toolsaid.com/submit/)
 
 _Click any category below to expand its tools._
 
 <details>
-<summary><strong>AI &amp; ML</strong> (17 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
+<summary><strong>AI &amp; ML</strong> (16 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
 
 - **[Aider](https://aider.chat)** — Terminal AI pair programmer that edits local Git repositories and commits clean diffs. (Open Source · ★ 50.6k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/aider/)
 - **[AnythingLLM](https://anythingllm.com)** — All-in-one desktop and self-hosted AI workspace for private RAG document chat and agents. (Open Source · ★ 69.6k · MIT) · [details](https://vane.toolsaid.com/tool/anythingllm/)
@@ -96,7 +96,6 @@ _Click any category below to expand its tools._
 - **[ComfyUI](https://www.comfy.org)** — Powerful node-based workflow engine for local Stable Diffusion, Flux, and video AI models. (Open Source · ★ 153k · GPL-3.0) · [details](https://vane.toolsaid.com/tool/comfyui/)
 - **[Continue](https://www.continue.dev)** — Open-source AI code assistant for VS Code and JetBrains supporting any LLM. (Open Source · ★ 36.7k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/continue/)
 - **[Dify](https://dify.ai)** — Open-source LLM app development platform with visual AI workflows and RAG pipelines. (Freemium · ★ 164k · OSS) · [details](https://vane.toolsaid.com/tool/dify/)
-- **[Flowise](https://flowiseai.com)** — Visual drag-and-drop builder for LLM agents, RAG chatbots, and AI API workflows. (Open Source · ★ 55.6k) · [details](https://vane.toolsaid.com/tool/flowise/)
 - **[Improvado AI Agent](https://improvado.io/products/ai-agent)** — Ask questions about connected marketing data and compare campaign performance. (Paid) · [details](https://vane.toolsaid.com/tool/improvado-ai-agent/)
 - **[Jan](https://jan.ai)** — Open-source ChatGPT alternative that runs 100% offline on your computer. (Open Source · ★ 46.9k) · [details](https://vane.toolsaid.com/tool/jan/)
 - **[Langfuse](https://langfuse.com)** — Open-source LLM engineering platform for prompt versioning, tracing, and evals. (Open Source · ★ 39.0k) · [details](https://vane.toolsaid.com/tool/langfuse/)
@@ -130,7 +129,7 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Design</strong> (17 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
+<summary><strong>Design</strong> (18 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
 
 - **[AI Background Remover](https://toolsaid.com/image-background-remover)** — Remove image backgrounds free online with local AI, zero sign-up, and HD transparent PNG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-background-remover/)
 - **[Blender](https://www.blender.org)** — Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. (Open Source · ★ 24.2k) · [details](https://vane.toolsaid.com/tool/blender/)
@@ -146,14 +145,15 @@ _Click any category below to expand its tools._
 - **[Penpot](https://penpot.app)** — Open-source design and prototyping platform built on open web standards like SVG and CSS. (Open Source · ★ 63.7k · MPL-2.0) · [details](https://vane.toolsaid.com/tool/penpot/)
 - **[Photopea](https://www.photopea.com)** — Free browser-based photo and vector editor supporting PSD, AI, XD, Sketch, and Figma files. (Freemium) · [details](https://vane.toolsaid.com/tool/photopea/)
 - **[Squoosh](https://squoosh.app)** — Client-side image compressor comparing WebP, AVIF, MozJPEG, and OxiPNG side by side. (Open Source · ★ 26.3k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/squoosh/)
-- **[SVG to DXF for Silhouette](https://rel8ble.github.io/cutpath/svg-to-dxf-for-silhouette/)** — Convert an SVG cut file to DXF for Silhouette Studio Basic Edition, in your browser, free. (Free) · [details](https://vane.toolsaid.com/tool/svg-to-dxf-for-silhouette/)
+- **[Stencil Maker with Bridges](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/)** — Turn text or a picture into a stencil with bridges added, and save it as SVG or DXF, free. (Free) · [details](https://vane.toolsaid.com/tool/stencil-maker-with-bridges/)
+- **[SVG to DXF for Silhouette](https://rel8ble.github.io/cutpath/svg-to-dxf-for-silhouette/)** — Convert an SVG cut file to DXF for Silhouette Studio Basic Edition, in your browser, free. (Free · Verified) · [details](https://vane.toolsaid.com/tool/svg-to-dxf-for-silhouette/)
 - **[tldraw](https://www.tldraw.com)** — Fast, infinite multiplayer whiteboard and embeddable canvas SDK for the web. (Free · ★ 52.0k · OSS) · [details](https://vane.toolsaid.com/tool/tldraw/)
 - **[TrueDraft CAD](https://www.truedraftcad.com)** — Open-source browser 2D/3D architectural floor plan CAD studio with AI sketch tracing and DXF/STL export. (Freemium · ★ 15 · AGPL-3.0) · [details](https://vane.toolsaid.com/tool/truedraft-cad/)
 
 </details>
 
 <details>
-<summary><strong>Developer Tools</strong> (45 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
+<summary><strong>Developer Tools</strong> (48 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
 
 - **[Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer)** — Free Claude Code plugin for technical SEO, AI search visibility, structured data and link checks. (Open Source · ★ 86 · MIT) · [details](https://vane.toolsaid.com/tool/akii-seo-ai-search-optimizer/)
 - **[Appwrite](https://appwrite.io)** — Open-source backend platform with auth, databases, storage, and serverless functions. (Open Source · ★ 59.3k · BSD-3-Clause) · [details](https://vane.toolsaid.com/tool/appwrite/)
@@ -178,12 +178,15 @@ _Click any category below to expand its tools._
 - **[Hearl](https://hearl.org)** — Track every post about your product from X, Reddit and Hacker News to resolution (Freemium · ★ 1 · MIT) · [details](https://vane.toolsaid.com/tool/hearl/)
 - **[Hoppscotch](https://hoppscotch.io)** — Open-source API development ecosystem for testing REST, GraphQL, WebSocket, and MQTT. (Open Source · ★ 81.2k · MIT) · [details](https://vane.toolsaid.com/tool/hoppscotch/)
 - **[JSON Formatter](https://toolsaid.com/json-formatter)** — Beautify, validate, and minify JSON instantly in your browser with 100% client-side privacy. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-json-formatter/)
+- **[JSONPathDesk](https://jsonpathdesk.com/)** — Run a JSONPath expression against a JSON document in your browser and see every match with its path. (Free) · [details](https://vane.toolsaid.com/tool/jsonpathdesk/)
 - **[JWT Decoder](https://toolsaid.com/jwt-decoder)** — Free JWT decoder and debugger to securely inspect token headers and payload claims locally. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-jwt-decoder/)
 - **[Laravel Go](https://laravel.com/go/)** — Laravel's developer experience meets the speed and concurrency of Go. (Open Source · ★ 2.6k · MIT) · [details](https://vane.toolsaid.com/tool/laravel-go/)
+- **[MarkupSprig XML to JSON](https://markupsprig.com/)** — Convert well-formed XML to JSON or CSV in your browser, with the mapping rules written out. (Free) · [details](https://vane.toolsaid.com/tool/markupsprig/)
 - **[MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html)** — Free, no-signup robots.txt and llms.txt checker for 10+ AI search crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) with MIT CLI. (Free · MIT) · [details](https://vane.toolsaid.com/tool/maxgrowth-ai-crawler-checker/)
 - **[MD Convert – Paste to Markdown](https://mdconvert.net/paste-to-markdown)** — Turn copied web headings, lists, links, and simple tables into Markdown in your browser. (Free) · [details](https://vane.toolsaid.com/tool/mdconvert-paste-to-markdown/)
 - **[Meilisearch](https://www.meilisearch.com)** — Lightning-fast, typo-tolerant open-source search engine written in Rust. (Open Source · ★ 60.3k) · [details](https://vane.toolsaid.com/tool/meilisearch/)
 - **[Neovim](https://neovim.io)** — Hyperextensible Vim-based modal text editor built for speed, LSP, and Lua plugins. (Open Source · ★ 104k) · [details](https://vane.toolsaid.com/tool/neovim/)
+- **[Number Base Converter](https://base-converter.com/)** — Convert integers between binary, decimal and hexadecimal, exact beyond 64 bits. (Free) · [details](https://vane.toolsaid.com/tool/number-base-converter/)
 - **[Orbi](https://orbi.build/?ref=dir-toolvane)** — File an Issue. Get a release. Open-source AI coding agent that takes GitHub Issues to reviewed, merged code and tagged releases. (Open Source · ★ 274 · AGPL-3.0) · [details](https://vane.toolsaid.com/tool/orbi/)
 - **[PageSnapshot](https://pagesnapshot.com/)** — Capture a full webpage or a specific viewport as PNG or JPEG with an HTTP request. (Freemium) · [details](https://vane.toolsaid.com/tool/pagesnapshot/)
 - **[Pixel Hotbar](https://agents.reseorch-ai.com/pixel-hotbar)** — Arrange pixel icons in your browser and export a ready-to-use hotbar scene for Godot 4.3+. (Free) · [details](https://vane.toolsaid.com/tool/pixel-hotbar/)
@@ -224,16 +227,17 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Education</strong> (3 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
+<summary><strong>Education</strong> (4 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
 
 - **[Adun](https://adun.dev/)** — Adun is an AI tutor that checks your reasoning and gives you a new problem to solve on your own. (Paid) · [details](https://vane.toolsaid.com/tool/adun/)
 - **[Health Vietnam](https://healthvietnam.com/en/tools)** — 41 free browser-private clinical calculators, 15-language medical reference directory, 5 Agent Skills, and zero-auth Remote MCP server. (Free · ★ 7 · OSS) · [details](https://vane.toolsaid.com/tool/health-vietnam/)
+- **[Knwdle](https://knwdle.com)** — Free college search and grade, CGPA and attendance calculators for students in India and the US. (Free) · [details](https://vane.toolsaid.com/tool/knwdle/)
 - **[Parle French Sound Chart](https://getparle.app/french-sound-chart/)** — Look up 35 French sounds by spelling or IPA and listen to examples in your browser. (Free) · [details](https://vane.toolsaid.com/tool/parle-french-sound-chart/)
 
 </details>
 
 <details>
-<summary><strong>Productivity</strong> (21 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
+<summary><strong>Productivity</strong> (22 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
 
 - **[AFFiNE](https://affine.pro)** — Open-source workspace combining docs, whiteboards, and databases in a local-first app. (Freemium · ★ 83.3k · OSS) · [details](https://vane.toolsaid.com/tool/affine/)
 - **[Anytype](https://anytype.io)** — Encrypted, peer-to-peer local-first workspace for notes, objects, and personal wikis. (Free · ★ 9.2k · OSS) · [details](https://vane.toolsaid.com/tool/anytype/)
@@ -248,6 +252,7 @@ _Click any category below to expand its tools._
 - **[n8n](https://n8n.io)** — Fair-code workflow automation platform with 400+ integrations and native AI nodes. (Freemium · ★ 215k · OSS) · [details](https://vane.toolsaid.com/tool/n8n/)
 - **[NocoDB](https://nocodb.com)** — Open-source Airtable alternative turning Postgres or MySQL into smart spreadsheets. (Open Source · ★ 65.8k) · [details](https://vane.toolsaid.com/tool/nocodb/)
 - **[Obsidian](https://obsidian.md)** — Private, local-first Markdown knowledge base with graph view, backlinks, and plugins. (Freemium) · [details](https://vane.toolsaid.com/tool/obsidian/)
+- **[Order Check](https://lz020316.github.io/order-check/)** — Find missing and extra items in split shipments even when the total item counts match. (Free) · [details](https://vane.toolsaid.com/tool/order-check/)
 - **[Orkas](https://orkas.ai/?source=gh_toolvane)** — Coordinate an AI team to turn project materials into reports, slides, and media. (Freemium · ★ 5.4k · MIT) · [details](https://vane.toolsaid.com/tool/orkas/)
 - **[Outline](https://www.getoutline.com)** — Fast, collaborative team knowledge base and Markdown wiki with instant search. (Open Source · ★ 41.7k) · [details](https://vane.toolsaid.com/tool/outline/)
 - **[PDF Merger](https://toolsaid.com/pdf-merger)** — Combine multiple PDF files securely in your browser with drag-and-drop reordering and zero uploads. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-pdf-merger/)
