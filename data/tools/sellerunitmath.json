@@ -1,0 +1,20 @@
+{
+  "name": "SellerUnitMath FBA Profit Calculator",
+  "slug": "sellerunitmath",
+  "url": "https://sellerunitmath.com/",
+  "tagline": "Work out what one Amazon FBA sale leaves you, using the fees from your own Seller Central report.",
+  "description": "SellerUnitMath calculates contribution per unit, margin, ROI and break-even price for one Amazon FBA sale. You enter the fulfillment, placement and storage fees from your own Seller Central report; the page does not look fees up or estimate them, so the result is only as good as the figures you enter. Three worked examples fill the form and every value stays editable. Runs in the browser. No account and no ads. Submitted by its maintainer.",
+  "category": "Productivity",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "amazon",
+    "fba",
+    "calculator",
+    "ecommerce",
+    "pricing"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}

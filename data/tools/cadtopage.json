@@ -1,0 +1,20 @@
+{
+  "name": "CadToPage DXF and DWG to PDF",
+  "slug": "cadtopage",
+  "url": "https://cadtopage.com/",
+  "tagline": "Open a 2D DXF or DWG drawing in your browser and export it as a fitted A4 PDF.",
+  "description": "CadToPage shows a 2D DXF or DWG drawing in the browser and exports a fitted A4 landscape PDF. A parse report lists what the engine could not draw, and export is blocked when the drawing is incomplete, so a missing layer or font does not go unnoticed. DXF is the tested format and DWG parsing is partial. The PDF is a raster image, not a vector file and not a 1:1 plot. Up to 20 MiB, no upload. No account and no ads. Submitted by its maintainer.",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "cad",
+    "dxf",
+    "dwg",
+    "pdf",
+    "viewer"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}

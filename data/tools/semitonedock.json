@@ -1,0 +1,20 @@
+{
+  "name": "SemitoneDock WAV Pitch Changer",
+  "slug": "semitonedock",
+  "url": "https://semitonedock.com/",
+  "tagline": "Shift the pitch of a WAV file by whole semitones in your browser, keeping its duration.",
+  "description": "SemitoneDock changes the pitch of a WAV file by up to 24 whole semitones in either direction while the length stays the same. A separate page transposes typed chords into another key. Decoding and processing happen in the browser tab. Input is limited to 16-bit PCM WAV at 44.1 kHz, mono or stereo, up to 120 seconds; there is no MP3 input and no fractional shift. No account and no ads. Submitted by its maintainer.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "audio",
+    "pitch",
+    "wav",
+    "music",
+    "transpose"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}

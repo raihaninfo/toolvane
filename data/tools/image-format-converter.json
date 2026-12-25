@@ -1,0 +1,20 @@
+{
+  "name": "Image Format Converter",
+  "slug": "image-format-converter",
+  "url": "https://image-format-converter.com/",
+  "tagline": "Convert a single PNG, JPEG or static WebP image between the three formats without uploading it.",
+  "description": "Image Format Converter turns one PNG, JPEG or static WebP file into PNG, WebP or JPEG. The file is decoded and encoded again inside the browser tab, and the output bytes are checked before the download appears. Transparency is kept in PNG and WebP and flattened onto white or black for JPEG. One file at a time, up to 20 MB and 25 megapixels. No batch mode, animated WebP, GIF or AVIF. No account and no ads. Submitted by its maintainer.",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "image",
+    "webp",
+    "png",
+    "jpeg",
+    "converter"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
