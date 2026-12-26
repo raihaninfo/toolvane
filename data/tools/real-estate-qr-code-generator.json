@@ -1,0 +1,14 @@
+{
+  "name": "Real Estate QR Code Generator",
+  "slug": "real-estate-qr-code-generator",
+  "url": "https://realtorsmatch.com/real-estate-qr-code-generator",
+  "tagline": "Make a QR code for a listing, an open house or a contact card, and save it as SVG or PNG.",
+  "description": "A free QR code maker for real estate agents. Paste the address of a listing or an open house page, or type the details for a contact card. Save the code as SVG or PNG, or print it for a sign. The browser draws the code, and nothing you type is sent. There is no account. RealtorsMatch makes the tool and also builds personal websites for real estate agents in the United States.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": ["qr-code", "real-estate", "open-house", "contact-card", "print"],
+  "featured": false,
+  "submitted_at": "2026-12-24"
+}
