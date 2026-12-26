@@ -1,0 +1,21 @@
+{
+  "name": "CiteRepair",
+  "slug": "citerepair",
+  "url": "https://citerepair.com/",
+  "tagline": "Free AI search visibility checker & GEO citation gap tool for SaaS teams using ChatGPT, Gemini and Google AI Overviews.",
+  "description": "CiteRepair is a free AI search visibility checker and GEO tool for SaaS, B2B and content teams. Enter your website, choose the buyer questions that matter and pick a target country to see whether ChatGPT Search, Gemini and Google AI Overviews name or link your site or cite competitors instead. Read full AI answers side by side, see exact wording and cited sources, then generate a ready-to-publish fix file to close citation gaps. Built for founders, SEO leads and content teams doing generative engine optimization: run pre-launch visibility audits, compare competitor citations across markets, and track AI visibility alongside classic search rankings. Typical uses include deciding which comparison, glossary or landing pages to rewrite first. The AI visibility check is free with no account and no credit card; paid plans add deeper tracking.",
+  "category": "Analytics",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "SEO Tools",
+    "GEO",
+    "AI Search Visibility",
+    "ChatGPT SEO",
+    "Marketing Analytics",
+    "SaaS Growth Tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
