@@ -1,0 +1,20 @@
+{
+  "name": "Screenmint",
+  "slug": "screenmint",
+  "url": "https://screenmint.dev/",
+  "tagline": "Record a scrolling website video, capture a full-page screenshot or generate a social preview card with one API.",
+  "description": "Screenmint turns a public web page into a screenshot, PDF or scrolling clip. Web studios can use the dashboard to make portfolio videos. Developers can use the REST API to produce thumbnails and Open Graph images for new pages. The free plan includes 100 render credits a month without a card. A five-second clip uses three credits. Paid plans add longer recordings and smooth frame-by-frame capture.",
+  "category": "Developer Tools",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "screenshot",
+    "api",
+    "website-video",
+    "open-graph",
+    "pdf"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
