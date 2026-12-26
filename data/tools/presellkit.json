@@ -1,0 +1,21 @@
+{
+  "name": "PresellKit",
+  "slug": "presellkit",
+  "url": "https://presellkit.com/",
+  "tagline": "AI advertorial & listicle pre-sell page builder for DTC brands: edit on screen, update price globally, export standalone HTML ZIP you own.",
+  "description": "PresellKit is an AI advertorial and listicle pre-sell page builder for DTC ecommerce brands and performance marketing teams. Paste a product link or enter product details to generate a structured advertorial or numbered listicle, then edit hooks, proof points and section order on screen without touching code. Change the price once in product settings and it updates globally across the page, avoiding stale pricing in live advertorials. A free ROAS calculator sits beside the editor so you can quickly sanity-check break-even CPA and your target return before ad spend. When the page is ready, export it as a standalone HTML/CSS package in a ZIP you own permanently and host anywhere with no platform lock-in. The full draft is free to read and edit with no credit card required. Built for DTC founders, media buyers, affiliate marketers and small agencies producing pre-sell angles at volume for Meta, TikTok and native ad traffic.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "AI Marketing",
+    "Advertorial Generator",
+    "Listicle Builder",
+    "Ecommerce",
+    "Landing Page Builder",
+    "ROAS Calculator"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
