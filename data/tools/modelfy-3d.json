@@ -1,0 +1,21 @@
+{
+  "name": "Modelfy 3D",
+  "slug": "modelfy-3d",
+  "url": "https://modelfy.art/",
+  "tagline": "Turn a photo or text prompt into 3D-printable STL, GLB or OBJ models with clean topology, PBR textures and live 3D previews in your browser",
+  "description": "Modelfy 3D is an online AI 3D model generator that turns a single reference photo or text prompt into a detailed, usable 3D mesh directly in the browser. Built for 3D printing hobbyists, game developers, product designers, and AR/VR creators, it replaces steep CAD and sculpting workflows with one fast, accessible AI pipeline.\n\nCreate 3D assets with clean mesh topology and high-resolution PBR textures, inspect every angle in a real-time 3D viewport, and export in formats your tools already accept. STL files are ready for slicers such as Bambu Studio, PrusaSlicer, and Cura, while GLB and OBJ assets work in Blender, Unity, Unreal Engine, and Three.js web scenes.\n\nUse Modelfy 3D to turn product sketches into prototypes, character art or pet photos into printable figurines, and custom props for indie game worlds. No local GPU or desktop installation is required. A free tier lets anyone try image-to-3D and text-to-3D generation online before upgrading.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-3d-generator",
+    "image-to-3d",
+    "text-to-3d",
+    "stl",
+    "glb",
+    "pbr-textures"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
