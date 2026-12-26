@@ -1,0 +1,20 @@
+{
+  "name": "Zubware XML Validator",
+  "slug": "zubware-xml-validator",
+  "url": "https://www.zubware.com/xml-validator",
+  "tagline": "Check XML syntax, find malformed tags, and format or minify XML in your browser without creating an account.",
+  "description": "Zubware XML Validator helps developers and students check whether XML documents are well-formed. Paste XML or upload a document, review syntax errors and basic document statistics, then copy or download formatted or minified output. Includes sample XML for practice. Processing runs in the browser; it is a syntax checker, not an XSD schema validator. Submitted on behalf of the Zubware site owner for editorial review.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "xml",
+    "validator",
+    "developer",
+    "formatter",
+    "browser-tool"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-25"
+}
