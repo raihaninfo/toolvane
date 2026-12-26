@@ -1,0 +1,26 @@
+{
+  "name": "Verpeak",
+  "slug": "verpeak",
+  "url": "https://verpeak.com/",
+  "tagline": "AI search visibility, crawler diagnostics, and pricing-truth verification across 10 AI engines, plus free no-login bot and llms.txt utilities.",
+  "description": "Verpeak helps SaaS, agency, and ecommerce teams inspect how AI search crawlers and assistants read their domain. Free no-login tools check live HTTP responses for 42 AI user agents (OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot), test /llms.txt, /pricing.md, and /agents.md endpoints, and generate clean machine-readable discovery files and Offer/Product JSON-LD. Paid workspaces track brand citations, share-of-model with Wilson 95% confidence bounds, pricing drift against verified tiers, and competitor comparisons across 10 AI engines, with a read-only MCP endpoint (/api/mcp) and remediation fix packs.",
+  "category": "Analytics",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "analytics",
+    "seo",
+    "geo",
+    "ai-search",
+    "crawlers",
+    "mcp"
+  ],
+  "alternatives_to": [
+    "Otterly.AI",
+    "Peec AI",
+    "Profound"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
