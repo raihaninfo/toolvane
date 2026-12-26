@@ -1,0 +1,23 @@
+{
+  "name": "ResizeImage.dev",
+  "slug": "resizeimage-dev",
+  "url": "https://resizeimage.dev/",
+  "tagline": "Browser-based image resizer, compressor and converter with no upload and no sign-up.",
+  "description": "ResizeImage.dev resizes images by exact pixels, percentage or presets, compresses them to a target file size in KB, crops to dimensions or circle masks, stitches images side by side, and converts between JPG, PNG, WebP, AVIF, HEIC and SVG. Files are processed locally in the browser, so nothing is uploaded and no account is needed.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "image-resizer",
+    "image-compressor",
+    "image-converter",
+    "browser-based",
+    "privacy"
+  ],
+  "alternatives_to": [
+    "TinyPNG"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
