@@ -1,0 +1,21 @@
+{
+  "name": "Muart API",
+  "slug": "muart-api",
+  "url": "https://muart.ai/",
+  "tagline": "One API key and remote MCP server for flagship image, video, audio and 3D AI models, with flat pay-as-you-go credits and free starter credits",
+  "description": "Muart API is a unified multimodal AI media gateway and stateless remote MCP server for developers, SaaS builders, and autonomous agents. Teams connect once through a consistent REST API or https://muart.ai/mcp instead of juggling separate vendor SDKs, billing accounts, and queue scripts. One API key unlocks flagship text-to-image, image-to-image, text-to-video, image-to-video, motion transfer, text-to-speech, music, and 3D generation models.\n\nFeatures include flat pay-as-you-go credits, $0 billing on failed calls, unified async job polling, webhook delivery, and clean OpenAI-style ergonomics with ready-to-use curl, TypeScript, and Python examples. Built for AI coding agents such as Claude, Cursor, and Windsurf, automation engineers running n8n or Make, indie SaaS apps, and studios scaling batch media pipelines. Free starter credits let teams test live API and remote MCP calls in minutes, with no monthly subscription lock-in.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-api",
+    "mcp-server",
+    "image-generation",
+    "video-generation",
+    "audio-ai",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
