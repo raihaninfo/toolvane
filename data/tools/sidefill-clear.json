@@ -1,0 +1,21 @@
+{
+  "name": "Sidefill Clear",
+  "slug": "sidefill-clear",
+  "url": "https://apps.apple.com/app/id6848483855?utm_source=toolvane_raihaninfo&utm_medium=distro&utm_campaign=distro_261226",
+  "tagline": "On-device Safari ad and tracker blocker for iPhone using bundled EasyList and EasyPrivacy rules.",
+  "description": "Sidefill Clear is an iPhone Safari extension (iOS 26.0+) that blocks ad scripts, ad images, and trackers inside Safari using bundled EasyList and EasyPrivacy filter rules. Filtering runs locally inside Safari on your device without requiring an account or analytics tracking, and Safari's page menu also offers a per-site Wide or Off page-layout toggle. Free download on the App Store with a 7-day free trial for eligible subscribers, followed by a monthly or yearly subscription.",
+  "category": "Security & Privacy",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/af/32/b4af3296-4cc4-6abf-a6d2-da99eea240cf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "tags": [
+    "safari-extension",
+    "ad-blocker",
+    "privacy",
+    "ios",
+    "tracker-blocker"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
