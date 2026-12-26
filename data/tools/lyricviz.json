@@ -1,0 +1,21 @@
+{
+  "name": "LyricViz",
+  "slug": "lyricviz",
+  "url": "https://lyricviz.com/",
+  "tagline": "Free browser lyric video maker & audio visualizer, zero-signup MP4 export",
+  "description": "LyricViz is a free browser-based lyric video maker and audio-reactive music visualizer for independent musicians, beatmakers, bands and music marketers. Upload MP3, WAV, M4A, OGG, FLAC or AAC tracks up to 50 MB and 10 minutes with zero signup, or open the built-in synth demo, then combine word-synced lyrics and reactive visuals on one canvas with independent switches.\n\nPaste your exact lyrics or run Auto Lyrics for word-level transcription (daily free limit), refine timing on a waveform timeline, merge or split lines, and export SRT or LRC files. Choose from 12 lyric animations, 10 audio-reactive visualizers, curated themes, 12 commercial-safe fonts and text style controls.\n\nLocal preview, multi-project drafts and full-song MP4 rendering stay in the browser. Free exports are full-song 720p30 MP4 with synced stereo audio and a subtle corner watermark in five formats: 16:9, 9:16, 1:1, 4:5 and 3-8s 9:16 loops, no signup required (desktop Chrome/Edge). Paid upgrades: $12/song for 1080p wat",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "lyric-video",
+    "music-visualizer",
+    "audio-visualizer",
+    "video-maker",
+    "indie-music",
+    "content-creation"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}
