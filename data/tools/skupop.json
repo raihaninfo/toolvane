@@ -1,0 +1,21 @@
+{
+  "name": "SkuPop",
+  "slug": "skupop",
+  "url": "https://skupop.app/",
+  "tagline": "SkuPop turns one product photo or URL into three finished 15-second video ads for TikTok and Meta, with a free editable script.",
+  "description": "SkuPop is an AI video ad generator for online sellers and DTC brands. Add one product photo or product URL, and it writes a free, fully editable script, shows a still for every shot so you can approve, swap or redraw before filming, then renders three finished 15-second video ads for that product. Each ad has its own 4-second hook joined to one shared 8-second body, with captions and AI voiceover, and the closing shot uses your real product photo and price. Every ad exports in 9:16, 4:5, 1:1 and 16:9 as ready-to-upload MP4 files for TikTok and Meta, with captions kept clear of app buttons. Each set includes up to 15 shot stills and two redos. Use SkuPop to test three ad angles for one SKU without a film crew, launch a product from a single photo, or turn a product link into ad creative. Reading the product page, the script, line edits and one playable preview are free with no card; one set costs $9 once, no subscription required.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-video-ad-generator",
+    "ecommerce-video-ads",
+    "url-to-video",
+    "product-video-maker",
+    "tiktok-ads",
+    "dtc-marketing"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
