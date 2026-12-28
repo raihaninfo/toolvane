@@ -1,0 +1,21 @@
+{
+  "name": "Face Dossier Face Shape Detector",
+  "slug": "facedossier-face-shape-detector",
+  "url": "https://facedossier.com/face-shape-detector",
+  "tagline": "Free local face shape detector with outline overlay, six-shape match and haircut picks",
+  "description": "Face Dossier Face Shape Detector is a free, privacy-first browser tool that finds your face shape locally on your device. Drop a JPG, PNG or WebP front photo; the MediaPipe model runs in your browser and your photo and face points are never uploaded. No account is needed and use is unlimited. It compares your proportions with six shapes: oval, round, square, oblong, heart and diamond. See the outline drawn on your photo, three width ratios, closeness bars for every shape, and a between-two-shapes note when the top matches are within 15 points. Pick your face if several are detected. Side views, strong tilt or covered eyes get no score with retake tips. The free result matches four haircuts from a 22-cut library to your shape, hair type and morning routine and gives a barber brief. 81 of 91 repeat measurements kept the same shape. A non-medical styling tool for adults 18+; optional one-time reports cost $4.99 or $12.99.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "face-shape-detector",
+    "haircut-finder",
+    "privacy",
+    "browser-tool",
+    "styling",
+    "free-tool"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
