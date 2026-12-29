@@ -1,0 +1,19 @@
+{
+  "name": "Birthday Countdown Group Card",
+  "slug": "birthday-countdown-group-card",
+  "url": "https://birthdaycountdown.me/group-birthday-card",
+  "tagline": "Collect birthday messages from up to 150 coworkers or friends in one shared card without asking anyone to create an account.",
+  "description": "An organizer shares one link with a distributed team. Each person can sign the card from a phone with a note, sticker or doodle. Signers see a count instead of the messages, which stay sealed until the birthday. The practice card shows both the signer and recipient views without saving a real message.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "group card",
+    "remote teams",
+    "collaboration",
+    "birthday"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
