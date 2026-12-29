@@ -1,0 +1,21 @@
+{
+  "name": "JoinMask",
+  "slug": "joinmask",
+  "url": "https://joinmask.pages.dev/",
+  "tagline": "Mask relational CSV datasets locally without breaking joins or uploading sensitive files.",
+  "description": "JoinMask is a browser-local relational CSV masking tool that preserves confirmed relationships between tables and verifies relational integrity before export. It requires no signup or CSV uploads. Pseudonymization is not guaranteed anonymization.",
+  "category": "Security & Privacy",
+  "pricing": "Open Source",
+  "open_source": true,
+  "repo_url": "https://github.com/Aneeshg-del/joinmask",
+  "tags": [
+    "csv",
+    "data-masking",
+    "privacy",
+    "local-first",
+    "pseudonymization",
+    "relational-data"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}
