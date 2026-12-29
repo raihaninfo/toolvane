@@ -99,16 +99,66 @@ func (t Tool) OutboundRel() string {
 	return "nofollow noopener noreferrer"
 }
 
+func toolDomainKey(t Tool) string {
+	d := strings.ToLower(strings.TrimSpace(t.Domain))
+	if d == "" && strings.TrimSpace(t.URL) != "" {
+		d = strings.ToLower(extractDomain(t.URL))
+	}
+	if d == "" {
+		if t.Slug != "" {
+			return "slug:" + strings.ToLower(t.Slug)
+		}
+		return "name:" + strings.ToLower(t.Name)
+	}
+	return d
+}
+
+// sortToolsByPriority pins at most one Verified tool per domain at the top
+// (preferring Featured, then newest) so a single site cannot dominate the top row,
+// while additional Verified tools from the same domain keep their Verified badge
+// and dofollow link in normal chronological order.
 func sortToolsByPriority(list []Tool) {
+	if len(list) <= 1 {
+		return
+	}
+
 	sort.Slice(list, func(i, j int) bool {
 		if list[i].Verified != list[j].Verified {
 			return list[i].Verified
+		}
+		if list[i].Verified && list[i].Featured != list[j].Featured {
+			return list[i].Featured
 		}
 		if list[i].SubmittedAt != list[j].SubmittedAt {
 			return list[i].SubmittedAt > list[j].SubmittedAt
 		}
 		return strings.ToLower(list[i].Name) < strings.ToLower(list[j].Name)
 	})
+
+	seenDomains := make(map[string]bool)
+	pinned := make([]Tool, 0, len(list))
+	rest := make([]Tool, 0, len(list))
+	for _, t := range list {
+		if t.Verified {
+			dk := toolDomainKey(t)
+			if !seenDomains[dk] {
+				seenDomains[dk] = true
+				pinned = append(pinned, t)
+				continue
+			}
+		}
+		rest = append(rest, t)
+	}
+
+	sort.Slice(rest, func(i, j int) bool {
+		if rest[i].SubmittedAt != rest[j].SubmittedAt {
+			return rest[i].SubmittedAt > rest[j].SubmittedAt
+		}
+		return strings.ToLower(rest[i].Name) < strings.ToLower(rest[j].Name)
+	})
+
+	copy(list, pinned)
+	copy(list[len(pinned):], rest)
 }
 
 // GitHubStat stores cached repository metrics from data/github-stats.json.

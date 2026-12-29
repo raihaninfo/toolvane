@@ -847,15 +847,25 @@ func TestOutboundRelAndVerifiedPriority(t *testing.T) {
 	}
 
 	list := []Tool{
-		{Name: "NewUnverified", SubmittedAt: "2026-12-29", Verified: false},
-		{Name: "OldVerified", SubmittedAt: "2026-11-01", Verified: true},
-		{Name: "AlphaUnverified", SubmittedAt: "2026-12-29", Verified: false},
+		{Name: "NewUnverified", Domain: "fresh.dev", SubmittedAt: "2026-12-29", Verified: false},
+		{Name: "OldVerifiedSameDomain", Domain: "multi.dev", SubmittedAt: "2026-11-01", Verified: true},
+		{Name: "NewVerifiedSameDomain", Domain: "multi.dev", SubmittedAt: "2026-12-20", Verified: true},
+		{Name: "FeaturedVerified", Domain: "featured.dev", SubmittedAt: "2026-11-05", Verified: true, Featured: true},
+		{Name: "AlphaUnverified", Domain: "alpha.dev", SubmittedAt: "2026-12-29", Verified: false},
 	}
 	sortToolsByPriority(list)
-	if list[0].Name != "OldVerified" {
-		t.Errorf("expected verified tool first, got %q", list[0].Name)
+	wantOrder := []string{
+		"FeaturedVerified",
+		"NewVerifiedSameDomain",
+		"AlphaUnverified",
+		"NewUnverified",
+		"OldVerifiedSameDomain",
 	}
-	if list[1].Name != "AlphaUnverified" {
-		t.Errorf("expected AlphaUnverified second, got %q", list[1].Name)
+	for i, want := range wantOrder {
+		if list[i].Name != want {
+			t.Errorf("list[%d].Name = %q, want %q (full order: %v)", i, list[i].Name, want, []string{
+				list[0].Name, list[1].Name, list[2].Name, list[3].Name, list[4].Name,
+			})
+		}
 	}
 }
