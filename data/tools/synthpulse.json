@@ -1,0 +1,18 @@
+{
+  "name": "SynthPulse",
+  "slug": "synthpulse",
+  "url": "https://synthpulseai.com",
+  "tagline": "Create a vocal song from lyrics, then use its audio to plan multiple scenes for a music video.",
+  "description": "A creator can use the same song as the basis for both a vocal take and a sequence of music-video scenes. The starting balance is 100 credits, roughly three songs. Media generation consumes credits.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai",
+    "music",
+    "audio"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
