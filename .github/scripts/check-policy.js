@@ -3,7 +3,12 @@
 
 const fs = require("fs");
 const path = require("path");
-const { checkPolicyCompliance } = require("./issue-to-pr.js");
+const {
+  checkPolicyCompliance,
+  extractNormalizedHost,
+  MAX_TOOLS_PER_HOST,
+  HOST_CAP_EXEMPT,
+} = require("./issue-to-pr.js");
 
 const toolsDir = path.join("data", "tools");
 const files = fs
@@ -12,6 +17,7 @@ const files = fs
   .sort();
 
 const violations = [];
+const hostMap = new Map();
 for (const file of files) {
   const fullPath = path.join(toolsDir, file);
   const raw = fs.readFileSync(fullPath, "utf8");
@@ -23,6 +29,23 @@ for (const file of files) {
   });
   if (!result.allowed) {
     violations.push({ file: `data/tools/${file}`, name: data.name, reason: result.reason });
+  }
+  const host = extractNormalizedHost(data.url);
+  if (host && !HOST_CAP_EXEMPT.has(host)) {
+    const list = hostMap.get(host) || [];
+    list.push({ file: `data/tools/${file}`, name: data.name });
+    hostMap.set(host, list);
+  }
+}
+
+for (const [host, entries] of hostMap.entries()) {
+  if (entries.length > MAX_TOOLS_PER_HOST) {
+    const names = entries.map((e) => e.file).join(", ");
+    violations.push({
+      file: entries[entries.length - 1].file,
+      name: host,
+      reason: `Host "${host}" exceeds max ${MAX_TOOLS_PER_HOST} listings (${entries.length} found: ${names}).`,
+    });
   }
 }
 

@@ -12,9 +12,12 @@ All submissions are screened automatically and reviewed by maintainers against o
 - **Accurate Metadata:** Honest `pricing` (`Free`, `Freemium`, `Open Source`, `Paid`) and a public `repo_url` whenever `open_source: true`.
 
 ### Not Accepted
+- **Unofficial AI Model / Brand-Name Wrappers:** Closed-source third-party wrapper sites using major AI model or brand names (e.g. Nano Banana / Gemini, Qwen, Wan, VibeVoice, Whisper, SAM 3D, ElevenLabs, Sora, Kling, Midjourney, ChatGPT, Claude) or directory badge-farm templates with fake countdown timers.
+- **Unverified API Reseller Gateways:** Paid gray-market or prepaid third-party AI API resellers (especially on `.xyz` domains) and uncensored-model hosting services.
+- **AI Humanizers, Deepfakes & Abuse:** AI detector bypass / humanizer wrappers, live face-swap/deepfake apps, NSFW/adult sites, piracy/cracks, engagement-buying or sponsored-post marketplaces, and affiliate wrappers.
 - **Consumer Crypto & Web3 Apps:** Cryptocurrency wallets, exchanges, token swap/staking/energy rental platforms, or NFT marketplaces *(exceptions only for open-source developer SDKs/CLIs)*.
-- **YMYL Finance & Gambling:** Loans, mortgages, bridging finance calculators, forex/binary signals, casinos, sports betting, or medical diagnosis apps.
-- **Abuse, Adult & Spam:** NSFW/adult sites, piracy/cracks, engagement-buying or sponsored-post marketplaces, affiliate wrappers, or blog-post anchor links (`/blog/...#...`).
+- **YMYL Finance, Medical & Gambling:** Loans, mortgages, bridging finance calculators, forex/binary signals, casinos, sports betting, clinical calculators, or medical diagnosis apps.
+- **Off-Topic, Throwaway Hosts & Competing Directories:** Astrology/zodiac/horoscope or novelty sites, temporary preview domains (`*.chatgpt.site`), blog-post anchors (`/blog/...#...`), competitor `/alternatives/` landing pages, competing AI tool directories, or more than **3 listings per domain**.
 
 ## Option A: No-Code Submission (GitHub Issue Form)
 

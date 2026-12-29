@@ -31,6 +31,85 @@ const REQUIRED_FORM_HEADINGS = [
   "Tags",
 ];
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const MAX_TOOLS_PER_HOST = 3;
+const HOST_CAP_EXEMPT = new Set(["toolsaid.com", "typing.toolsaid.com"]);
+
+const BLOCKED_HOST_SUFFIXES = [
+  ".chatgpt.site",
+];
+
+// Major AI model and brand trademarks frequently squatted by unofficial third-party wrapper farms.
+// Closed-source submissions matching `re` in name/slug/hostname are rejected unless hosted on an official domain.
+const MODEL_SQUAT_RULES = [
+  {
+    brand: "Google Nano Banana / Gemini",
+    re: /(?:nano[- ]?banana|banana[- ]?pro|\bgemini\b)/i,
+    officialHosts: ["google.com", "deepmind.google", "ai.google.dev", "aistudio.google.com"],
+  },
+  {
+    brand: "Alibaba Qwen / Wan",
+    re: /(?:qwen\d*|happywan|\bwan[- ]?2(?:\.\d)?\b)/i,
+    officialHosts: ["qwen.ai", "qwenlm.github.io", "alibaba.com", "alibabacloud.com", "aliyun.com", "modelscope.cn"],
+  },
+  {
+    brand: "Microsoft VibeVoice",
+    re: /\bvibevoice\b/i,
+    officialHosts: ["microsoft.com", "github.com"],
+  },
+  {
+    brand: "OpenAI Whisper / ChatGPT / Sora",
+    re: /(?:\bwhisper(?:[- ]?web)?\b|\bchatgpt\b|\bsora[- ]?\d*\b)/i,
+    officialHosts: ["openai.com", "chatgpt.com", "sora.com"],
+  },
+  {
+    brand: "Meta SAM 3D",
+    re: /\bsam[- ]?3d\b/i,
+    officialHosts: ["meta.com", "ai.meta.com", "facebook.com"],
+  },
+  {
+    brand: "ElevenLabs",
+    re: /(?:eleven[- ]?ai\b|elevenlabs)/i,
+    officialHosts: ["elevenlabs.io"],
+  },
+  {
+    brand: "Fish Audio / FineShare / Speechnotes",
+    re: /(?:\bfish[- ]?voices?\b|\bfine[- ]?voice\b|\bspeech[- ]?notes\b)/i,
+    officialHosts: ["fish.audio", "fineshare.com", "speechnotes.co"],
+  },
+  {
+    brand: "Anthropic Claude / Midjourney / DeepSeek / Kling / Veo / Seedance / Seedream",
+    re: /(?:\bclaude\b|\bmidjourney\b|\bdeepseek\b|\bkling[- ]?ai\b|\bveo[- ]?3\b|\bseedance\b|\bseedream\b)/i,
+    officialHosts: ["anthropic.com", "claude.ai", "midjourney.com", "deepseek.com", "klingai.com", "deepmind.google", "bytedance.com"],
+  },
+];
+
+const DIRECTORY_BADGE_PATTERNS = [
+  "twelve tools",
+  "fazier",
+  "startup fame",
+  "turbo0",
+  "mossai",
+  "toolfame",
+  "deeplaunch",
+  "showmysites",
+  "good ai tools",
+  "findly.tools",
+  "dang.ai",
+  "saasfame",
+  "toolrain",
+  "aidirs",
+  "showmebestai",
+  "justsimple",
+  "similarlabs",
+  "submit ai tools",
+];
+
+const FAKE_URGENCY_PATTERNS = [
+  "29:54",
+  "only 32 spots left",
+  "limited-time sale: get 50% off",
+];
+
 const POLICY_RULES = [
   {
     name: "Consumer crypto wallet, exchange, token, or staking/energy app",
@@ -45,10 +124,68 @@ const POLICY_RULES = [
     re: /\b(bridging\s+finance|payday\s+loan|mortgage\s+broker|property\s+finance|forex\s+signals?|binary\s+options?|credit\s+repair|debt\s+consolidation)\b/i,
   },
   {
+    name: "YMYL medical diagnosis or clinical calculator app",
+    re: /\b(clinical\s+calculators?|medical\s+reference\s+directory|medical\s+diagnosis|symptom\s+checker)\b/i,
+  },
+  {
     name: "NSFW/adult, software piracy/crack, or engagement/sponsored-post marketplace",
     re: /\b(nsfw|porn(?:ography)?|adult\s+content|cracked\s+software|software\s+crack|keygen|pirated\s+software|buy\s+(?:followers|likes|views|sponsored\s+posts)|buying\s+sponsored\s+posts)\b/i,
   },
+  {
+    name: "AI humanizer or AI-detector bypass wrapper",
+    re: /\b(ai\s+humanizer|humanize\s+(?:ai\s+)?text|bypass\s+ai\s+detect(?:or|ion)|undetectable\s+ai)\b/i,
+  },
+  {
+    name: "Live face-swap, deepfake, or uncensored AI model hosting",
+    re: /\b(live\s+face\s*swap|deepfake|uncensored\s+(?:ai\s+)?models?|including\s+uncensored\s+ones)\b/i,
+  },
+  {
+    name: "Astrology, horoscope, zodiac, or off-topic lifestyle/dating novelty site",
+    re: /\b(zodiac\s+sign|horoscope|astrology|moon\s+calendar|dating\s+app\s+for\s+robots|pilates\s+vs\.?\s+yoga)\b/i,
+  },
+  {
+    name: "Competing AI tool directory aggregator",
+    re: /\b(directory\s+of\s+\d+\+?\s+ai\s+tools|ai\s+tools\s+directory|bilingual\s+directory\s+of\s+\d+\+?\s+ai\s+tools)\b/i,
+  },
+  {
+    name: "Third-party prepaid or gray-market AI API reseller gateway",
+    re: /\b(prepaid\s+api\s+gateway|third-party\s+(?:multi-model\s+)?api\s+gateway|ai\s+model\s+prices\s+in\s+cny)\b/i,
+  },
 ];
+
+function extractNormalizedHost(rawUrl) {
+  try {
+    const u = new URL(String(rawUrl || "").trim());
+    return u.hostname.toLowerCase().replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+}
+
+function hostMatchesAny(host, allowedList) {
+  return allowedList.some((allowed) => host === allowed || host.endsWith(`.${allowed}`));
+}
+
+function countExistingToolsForHost(targetHost, excludeSlug = "") {
+  if (!targetHost) return 0;
+  const toolsDir = path.join("data", "tools");
+  if (!fs.existsSync(toolsDir)) return 0;
+  let count = 0;
+  for (const file of fs.readdirSync(toolsDir)) {
+    if (!file.endsWith(".json")) continue;
+    const slug = file.slice(0, -5);
+    if (excludeSlug && slug === excludeSlug) continue;
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(toolsDir, file), "utf8"));
+      if (extractNormalizedHost(data.url) === targetHost) {
+        count++;
+      }
+    } catch {
+      // Ignore malformed files; schema validation catches them separately.
+    }
+  }
+  return count;
+}
 
 function checkPolicyCompliance(parsed) {
   const sections = (parsed && parsed.sections) || {};
@@ -61,6 +198,10 @@ function checkPolicyCompliance(parsed) {
   }
 
   const url = String((parsed && parsed.url) || "").trim();
+  const payload = (parsed && parsed.payload) || {};
+  const isOpenSource = Boolean(payload.open_source);
+  const host = extractNormalizedHost(url);
+
   if (/\/blog\/.*#/i.test(url)) {
     return {
       allowed: false,
@@ -68,11 +209,47 @@ function checkPolicyCompliance(parsed) {
     };
   }
 
+  if (/\/alternatives\/[^/]+/i.test(url)) {
+    return {
+      allowed: false,
+      reason: "Website URL points to a competitor /alternatives/ landing page rather than the product's primary homepage.",
+    };
+  }
+
+  for (const suffix of BLOCKED_HOST_SUFFIXES) {
+    if (host.endsWith(suffix)) {
+      return {
+        allowed: false,
+        reason: `Temporary preview domain (*${suffix}) is not accepted; please host your tool on a dedicated domain or GitHub Pages.`,
+      };
+    }
+  }
+
+  if (!isOpenSource && payload.pricing === "Paid" && host.endsWith(".xyz") && /\bapi\b/i.test(`${parsed && parsed.name} ${payload.slug || ""}`)) {
+    return {
+      allowed: false,
+      reason: "Unverified paid third-party API reseller gateways on .xyz domains are not accepted.",
+    };
+  }
+
+  if (!isOpenSource) {
+    const brandSurface = [parsed && parsed.name, payload.slug, host].filter(Boolean).join(" ");
+    for (const rule of MODEL_SQUAT_RULES) {
+      const m = brandSurface.match(rule.re);
+      if (m && !hostMatchesAny(host, rule.officialHosts)) {
+        return {
+          allowed: false,
+          reason: `Unofficial third-party wrapper using major AI model/brand name (${rule.brand}; matched "${m[0]}").`,
+        };
+      }
+    }
+  }
+
   const haystack = [
     parsed && parsed.name,
-    parsed && parsed.payload && parsed.payload.tagline,
-    parsed && parsed.payload && parsed.payload.description,
-    parsed && parsed.payload && Array.isArray(parsed.payload.tags) ? parsed.payload.tags.join(" ") : "",
+    payload.tagline,
+    payload.description,
+    Array.isArray(payload.tags) ? payload.tags.join(" ") : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -472,6 +649,42 @@ async function checkUrlReachable(targetUrl) {
   return { reachable: false, status: 0, reason: "Unreachable" };
 }
 
+async function checkSiteQuality(targetUrl, payload) {
+  if (payload && payload.open_source) {
+    return { allowed: true, badgeCount: 0, fakeUrgency: false, reason: "" };
+  }
+  try {
+    const res = await fetch(targetUrl, {
+      method: "GET",
+      redirect: "follow",
+      signal: AbortSignal.timeout(10000),
+      headers: {
+        "User-Agent": "Mozilla/5.0 (compatible; ToolVane-Verifier/1.0; +https://vane.toolsaid.com)",
+        Accept: "text/html,application/xhtml+xml,*/*",
+      },
+    });
+    if (!res.ok) {
+      return { allowed: true, badgeCount: 0, fakeUrgency: false, reason: "" };
+    }
+    const html = (await res.text()).slice(0, 250000).toLowerCase();
+    const matchedBadges = DIRECTORY_BADGE_PATTERNS.filter((p) => html.includes(p));
+    const matchedUrgency = FAKE_URGENCY_PATTERNS.filter((p) => html.includes(p));
+    const badgeCount = matchedBadges.length;
+    const fakeUrgency = matchedUrgency.length > 0;
+    if (badgeCount >= 6 || (badgeCount >= 3 && fakeUrgency)) {
+      return {
+        allowed: false,
+        badgeCount,
+        fakeUrgency,
+        reason: `Automated quality screening flagged this site as a promotional directory-farm wrapper (${badgeCount} directory-farm badges${fakeUrgency ? " + countdown urgency banner" : ""}).`,
+      };
+    }
+    return { allowed: true, badgeCount, fakeUrgency, reason: "" };
+  } catch {
+    return { allowed: true, badgeCount: 0, fakeUrgency: false, reason: "" };
+  }
+}
+
 async function checkUserStarred(author) {
   if (!author || author === "unknown" || author.endsWith("[bot]")) return false;
   const target = author.toLowerCase();
@@ -655,6 +868,36 @@ async function processIssue(issue) {
       urlMsg
     );
     return { status: "unreachable-url", issueNum, error: urlMsg };
+  }
+
+  const submittedHost = extractNormalizedHost(url);
+  if (submittedHost && !HOST_CAP_EXEMPT.has(submittedHost)) {
+    const existingForHost = countExistingToolsForHost(submittedHost, slug);
+    if (existingForHost >= MAX_TOOLS_PER_HOST) {
+      const capMsg = `Host "${submittedHost}" already has ${existingForHost} tools listed on ToolVane (limit: ${MAX_TOOLS_PER_HOST} listings per domain).`;
+      console.warn(`Host cap reached on issue #${issueNum}: ${capMsg}`);
+      ensureLabel(OUT_OF_SCOPE_LABEL, "B60205", "Outside ToolVane editorial policy scope");
+      run("gh", ["issue", "edit", String(issueNum), "--add-label", OUT_OF_SCOPE_LABEL]);
+      postComment(
+        issueNum,
+        `Thanks for your submission! To keep ToolVane balanced and diverse, we cap listings at **${MAX_TOOLS_PER_HOST} tools per domain**:\n\n> ${capMsg}`,
+        capMsg
+      );
+      return { status: "failed", issueNum, error: capMsg };
+    }
+  }
+
+  const siteQuality = await checkSiteQuality(url, payload);
+  if (!siteQuality.allowed) {
+    console.warn(`Site quality rejected issue #${issueNum}: ${siteQuality.reason}`);
+    ensureLabel(OUT_OF_SCOPE_LABEL, "B60205", "Outside ToolVane editorial policy scope");
+    run("gh", ["issue", "edit", String(issueNum), "--add-label", OUT_OF_SCOPE_LABEL]);
+    postComment(
+      issueNum,
+      `Thanks for your submission! However, we could not accept this listing under ToolVane's editorial quality guidelines (https://vane.toolsaid.com/terms/):\n\n> ${siteQuality.reason}`,
+      siteQuality.reason
+    );
+    return { status: "failed", issueNum, error: siteQuality.reason };
   }
 
   const branch = `tool/${slug}-issue-${issueNum}`;
@@ -854,6 +1097,11 @@ module.exports = {
   parseIssueBody,
   getMissingFormHeadings,
   checkPolicyCompliance,
+  checkSiteQuality,
+  extractNormalizedHost,
+  countExistingToolsForHost,
+  MAX_TOOLS_PER_HOST,
+  HOST_CAP_EXEMPT,
   containsToolVaneBacklink,
   checkUrlReachable,
   checkUserStarred,

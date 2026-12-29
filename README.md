@@ -83,55 +83,36 @@ Want to list your tool? Use the interactive generator at [vane.toolsaid.com/subm
 
 <!-- TOOLVANE:CATALOG:START -->
 
-**207 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
+**181 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
 
 Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tools](https://vane.toolsaid.com/free/) · [Stacks](https://vane.toolsaid.com/stacks/) · [Alternatives](https://vane.toolsaid.com/alternatives/) · [Compare](https://vane.toolsaid.com/compare/) · [Tags](https://vane.toolsaid.com/tags/) · [Changelog](https://vane.toolsaid.com/changelog/) · [Submit a Tool](https://vane.toolsaid.com/submit/)
 
 _Click any category below to expand its tools._
 
 <details>
-<summary><strong>AI &amp; ML</strong> (40 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
+<summary><strong>AI &amp; ML</strong> (21 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
 
-- **[AI Christmas Photo](https://christmasphoto.net/)** — Make a holiday portrait from separate family photos. (Freemium) · [details](https://vane.toolsaid.com/tool/ai-christmas-photo/)
-- **[AI RAP](https://ai-rap.org/)** — Turn two photos into a short rap duet video. (Paid) · [details](https://vane.toolsaid.com/tool/ai-rap/)
 - **[Aider](https://aider.chat)** — Terminal AI pair programmer that edits local Git repositories and commits clean diffs. (Open Source · ★ 50.6k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/aider/)
-- **[AITools](https://allaitools.app/)** — Editorially reviewed bilingual directory of 107+ AI tools across 18 categories with verified pricing and comparisons. (Free) · [details](https://vane.toolsaid.com/tool/allaitools/)
 - **[AnythingLLM](https://anythingllm.com)** — All-in-one desktop and self-hosted AI workspace for private RAG document chat and agents. (Open Source · ★ 69.8k · MIT) · [details](https://vane.toolsaid.com/tool/anythingllm/)
 - **[ArtiGram](https://artigram.cafeboon.com)** — A place to share the small apps, games and tools you made with AI, try what others made and remix it. (Free) · [details](https://vane.toolsaid.com/tool/artigram/)
 - **[ComfyUI](https://www.comfy.org)** — Powerful node-based workflow engine for local Stable Diffusion, Flux, and video AI models. (Open Source · ★ 154k · GPL-3.0) · [details](https://vane.toolsaid.com/tool/comfyui/)
 - **[Continue](https://www.continue.dev)** — Open-source AI code assistant for VS Code and JetBrains supporting any LLM. (Open Source · ★ 36.8k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/continue/)
 - **[Dify](https://dify.ai)** — Open-source LLM app development platform with visual AI workflows and RAG pipelines. (Freemium · ★ 164k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/dify/)
-- **[Enhance My Photo](https://enhancemyphoto.net/)** — Improve detail and clarity in an existing photo. (Freemium) · [details](https://vane.toolsaid.com/tool/enhance-my-photo/)
-- **[Fine Voice](https://finevoice.org/)** — Browser AI voice studio for natural multilingual TTS, instant voice cloning, speech-to-speech conversion and studio-grade audio cleanup. (Freemium) · [details](https://vane.toolsaid.com/tool/fine-voice/)
-- **[Fish Voice](https://fishvoices.com/)** — Browser AI voice studio for expressive multilingual TTS, prompt-driven voice design and permission-based private cloning. (Freemium) · [details](https://vane.toolsaid.com/tool/fish-voice/)
-- **[HappyWan](https://happywanai.art/)** — Browser AI video studio for cinematic text-to-video, image-to-video and multi-reference clips. (Freemium) · [details](https://vane.toolsaid.com/tool/happywan/)
 - **[Improvado AI Agent](https://improvado.io/products/ai-agent)** — Ask questions about connected marketing data and compare campaign performance. (Paid) · [details](https://vane.toolsaid.com/tool/improvado-ai-agent/)
 - **[Jan](https://jan.ai)** — Open-source ChatGPT alternative that runs 100% offline on your computer. (Open Source · ★ 46.9k) · [details](https://vane.toolsaid.com/tool/jan/)
 - **[Langfuse](https://langfuse.com)** — Open-source LLM engineering platform for prompt versioning, tracing, and evals. (Open Source · ★ 39.2k) · [details](https://vane.toolsaid.com/tool/langfuse/)
-- **[LiveGen](https://livegen.ai/alternatives/delulu)** — Let viewers trigger a live face swap or a costume change in OBS using looks you choose before the stream. (Paid) · [details](https://vane.toolsaid.com/tool/livegen/)
 - **[LM Studio](https://lmstudio.ai)** — Discover, download, and run local LLMs on your desktop with a clean offline GUI. (Free) · [details](https://vane.toolsaid.com/tool/lm-studio/)
-- **[LobbyClip](https://www.lobbyclip.com/)** — Generate AI duo videos from two photos with scene and action presets. (Paid) · [details](https://vane.toolsaid.com/tool/lobbyclip/)
 - **[Marly Studio](https://marly.studio/)** — Find highlights in streams and long videos and export captioned vertical clips (Freemium) · [details](https://vane.toolsaid.com/tool/marly-studio/)
 - **[MartLLM](https://martllm.com/)** — Model marketplace with one OpenAI- and Anthropic-compatible API and a remote MCP server for chat, image, video, music and speech models. (Paid) · [details](https://vane.toolsaid.com/tool/martllm/)
-- **[Modelfy 3D](https://modelfy.art/)** — Turn a photo or text prompt into 3D-printable STL, GLB or OBJ models with clean topology, PBR textures and live 3D previews in your browser (Freemium) · [details](https://vane.toolsaid.com/tool/modelfy-3d/)
-- **[Muart API](https://muart.ai/)** — One API key and remote MCP server for flagship image, video, audio and 3D AI models, with flat pay-as-you-go credits and free starter credits (Freemium) · [details](https://vane.toolsaid.com/tool/muart-api/)
-- **[Ofox AI API](https://ofox.ai/)** — A unified API gateway for developers building applications with AI models. (Paid) · [details](https://vane.toolsaid.com/tool/ofox-ai-api/)
 - **[Ollama](https://ollama.com)** — Run open-weight large language models locally on macOS, Linux, and Windows via CLI. (Open Source · ★ 192k · MIT) · [details](https://vane.toolsaid.com/tool/ollama/)
 - **[Open WebUI](https://openwebui.com)** — Extensible, self-hosted AI chat interface supporting Ollama and OpenAI-compatible APIs. (Open Source · ★ 162k) · [details](https://vane.toolsaid.com/tool/open-webui/)
 - **[PresellKit](https://presellkit.com/)** — AI advertorial & listicle pre-sell page builder for DTC brands: edit on screen, update price globally, export standalone HTML ZIP you own. (Freemium) · [details](https://vane.toolsaid.com/tool/presellkit/)
-- **[Qwen3 TTS](https://qwen3tts.com/)** — Browser AI voice studio for multilingual TTS: 17 expressive voices in 10 languages, text-prompt voice design, instant cloning and 97ms streaming. (Freemium) · [details](https://vane.toolsaid.com/tool/qwen3-tts/)
 - **[ReMynd](https://remyndai.com)** — Local photographic memory for your Mac and AI agents with private on-device capture and MCP support. (Freemium) · [details](https://vane.toolsaid.com/tool/remynd/)
-- **[SAM 3D](https://sam-3d.com/)** — Turn any single photo into a clean, segmented, textured 3D model with pose estimation and GLB, FBX, PLY or OBJ exports for games and AR/VR (Freemium) · [details](https://vane.toolsaid.com/tool/sam-3d/)
-- **[Sidehop](https://sidehop.com/)** — One OpenAI-compatible API for 40+ open models, including uncensored ones, plus GPUs and sandboxes by the second. (Paid) · [details](https://vane.toolsaid.com/tool/sidehop/)
 - **[Sofia](https://www.sofia-post.com/en)** — Draft and schedule social posts from WhatsApp. (Freemium) · [details](https://vane.toolsaid.com/tool/sofia/)
-- **[Speech Notes](https://speechnotes.org/)** — Browser AI speech-to-text for live dictation, audio/video transcription, speaker labels, timestamps and TXT, DOCX, PDF, SRT or VTT exports. (Freemium) · [details](https://vane.toolsaid.com/tool/speech-notes/)
 - **[SpokesX](https://www.spokesx.com)** — AI video creation and marketing workspace with reusable AIGC spokesperson actors, dual creation modes, upfront credit quotes, and pre-publish review. (Paid) · [details](https://vane.toolsaid.com/tool/spokesx/)
 - **[TalkSlice](https://talkslice.com/)** — Browser stream clipper turning long live streams, Twitch VODs and podcasts into captioned vertical shorts while keeping video local. (Freemium) · [details](https://vane.toolsaid.com/tool/talkslice/)
-- **[VibeVoice](https://vibevoice.art/)** — Browser-based multi-speaker AI voice and long-form podcast studio for natural conversational turn-taking, distinct speaker personas and expressive pacing. (Freemium) · [details](https://vane.toolsaid.com/tool/vibevoice/)
 - **[vLLM](https://docs.vllm.ai)** — High-throughput, memory-efficient inference engine for serving open-weight LLMs. (Open Source · ★ 99.8k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/vllm/)
-- **[Vooqi API (伍六七API)](https://vooqi.xyz/)** — Paid multi-model API gateway with an OpenAI-compatible interface. (Paid) · [details](https://vane.toolsaid.com/tool/vooqi-api/)
 - **[Web2MD](https://web2md.org)** — Turn any webpage into clean Markdown for ChatGPT, Claude and Cursor (Freemium) · [details](https://vane.toolsaid.com/tool/web2md/)
-- **[Whisper Web](https://whisperweb.art/)** — Browser-based AI speech-to-text studio turning audio and video in 100+ languages into accurate transcripts and SRT/VTT subtitles. (Freemium) · [details](https://vane.toolsaid.com/tool/whisper-web/)
 
 </details>
 
@@ -156,7 +137,7 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Design</strong> (26 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
+<summary><strong>Design</strong> (25 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
 
 - **[AI Background Remover](https://toolsaid.com/image-background-remover)** — Remove image backgrounds free online with local AI, zero sign-up, and HD transparent PNG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-background-remover/)
 - **[Blender](https://www.blender.org)** — Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. (Open Source · ★ 24.6k) · [details](https://vane.toolsaid.com/tool/blender/)
@@ -178,24 +159,22 @@ _Click any category below to expand its tools._
 - **[Photopea](https://www.photopea.com)** — Free browser-based photo and vector editor supporting PSD, AI, XD, Sketch, and Figma files. (Freemium) · [details](https://vane.toolsaid.com/tool/photopea/)
 - **[Pixels to Inches Converter](https://pixels-to-inches-converter.com/)** — Work out how large an image prints at a given PPI, or how many pixels a print size needs. (Free) · [details](https://vane.toolsaid.com/tool/pixels-to-inches-converter/)
 - **[Squoosh](https://squoosh.app)** — Client-side image compressor comparing WebP, AVIF, MozJPEG, and OxiPNG side by side. (Open Source · ★ 26.4k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/squoosh/)
-- **[Stencil Maker with Bridges](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/)** — Turn text or a picture into a stencil with bridges added, and save it as SVG or DXF, free. (Free) · [details](https://vane.toolsaid.com/tool/stencil-maker-with-bridges/)
+- **[Stencil Maker with Bridges](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/)** — Turn text or a picture into a stencil with bridges added, and save it as SVG or DXF, free. (Free · Verified) · [details](https://vane.toolsaid.com/tool/stencil-maker-with-bridges/)
 - **[SVG to DXF for Silhouette](https://rel8ble.github.io/cutpath/svg-to-dxf-for-silhouette/)** — Convert an SVG cut file to DXF for Silhouette Studio Basic Edition, in your browser, free. (Free · Verified) · [details](https://vane.toolsaid.com/tool/svg-to-dxf-for-silhouette/)
 - **[ThumbSpawn](https://thumbspawn.com/)** — Free Roblox thumbnail maker and local 160px mobile readability inspector (Freemium) · [details](https://vane.toolsaid.com/tool/thumbspawn/)
 - **[tldraw](https://www.tldraw.com)** — Fast, infinite multiplayer whiteboard and embeddable canvas SDK for the web. (Free · ★ 52.0k · OSS) · [details](https://vane.toolsaid.com/tool/tldraw/)
 - **[TrueDraft CAD](https://www.truedraftcad.com)** — Open-source browser 2D/3D architectural floor plan CAD studio with AI sketch tracing and DXF/STL export. (Freemium · ★ 17 · AGPL-3.0) · [details](https://vane.toolsaid.com/tool/truedraft-cad/)
-- **[Xmas Backgrounds](https://xmasbackgrounds.com/)** — Free winter video-call backgrounds and a browser logo editor. (Free) · [details](https://vane.toolsaid.com/tool/xmas-backgrounds/)
 
 </details>
 
 <details>
-<summary><strong>Developer Tools</strong> (55 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
+<summary><strong>Developer Tools</strong> (53 tools) &middot; <a href="https://vane.toolsaid.com/category/developer-tools/">Browse on ToolVane</a></summary>
 
 - **[Agent Parts](https://agentparts.dev/)** — Compare AI development tools by the interfaces they support, from command lines and APIs to MCP servers. (Free) · [details](https://vane.toolsaid.com/tool/agent-parts/)
 - **[Akii SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer)** — Free Claude Code plugin for technical SEO, AI search visibility, structured data and link checks. (Open Source · ★ 88 · MIT) · [details](https://vane.toolsaid.com/tool/akii-seo-ai-search-optimizer/)
 - **[AkiTTY](https://akitty.automatosx.com/)** — Keep local and SSH workspaces running after you close the terminal window on your Mac. (Free · ★ 7 · MIT) · [details](https://vane.toolsaid.com/tool/akitty/)
 - **[Appwrite](https://appwrite.io)** — Open-source backend platform with auth, databases, storage, and serverless functions. (Open Source · ★ 59.6k · BSD-3-Clause) · [details](https://vane.toolsaid.com/tool/appwrite/)
 - **[Astro](https://astro.build)** — Content-focused web framework shipping zero client JavaScript by default with Islands architecture. (Open Source · ★ 65.0k) · [details](https://vane.toolsaid.com/tool/astro/)
-- **[Beiluo API / 北洛API](https://beiluoxi.xyz/)** — Paid third-party API gateway for multiple model families with usage-based billing. (Paid) · [details](https://vane.toolsaid.com/tool/beiluo-api/)
 - **[binorytools JSON Workspace](https://binorytools.com/)** — Format and validate JSON, explore an editable tree, and run JSONPath queries in your browser without signing up. (Free) · [details](https://vane.toolsaid.com/tool/binorytools-json-workspace/)
 - **[Biome](https://biomejs.dev)** — Fast Rust-powered formatter and linter for JavaScript, TypeScript, JSON, and CSS. (Open Source · ★ 26.6k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/biome/)
 - **[Bruno](https://www.usebruno.com)** — Fast, Git-friendly open-source API client storing collections directly on your filesystem. (Open Source · ★ 49.1k · MIT) · [details](https://vane.toolsaid.com/tool/bruno/)
@@ -216,7 +195,6 @@ _Click any category below to expand its tools._
 - **[GSX](https://github.com/meritt/gsx.rs)** — Convert a Markdown-style draft into platform-specific publishing formats and see what changed. (Open Source · ★ 1 · MIT) · [details](https://vane.toolsaid.com/tool/gsx/)
 - **[Hearl](https://hearl.org)** — Track every post about your product from X, Reddit and Hacker News to resolution (Freemium · ★ 1 · MIT) · [details](https://vane.toolsaid.com/tool/hearl/)
 - **[Hoppscotch](https://hoppscotch.io)** — Open-source API development ecosystem for testing REST, GraphQL, WebSocket, and MQTT. (Open Source · ★ 81.2k · MIT) · [details](https://vane.toolsaid.com/tool/hoppscotch/)
-- **[I Code Easy (ICE)](https://icodeeasy.ai/en/)** — Compare AI model prices in CNY and track the cost of each API call. (Paid) · [details](https://vane.toolsaid.com/tool/i-code-easy/)
 - **[JSON Formatter](https://toolsaid.com/json-formatter)** — Beautify, validate, and minify JSON instantly in your browser with 100% client-side privacy. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-json-formatter/)
 - **[JSONPathDesk](https://jsonpathdesk.com/)** — Run a JSONPath expression against a JSON document in your browser and see every match with its path. (Free) · [details](https://vane.toolsaid.com/tool/jsonpathdesk/)
 - **[JWT Decoder](https://toolsaid.com/jwt-decoder)** — Free JWT decoder and debugger to securely inspect token headers and payload claims locally. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-jwt-decoder/)
@@ -270,13 +248,11 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Education</strong> (5 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
+<summary><strong>Education</strong> (3 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
 
 - **[Adun](https://adun.dev/)** — Adun is an AI tutor that checks your reasoning and gives you a new problem to solve on your own. (Paid) · [details](https://vane.toolsaid.com/tool/adun/)
-- **[Health Vietnam](https://healthvietnam.com/en/tools)** — 41 free browser-private clinical calculators, 15-language medical reference directory, 5 Agent Skills, and zero-auth Remote MCP server. (Free · ★ 8 · OSS) · [details](https://vane.toolsaid.com/tool/health-vietnam/)
 - **[Knwdle](https://knwdle.com)** — Free college search and grade, CGPA and attendance calculators for students in India and the US. (Free) · [details](https://vane.toolsaid.com/tool/knwdle/)
 - **[Parle French Sound Chart](https://getparle.app/french-sound-chart/)** — Look up 35 French sounds by spelling or IPA and listen to examples in your browser. (Free) · [details](https://vane.toolsaid.com/tool/parle-french-sound-chart/)
-- **[Pilates vs Yoga](https://pilatesvsyoga.com/)** — Compare Pilates and yoga and choose a first class. (Free) · [details](https://vane.toolsaid.com/tool/pilates-vs-yoga/)
 
 </details>
 
@@ -329,7 +305,7 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Utilities</strong> (16 tools) &middot; <a href="https://vane.toolsaid.com/category/utilities/">Browse on ToolVane</a></summary>
+<summary><strong>Utilities</strong> (14 tools) &middot; <a href="https://vane.toolsaid.com/category/utilities/">Browse on ToolVane</a></summary>
 
 - **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** — Convert up to ten iPhone HEIC or HEIF photos to JPG locally and download them separately or as a ZIP. (Free) · [details](https://vane.toolsaid.com/tool/bunny-cleaner-heic-to-jpg/)
 - **[CyberChef](https://gchq.github.io/CyberChef)** — Browser-based cyber Swiss Army knife for encryption, encoding, compression, and data analysis. (Open Source · ★ 36.9k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/cyberchef/)
@@ -337,8 +313,6 @@ _Click any category below to expand its tools._
 - **[IT-Tools](https://it-tools.tech)** — Collection of 70+ handy browser-based utilities for developers and IT professionals. (Open Source · ★ 41.6k · GPL-3.0) · [details](https://vane.toolsaid.com/tool/it-tools/)
 - **[Klakk](https://tryklakk.com/en/download/)** — Hear mechanical keyboard sounds as you type on a Mac or Windows PC. (Paid) · [details](https://vane.toolsaid.com/tool/klakk/)
 - **[LocalSend](https://localsend.org)** — Free, open-source cross-platform file sharing over local Wi-Fi—no internet required. (Open Source · ★ 107k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/localsend/)
-- **[Mondkalender](https://sternzeichenrechner.de/mondkalender)** — German moon calendar: phase and zodiac sign for today, all dates of the next six weeks, no account. (Free) · [details](https://vane.toolsaid.com/tool/mondkalender/)
-- **[Photo Time Check](https://photo-time-check.reassuringpineapple64.chatgpt.site/)** — Check JPEG capture dates against Google Photos Takeout metadata before moving a photo library. (Free) · [details](https://vane.toolsaid.com/tool/photo-time-check/)
 - **[QR Code Generator](https://toolsaid.com/qr-code-generator)** — Free custom QR code generator with logo support, custom colors, frames, and crisp SVG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-qr-code-generator/)
 - **[Real Estate QR Code Generator](https://realtorsmatch.com/real-estate-qr-code-generator)** — Make a QR code for a listing, an open house or a contact card, and save it as SVG or PNG. (Free) · [details](https://vane.toolsaid.com/tool/real-estate-qr-code-generator/)
 - **[ResizeImage.dev](https://resizeimage.dev/)** — Browser-based image resizer, compressor and converter with no upload and no sign-up. (Free) · [details](https://vane.toolsaid.com/tool/resizeimage-dev/)
