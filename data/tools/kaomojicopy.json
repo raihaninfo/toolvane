@@ -1,0 +1,18 @@
+{
+  "name": "KaomojiCopy",
+  "slug": "kaomojicopy",
+  "url": "https://kaomojicopy.org",
+  "tagline": "Build a Japanese text face or copy one from a categorized library of Unicode characters.",
+  "description": "The maker lets a user change the eyes, mouth and other parts, then paste the resulting face as ordinary text. The text-face library and custom maker are free, ad-free, and require no account.",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "unicode",
+    "emoji",
+    "kaomoji"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
