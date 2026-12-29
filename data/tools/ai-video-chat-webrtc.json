@@ -1,0 +1,20 @@
+{
+  "name": "AI Video Chat",
+  "slug": "ai-video-chat-webrtc",
+  "url": "https://aivideochat.im",
+  "tagline": "Browser-based WebRTC live AI video chat with real-time voice and camera conversation — no login required to try.",
+  "description": "AI Video Chat is a browser-native live AI video conversation web app powered by WebRTC. Users can test real-time face-to-face voice and camera interaction directly in the browser without installing desktop software or creating an account first. Useful for interactive tutoring, language speaking practice, mock interviews, and quick multimodal demos.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-video",
+    "webrtc",
+    "voice-chat",
+    "real-time",
+    "browser-tool"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
