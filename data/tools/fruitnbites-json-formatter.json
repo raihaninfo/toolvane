@@ -1,0 +1,19 @@
+{
+  "name": "FruitNBites JSON Formatter",
+  "slug": "fruitnbites-json-formatter",
+  "url": "https://tools.fruitnbites.com/text-tools/json-formatter/",
+  "tagline": "Free online JSON formatter and validator — format, minify and check JSON in your browser with no sign-up.",
+  "description": "FruitNBites JSON Formatter formats, validates and minifies JSON in the browser, helping developers inspect API responses and config files quickly. It is a hosted free tool with no sign-up and nothing to install. Disclosure: it is not open source, and the site may carry ads in the future.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "json",
+    "formatter",
+    "validator",
+    "developer tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
