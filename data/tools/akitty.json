@@ -1,0 +1,20 @@
+{
+  "name": "AkiTTY",
+  "slug": "akitty",
+  "url": "https://akitty.automatosx.com/",
+  "tagline": "Keep local and SSH workspaces running after you close the terminal window on your Mac.",
+  "description": "AkiTTY is an MIT-licensed terminal for Apple Silicon Macs. A named workspace keeps up to eight panes alive on the Mac or on a Linux host over SSH. Reattach to find the same shells and the same running jobs. Developers can also inspect supported coding-agent requests on the Mac and share selected panes with a phone browser.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": true,
+  "repo_url": "https://github.com/defai-digital/akitty",
+  "tags": [
+    "terminal",
+    "macos",
+    "ssh",
+    "workspaces",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
