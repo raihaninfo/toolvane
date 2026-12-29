@@ -1,0 +1,19 @@
+{
+  "name": "One Tone Off by Zigrove",
+  "slug": "one-tone-off",
+  "url": "https://zigrove.com/learn/one-tone-off.html",
+  "tagline": "Listen to a Mandarin order and pick the picture that matches what you heard.",
+  "description": "Did the hotel guest ask for a cup or a quilt? In Mandarin, bēizi (杯子) and bèizi (被子) differ by one tone. Pick a picture, then tap each picture to hear the two words side by side. One Tone Off gives beginners three pairs to try, with English questions, simplified characters, pinyin and six synthetic Mandarin clips. Finish all three and play again to hear the other word in each pair. The game is free in a browser and needs no account or microphone.",
+  "category": "Education",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "mandarin",
+    "listening",
+    "language-learning",
+    "tones"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
