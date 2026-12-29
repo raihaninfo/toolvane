@@ -1,0 +1,21 @@
+{
+  "name": "ThumbSpawn",
+  "slug": "thumbspawn",
+  "url": "https://thumbspawn.com/",
+  "tagline": "Free Roblox thumbnail maker and local 160px mobile readability inspector",
+  "description": "ThumbSpawn is a free Roblox thumbnail maker and local 160px preview inspector for Roblox developers, indie game creators and gaming artists. Drop any PNG, JPG or WebP thumbnail (up to 10 MB) into the browser with zero signup to check true 160px mobile feed readability, phone shelf clarity, contrast, subject coverage, outer 8% safe zones and small-text legibility; all analysis runs locally and images never leave the device.\n\nRegistered creators (13+) get 3 free watermark-free 1080p starter renders (subject to a daily free cap). Generate three 16:9 compositions or matching 512x512 game icons per run from up to four reference images, with a one-line edit bar and instant handoff back to the mobile preview. Optional non-expiring packs: $5 for 25 renders, $12 for 80 renders. Independent tool, not affiliated with Roblox Corporation; no Roblox URL scraping.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "roblox",
+    "thumbnail-maker",
+    "game-dev",
+    "design-tools",
+    "ai-art",
+    "mobile-preview"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}

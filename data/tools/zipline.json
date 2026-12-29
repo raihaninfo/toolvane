@@ -1,0 +1,14 @@
+{
+  "name": "Zipline",
+  "slug": "zipline",
+  "url": "https://zipline.fast",
+  "tagline": "Hosted Linux runners for GitHub Actions at $0.001 per vCPU-minute, with 12,000 vCPU-minutes free every month.",
+  "description": "Zipline runs the jobs of your GitHub Actions workflows on hosted Linux x86-64 machines from 2 to 64 vCPU. You change the runs-on label of a job, and the steps, actions, secrets and cache stay as they are. Each job gets a new virtual machine with Ubuntu and Docker, deleted when the job ends. Usage is billed by the millisecond. It is for teams that already use GitHub Actions. There are no macOS, Windows, Arm or GPU runners.",
+  "category": "DevOps",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": ["github-actions", "ci-cd", "runners", "linux", "devops"],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "SJTools Markdown to PDF",
+  "slug": "sjtools-markdown-to-pdf",
+  "url": "https://sjtools.pro/tools/markdown-to-pdf",
+  "tagline": "Convert Markdown notes and README files into downloadable A4 PDFs without signing up.",
+  "description": "SJTools Markdown to PDF is a free web converter for technical notes, documentation, and README files. Upload a .md, .markdown, or .txt file and download a PDF. A guest conversion test preserved headings, paragraphs, tables and fenced code text. The service processes uploaded files on its server; use non-sensitive documents. No account is required for the basic conversion.",
+  "category": "Productivity",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "markdown",
+    "pdf",
+    "document-converter",
+    "documentation"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}

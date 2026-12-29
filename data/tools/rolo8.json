@@ -1,0 +1,18 @@
+{
+  "name": "Rolo8",
+  "slug": "rolo8",
+  "url": "https://rolo8.com/",
+  "tagline": "Shake a virtual ball or pick from a list.",
+  "description": "Browser decision toy with classic, yes/no, and custom-list choices. Free without an account. Built by Harry.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "decision-tool",
+    "browser",
+    "free"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

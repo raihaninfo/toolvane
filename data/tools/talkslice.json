@@ -1,0 +1,21 @@
+{
+  "name": "TalkSlice",
+  "slug": "talkslice",
+  "url": "https://talkslice.com/",
+  "tagline": "Browser stream clipper turning long live streams, Twitch VODs and podcasts into captioned vertical shorts while keeping video local.",
+  "description": "TalkSlice is a privacy-first, browser-based stream clipper for creators who want short-form video without editing hours of footage. Work with live streams, Twitch VODs and podcasts up to 8 hours long. The video stays on your computer; only the extracted audio is uploaded for transcription and deleted afterwards, so full recordings never leave your machine. TalkSlice identifies the best moments and clip-worthy callouts, places your facecam cleanly above gameplay in a vertical 9:16 frame, and adds phone-readable captions ready for TikTok, YouTube Shorts and Reels. It is built for streamers, podcasters, gaming creators and social media editors repurposing long recordings into shareable clips. Start with 60 free minutes included, then pay $9 once or choose a $12-$19 monthly plan and cancel anytime.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "stream-clipper",
+    "twitch-to-tiktok",
+    "video-to-shorts",
+    "podcast-clipper",
+    "ai-video-clipping",
+    "creator-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

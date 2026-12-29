@@ -1,0 +1,18 @@
+{
+  "name": "Agent Parts",
+  "slug": "agent-parts",
+  "url": "https://agentparts.dev/",
+  "tagline": "Compare AI development tools by the interfaces they support, from command lines and APIs to MCP servers.",
+  "description": "When a search tool has an API, can your coding agent also use it over MCP? Agent Parts lets you filter for both interfaces, compare authentication requirements and open the provider’s documentation to check the details. Each profile includes dated sources. Developers can query the same catalog through a read-only JSON API or MCP server without an account, or download a CSV to work offline.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "tags": [
+    "developer tools",
+    "mcp",
+    "ai agents",
+    "apis"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

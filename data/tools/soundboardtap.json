@@ -1,0 +1,20 @@
+{
+  "name": "SoundboardTap",
+  "slug": "soundboardtap",
+  "url": "https://soundboardtap.com/meme-soundboard",
+  "tagline": "Free browser soundboard studio with 340 Web Audio synth buttons, custom 12-pad maker, and 16-bit WAV export.",
+  "description": "SoundboardTap is a zero-signup browser soundboard offering 340 clickable sound buttons across 12 themed boards plus a 12-pad Custom Soundboard Maker powered by 376 Web Audio API synthesizer presets. Works with zero external MP3 downloads, supports local 44.1kHz 16-bit WAV export via OfflineAudioContext, and shares custom boards through URL hashes.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "soundboard",
+    "web-audio",
+    "wav-export",
+    "streaming",
+    "audio"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

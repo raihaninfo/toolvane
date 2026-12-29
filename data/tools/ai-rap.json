@@ -1,0 +1,18 @@
+{
+  "name": "AI RAP",
+  "slug": "ai-rap",
+  "url": "https://ai-rap.org/",
+  "tagline": "Turn two photos into a short rap duet video.",
+  "description": "Create a short rap duet video from two portraits. Generation uses paid credits starting at $8.99 for ten. Built by Harry.",
+  "category": "AI & ML",
+  "pricing": "Paid",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "video",
+    "music",
+    "portraits"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

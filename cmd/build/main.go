@@ -39,6 +39,17 @@ var (
 		"Open Source": true,
 		"Paid":        true,
 	}
+	validCategories = map[string]bool{
+		"Developer Tools":    true,
+		"Productivity":       true,
+		"Design":             true,
+		"AI & ML":            true,
+		"Utilities":          true,
+		"DevOps":             true,
+		"Analytics":          true,
+		"Security & Privacy": true,
+		"Education":          true,
+	}
 )
 
 // Tool represents a single tool entry stored in data/tools/<slug>.json
@@ -77,6 +88,27 @@ type Tool struct {
 	PushedAt         string            `json:"-"`
 	Archived         bool              `json:"-"`
 	ActiveRepo       bool              `json:"-"`
+}
+
+// OutboundRel returns "noopener noreferrer" (dofollow) for Verified or Featured tools,
+// and "nofollow noopener noreferrer" for unverified listings.
+func (t Tool) OutboundRel() string {
+	if t.Verified || t.Featured {
+		return "noopener noreferrer"
+	}
+	return "nofollow noopener noreferrer"
+}
+
+func sortToolsByPriority(list []Tool) {
+	sort.Slice(list, func(i, j int) bool {
+		if list[i].Verified != list[j].Verified {
+			return list[i].Verified
+		}
+		if list[i].SubmittedAt != list[j].SubmittedAt {
+			return list[i].SubmittedAt > list[j].SubmittedAt
+		}
+		return strings.ToLower(list[i].Name) < strings.ToLower(list[j].Name)
+	})
 }
 
 // GitHubStat stores cached repository metrics from data/github-stats.json.
@@ -1688,6 +1720,8 @@ func decodeAndValidateToolFile(path, filename, baseURL string) (Tool, []string) 
 	catSlug := slugify(tool.Category)
 	if tool.Category == "" || catSlug == "" {
 		errs = append(errs, "category must be a non-empty string with alphanumeric characters")
+	} else if !validCategories[tool.Category] {
+		errs = append(errs, fmt.Sprintf("category %q must be one of: AI & ML, Analytics, Design, Developer Tools, DevOps, Education, Productivity, Security & Privacy, Utilities", tool.Category))
 	}
 
 	if len(tool.Tags) < 1 || len(tool.Tags) > 6 {
@@ -2270,7 +2304,9 @@ func applyVerifiedBadges(verifiedPath string, tools []Tool, categories []Categor
 				categories[ci].Tools[ti].Verified = true
 			}
 		}
+		sortToolsByPriority(categories[ci].Tools)
 	}
+	sortToolsByPriority(tools)
 	return nil
 }
 

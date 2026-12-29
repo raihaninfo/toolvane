@@ -361,6 +361,7 @@
         "</svg>";
     }
 
+    var outboundRel = entry.verified || entry.featured ? "noopener noreferrer" : "nofollow noopener noreferrer";
     return (
       '<article data-slug="' +
       safeSlug +
@@ -400,7 +401,9 @@
       saveBtnHtml +
       '<a href="' +
       safeUrl +
-      '" target="_blank" rel="noopener noreferrer" aria-label="Visit ' +
+      '" target="_blank" rel="' +
+      outboundRel +
+      '" aria-label="Visit ' +
       safeName +
       '" title="Visit ' +
       safeName +
@@ -2049,7 +2052,9 @@
               escapeHtml(item.domain) +
               '</span></div></div><a href="' +
               escapeHtml(safeHttpUrl(item.url)) +
-              '" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">Visit &nearr;</a></div>' +
+              '" target="_blank" rel="' +
+              (item.verified || item.featured ? "noopener noreferrer" : "nofollow noopener noreferrer") +
+              '" class="shrink-0 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">Visit &nearr;</a></div>' +
               '<p class="mt-2 line-clamp-2 text-xs font-normal text-slate-600 dark:text-slate-300">' +
               escapeHtml(item.tagline) +
               "</p></th>"
@@ -2128,10 +2133,33 @@
     });
   }
 
+  function initProductHuntLaunchBanner() {
+    var banner = document.getElementById("ph-launch-banner");
+    if (!banner) return;
+    var start = Date.parse("2027-01-06T08:01:00Z");
+    var end = Date.parse("2027-01-07T08:01:00Z");
+    var now = Date.now();
+    if (now < start || now >= end) return;
+    try {
+      if (window.localStorage.getItem("toolvane_ph_banner_dismissed") === "1") return;
+    } catch (_) {}
+    banner.classList.remove("hidden");
+    var closeBtn = document.getElementById("ph-launch-banner-close");
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function () {
+        banner.classList.add("hidden");
+        try {
+          window.localStorage.setItem("toolvane_ph_banner_dismissed", "1");
+        } catch (_) {}
+      });
+    }
+  }
+
   var booted = false;
   function boot() {
     if (booted) return;
     booted = true;
+    initProductHuntLaunchBanner();
     initThemeToggle();
     initMobileMenu();
     initCopyButtons();

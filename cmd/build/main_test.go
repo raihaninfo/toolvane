@@ -635,12 +635,11 @@ func TestValidationRejectsInvalidInputs(t *testing.T) {
 			wantError: "tags must contain between 1 and 6 items",
 		},
 		{
-			name: "category slug collision",
+			name: "unsupported category",
 			files: map[string]string{
-				"tool-one.json": validTool("tool-one", "Dev Tools"),
-				"tool-two.json": validTool("tool-two", "Dev-Tools"),
+				"tool-one.json": validTool("tool-one", "Web Utilities"),
 			},
-			wantError: "collides on slug",
+			wantError: "must be one of",
 		},
 		{
 			name: "too many alternatives_to items",
@@ -833,5 +832,30 @@ func TestResolveDefaultLogo(t *testing.T) {
 	}
 	if got := resolveDefaultLogo("https://gitlab.com/inkscape/inkscape", "inkscape.org"); got != "https://www.google.com/s2/favicons?sz=64&domain=inkscape.org" {
 		t.Errorf("non-github repo logo = %q, want domain favicon", got)
+	}
+}
+
+func TestOutboundRelAndVerifiedPriority(t *testing.T) {
+	if got := (Tool{Verified: true}).OutboundRel(); got != "noopener noreferrer" {
+		t.Errorf("verified OutboundRel = %q, want noopener noreferrer", got)
+	}
+	if got := (Tool{Featured: true}).OutboundRel(); got != "noopener noreferrer" {
+		t.Errorf("featured OutboundRel = %q, want noopener noreferrer", got)
+	}
+	if got := (Tool{}).OutboundRel(); got != "nofollow noopener noreferrer" {
+		t.Errorf("unverified OutboundRel = %q, want nofollow noopener noreferrer", got)
+	}
+
+	list := []Tool{
+		{Name: "NewUnverified", SubmittedAt: "2026-12-29", Verified: false},
+		{Name: "OldVerified", SubmittedAt: "2026-11-01", Verified: true},
+		{Name: "AlphaUnverified", SubmittedAt: "2026-12-29", Verified: false},
+	}
+	sortToolsByPriority(list)
+	if list[0].Name != "OldVerified" {
+		t.Errorf("expected verified tool first, got %q", list[0].Name)
+	}
+	if list[1].Name != "AlphaUnverified" {
+		t.Errorf("expected AlphaUnverified second, got %q", list[1].Name)
 	}
 }

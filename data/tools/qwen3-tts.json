@@ -1,0 +1,21 @@
+{
+  "name": "Qwen3 TTS",
+  "slug": "qwen3-tts",
+  "url": "https://qwen3tts.com/",
+  "tagline": "Browser AI voice studio for multilingual TTS: 17 expressive voices in 10 languages, text-prompt voice design, instant cloning and 97ms streaming.",
+  "description": "Qwen3 TTS is a browser-based AI text-to-speech studio powered by Qwen3-TTS that turns scripts into natural, expressive speech without Python, model downloads or a GPU. It offers 17 expressive voices across 10 languages, including Chinese dialect synthesis, optional style instructions and about 97ms first-packet streaming. Custom Voice, Voice Clone and Voice Design share one workspace: render with built-in voices, clone a voice from a short reference sample, or design a bespoke voice from text describing age, timbre, warmth, accent and pacing. Built for creators making multilingual tutorials and shorts, educators creating accessible course audio, indie game developers designing NPC voices, podcasters and developers evaluating Qwen3-TTS. The Free plan costs $0 with 55 credits monthly, standard quality, basic voice selection and up to 120 characters per generation (10 credits each); optional paid plans from $9.90/month add higher limits, commercial use, history, cloning and voice design.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-voice",
+    "text-to-speech",
+    "voice-cloning",
+    "voice-design",
+    "multilingual",
+    "tts"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

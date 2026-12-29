@@ -1,25 +1,14 @@
 {
   "name": "MartLLM",
   "slug": "martllm",
-  "url": "https://martllm.com",
-  "tagline": "One OpenAI-compatible key for hundreds of image, video and chat models, with the live per-unit price on every model page.",
-  "description": "MartLLM puts hundreds of image, video, chat, music and speech models behind a single OpenAI- and Anthropic-compatible endpoint. Each model page publishes the cheapest live seller price per unit before anything runs, and a request can carry a max_cost cap it cannot exceed. Billing is a prepaid balance, failed requests are not billed, and there is no subscription. Keys work with the usual OpenAI SDKs by changing the base URL.",
-  "category": "Developer Tools",
-  "pricing": "Freemium",
+  "url": "https://martllm.com/",
+  "tagline": "Model marketplace with one OpenAI- and Anthropic-compatible API and a remote MCP server for chat, image, video, music and speech models.",
+  "description": "MartLLM is a hosted marketplace where third-party sellers serve chat, image, video, music and speech models through one OpenAI- and Anthropic-compatible API (https://api.martllm.com/v1) and a remote MCP server (https://api.martllm.com/mcp, OAuth sign-in at /mcp/connect). Before a request runs, the read-only quote tool prices it, and an optional max_cost cap limits what one call may spend. Listing models and quoting needs no account; generation is prepaid with a $5 minimum top-up and no free tier, and failed requests are not billed.",
+  "category": "AI & ML",
+  "pricing": "Paid",
   "open_source": false,
   "repo_url": "",
-  "tags": [
-    "api",
-    "image-generation",
-    "video-generation",
-    "ai-models",
-    "pricing"
-  ],
-  "alternatives_to": [
-    "OpenRouter",
-    "Replicate",
-    "fal.ai"
-  ],
+  "tags": ["ai", "api", "mcp", "image-generation", "video-generation"],
   "featured": false,
-  "submitted_at": "2026-12-25"
+  "submitted_at": "2026-12-27"
 }

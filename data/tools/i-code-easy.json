@@ -1,0 +1,20 @@
+{
+  "name": "I Code Easy (ICE)",
+  "slug": "i-code-easy",
+  "url": "https://icodeeasy.ai/en/",
+  "tagline": "Compare AI model prices in CNY and track the cost of each API call.",
+  "description": "I Code Easy (ICE) is a prepaid API gateway for developers who use more than one AI model in an application. A single key provides access to supported text, image, video, audio and 3D models. Developers can compare rates in Chinese yuan before making a request and check usage and cost in the dashboard afterwards. For text requests, the dashboard shows input, output and cache usage. Public documentation describes which request formats each model supports.",
+  "category": "Developer Tools",
+  "pricing": "Paid",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "api",
+    "ai",
+    "developer tools",
+    "model pricing",
+    "usage tracking"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-26"
+}

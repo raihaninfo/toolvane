@@ -1,0 +1,19 @@
+{
+  "name": "Sofia",
+  "slug": "sofia",
+  "url": "https://www.sofia-post.com/en",
+  "tagline": "Draft and schedule social posts from WhatsApp.",
+  "description": "Small businesses send a photo or message to Sofia, review AI-generated captions and schedule the approved posts across connected social networks.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "social media",
+    "marketing",
+    "writing",
+    "scheduling"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}

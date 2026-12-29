@@ -1,0 +1,52 @@
+name: Auto-Merge & Branch Cleanup
+
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "approved = merge all approved PRs; fast-track-verified = merge CI fast-track+verified PRs; triage-open = label & comment Star/Badge/Policy status on all open PRs; cleanup-branches = delete stale tool/* branches"
+        required: true
+        default: approved
+        type: choice
+        options:
+          - approved
+          - fast-track-verified
+          - triage-open
+          - cleanup-branches
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: auto-merge-${{ github.event.pull_request.number || github.event.inputs.mode || 'manual' }}
+  cancel-in-progress: false
+
+jobs:
+  merge-or-cleanup:
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'pull_request' &&
+       github.event.action == 'labeled' &&
+       github.event.label.name == 'approved' &&
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run auto-merge / branch cleanup
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          MERGE_MODE: ${{ github.event.inputs.mode || 'approved' }}
+          EVENT_PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: node .github/scripts/auto-merge.js

@@ -1,0 +1,21 @@
+{
+  "name": "VibeVoice",
+  "slug": "vibevoice",
+  "url": "https://vibevoice.art/",
+  "tagline": "Browser-based multi-speaker AI voice and long-form podcast studio for natural conversational turn-taking, distinct speaker personas and expressive pacing.",
+  "description": "VibeVoice is a browser-based multi-speaker AI voice and long-form podcast generator for creators, educators, and media teams who want natural multi-person conversations instead of robotic single-voice readouts. It renders extended scripts and dialogues with lifelike turn-taking, consistent distinct speaker personas, expressive pacing, and rich conversational cadence. Turn newsletters, articles, scripts, study notes, or fiction into host-and-guest podcasts, educational debates, narrative audiobooks, and explainer dialogues directly in the browser, with no microphone or local GPU required. Built for podcasters, newsletter publishers turning articles into audio shows, e-learning creators, indie storytellers, and media teams producing audio summaries. Pricing: Freemium with a free tier available online to test multi-speaker dialogue and long-form AI voice synthesis. See https://vibevoice.art/ for current limits.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "text-to-speech",
+    "ai-voice",
+    "podcast",
+    "audio",
+    "speech-synthesis",
+    "content-creation"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

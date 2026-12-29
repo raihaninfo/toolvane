@@ -1,0 +1,26 @@
+{
+  "name": "SAM 3D",
+  "slug": "sam-3d",
+  "url": "https://sam-3d.com/",
+  "tagline": "Turn any single photo into a clean, segmented, textured 3D model with pose estimation and GLB, FBX, PLY or OBJ exports for games and AR/VR",
+  "description": "SAM 3D is a browser-based single-image 3D reconstruction workspace that turns one ordinary photo into textured, export-ready 3D objects, people, and scenes in minutes. SAM 3D Objects predicts shape, material, and spatial layout for objects and cluttered scenes and understands multiple objects at once; SAM 3D Body estimates accurate 3D human pose and shape from one image. Zero-shot 3D detection works on real photos with no training. Upload a photo, select what to reconstruct, and get a result in about 2-3 minutes. Export GLB, FBX, PLY, or OBJ for Blender, Unity, Unreal Engine, and WebGL; an HTTP API supports app integration and batch workflows. For game developers, designers, e-commerce, AR/VR, animation, and research. Freemium: Free $0 includes 10 monthly credits plus 5 welcome credits, Standard mode, up to 2 downloads/day, 60K polygons, CC BY 4.0. Review inferred hidden areas, source rights, and licenses. https://sam-3d.com/",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "image-to-3d",
+    "3d-generation",
+    "3d-modeling",
+    "ai-3d",
+    "game-assets",
+    "design"
+  ],
+  "alternatives_to": [
+    "Meshy",
+    "Tripo AI",
+    "Luma Genie"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

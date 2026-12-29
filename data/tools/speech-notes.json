@@ -1,0 +1,26 @@
+{
+  "name": "Speech Notes",
+  "slug": "speech-notes",
+  "url": "https://speechnotes.org/",
+  "tagline": "Browser AI speech-to-text for live dictation, audio/video transcription, speaker labels, timestamps and TXT, DOCX, PDF, SRT or VTT exports.",
+  "description": "Speech Notes is a browser-based AI speech-to-text workspace that turns live voice dictation, uploaded audio or video files, and media links into clean, editable, searchable transcripts. Capture, language controls, transcript editing, search and export stay in one place. Dictate with your microphone for meetings, lectures, interviews and voice memos, or upload MP3, WAV, M4A, OGG, FLAC, WEBM, MP4 or MOV files (typically up to 1 GB or 60 minutes). Recognition covers 100+ languages with a custom vocabulary, speaker labels for roughly 2 to 10 voices, clickable timestamps and synced playback. Export notes as TXT, DOCX, PDF, SRT, VTT or JSON; higher tiers add AI summaries, action items, study notes, translation and Transcript Chat. Built for students, journalists, podcasters, researchers, support teams and creators. Freemium: 5 free trial minutes, then minute packs or yearly Starter, Pro and Max plans. Independent from speechnotes.co.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "speech-to-text",
+    "transcription",
+    "dictation",
+    "voice-notes",
+    "productivity",
+    "audio"
+  ],
+  "alternatives_to": [
+    "Otter.ai",
+    "Rev",
+    "Descript"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

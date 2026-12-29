@@ -1,0 +1,20 @@
+{
+  "name": "Marly Studio",
+  "slug": "marly-studio",
+  "url": "https://marly.studio/",
+  "tagline": "Find highlights in streams and long videos and export captioned vertical clips",
+  "description": "Marly Studio finds highlights in YouTube, Twitch and Kick recordings or uploaded videos. It is for streamers, podcasters and video creators who want Shorts, Reels or TikToks from long recordings. Review the suggested clips and download vertical MP4s with captions.\n\nFree use is 1 hour of source video a week as a guest with no signup, or 3 hours a week signed in. Free exports include a watermark. Paid plans start at $9/month and remove it.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "video-clipping",
+    "youtube-shorts",
+    "twitch",
+    "captions",
+    "content-creation"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Enhance My Photo",
+  "slug": "enhance-my-photo",
+  "url": "https://enhancemyphoto.net/",
+  "tagline": "Improve detail and clarity in an existing photo.",
+  "description": "Use AI to enhance an existing photo, compare changes and download the result. Free daily credits or paid plans. Built by Harry.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "photos",
+    "image-enhancement",
+    "restoration"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

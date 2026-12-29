@@ -1,0 +1,18 @@
+{
+  "name": "AI Christmas Photo",
+  "slug": "ai-christmas-photo",
+  "url": "https://christmasphoto.net/",
+  "tagline": "Make a holiday portrait from separate family photos.",
+  "description": "Create a seasonal photo and printable card from up to five references. Sign in for daily credits or buy extras. Built by Harry.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "photography",
+    "image",
+    "cards"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

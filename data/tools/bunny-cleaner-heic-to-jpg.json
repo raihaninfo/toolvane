@@ -1,0 +1,19 @@
+{
+  "name": "Bunny Cleaner HEIC to JPG",
+  "slug": "bunny-cleaner-heic-to-jpg",
+  "url": "https://bunnycleaner.com/heic-to-jpg/",
+  "tagline": "Convert up to ten iPhone HEIC or HEIF photos to JPG locally and download them separately or as a ZIP.",
+  "description": "When a web form accepts JPG but your photos are in HEIC, select the files in the browser and save the converted copies. You can download a single image or collect a batch in one ZIP. Conversion runs on your device without an account or app installation. Submitted by the maker of Bunny Cleaner.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "heic",
+    "jpg",
+    "image-conversion",
+    "browser"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

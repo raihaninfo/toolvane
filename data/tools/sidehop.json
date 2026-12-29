@@ -1,0 +1,14 @@
+{
+  "name": "Sidehop",
+  "slug": "sidehop",
+  "url": "https://sidehop.com/",
+  "tagline": "One OpenAI-compatible API for 40+ open models, including uncensored ones, plus GPUs and sandboxes by the second.",
+  "description": "Sidehop serves 40+ open models, 16 of them uncensored, through one OpenAI-compatible API (https://api.sidehop.com/v1). You pay per token from prepaid credits. The same account rents GPUs and code sandboxes billed by the second, such as an RTX 4090 at $0.69 an hour and an H100 at $3.49 an hour. It also has a remote MCP server (https://api.sidehop.com/mcp).",
+  "category": "AI & ML",
+  "pricing": "Paid",
+  "open_source": false,
+  "repo_url": "",
+  "tags": ["ai", "api", "llm", "uncensored", "gpu", "sandbox"],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "HeadBop",
+  "slug": "headbop",
+  "url": "https://headbopper.com/",
+  "tagline": "Animate photos into beat-synced vector loops.",
+  "description": "Build a beat-synced vector loop and export to video, GIF or SVG. Local editing is free; cloud AI uses credits. Built by Harry.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "animation",
+    "vector",
+    "video"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

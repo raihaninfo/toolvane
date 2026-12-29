@@ -6,7 +6,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Fill out the fields below to submit a tool to **ToolVane**. Once you submit this issue, GitHub Actions will validate the data and automatically open a Pull Request for review.
+        Fill out the fields below to submit a tool to **ToolVane**. GitHub Actions validates your submission automatically and opens a Pull Request.
+
+        - **Fast-Track (~24h review + `dofollow` backlink + priority ranking):** Star `raihaninfo/toolvane` on GitHub **and** embed the [ToolVane badge](https://vane.toolsaid.com/badges/) on your site or README before submitting.
+        - **Standard Queue (7–14 days, `nofollow` link):** Free with no badge or star required.
+        - **Rate limit:** Up to 2 tool submissions per GitHub user per 7 days.
 
   - type: input
     id: name
@@ -125,7 +129,7 @@ body:
     id: verify_badge
     attributes:
       label: Instant Badge Verification
-      description: Optional — add the ToolVane badge on your website or GitHub README before submitting to verify immediately on launch.
+      description: Optional — star raihaninfo/toolvane and add the ToolVane badge (https://vane.toolsaid.com/badges/) before submitting for Fast-Track review (~24h), Verified checkmark, priority placement, and a dofollow backlink.
       options:
         - "No — verify later"
         - "Yes — I added the ToolVane badge on my website or GitHub README"

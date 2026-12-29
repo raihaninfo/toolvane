@@ -5,9 +5,21 @@ const { spawnSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 
+const REPO_OWNER = "raihaninfo";
+const REPO_NAME = "toolvane";
+const MAX_SUBMISSIONS_PER_WEEK = 2;
+const RATE_LIMIT_WINDOW_DAYS = 7;
+
 const LABEL_NAME = "tool-submission";
 const OUT_OF_SCOPE_LABEL = "out-of-scope";
 const NEEDS_FORMAT_LABEL = "needs-format";
+const FAST_TRACK_LABEL = "fast-track";
+const VERIFIED_LABEL = "verified-badge";
+const STARRED_LABEL = "starred";
+const STANDARD_QUEUE_LABEL = "standard-queue";
+const RATE_LIMITED_LABEL = "rate-limited";
+const DEAD_URL_LABEL = "unreachable-url";
+
 const REQUIRED_FORM_HEADINGS = [
   "Tool Name",
   "Slug",
@@ -350,6 +362,147 @@ function runFormatGuard() {
   postFormatGuide(issueNum, []);
 }
 
+function ensureLabel(name, color, description) {
+  const res = run("gh", [
+    "label",
+    "create",
+    name,
+    "--color",
+    color,
+    "--description",
+    description,
+    "--force",
+  ]);
+  if (res.status !== 0) {
+    console.warn(`Could not ensure label ${name}: ${res.stderr.trim()}`);
+  }
+}
+
+function checkRateLimit(author, currentIssueNum) {
+  if (
+    !author ||
+    author === "unknown" ||
+    author.toLowerCase() === REPO_OWNER.toLowerCase() ||
+    author.endsWith("[bot]") ||
+    (process.env.EVENT_NAME || "") === "workflow_dispatch"
+  ) {
+    return { allowed: true, count: 0 };
+  }
+  const res = run("gh", [
+    "issue",
+    "list",
+    "--author",
+    author,
+    "--state",
+    "all",
+    "--limit",
+    "25",
+    "--json",
+    "number,title,createdAt,labels",
+  ]);
+  if (res.status !== 0) {
+    console.warn(`Rate-limit check skipped for ${author}: ${res.stderr.trim()}`);
+    return { allowed: true, count: 0 };
+  }
+  const cutoff = Date.now() - RATE_LIMIT_WINDOW_DAYS * 24 * 60 * 60 * 1000;
+  let count = 0;
+  try {
+    const items = JSON.parse(res.stdout || "[]");
+    for (const iss of items) {
+      if (!iss || iss.number === currentIssueNum) continue;
+      const created = Date.parse(iss.createdAt || "");
+      if (Number.isNaN(created) || created < cutoff) continue;
+      const hasSubLabel = Array.isArray(iss.labels) && iss.labels.some((l) => l.name === LABEL_NAME);
+      const title = iss.title || "";
+      if (hasSubLabel || title.startsWith("[Tool]:") || /^\[Submission\]/i.test(title)) {
+        count++;
+      }
+    }
+  } catch (err) {
+    console.warn(`Rate-limit parse skipped for ${author}: ${err.message}`);
+    return { allowed: true, count: 0 };
+  }
+  return { allowed: count < MAX_SUBMISSIONS_PER_WEEK, count };
+}
+
+async function checkUrlReachable(targetUrl) {
+  const headers = {
+    "User-Agent": "Mozilla/5.0 (compatible; ToolVane-Verifier/1.0; +https://vane.toolsaid.com)",
+    Accept: "text/html,application/xhtml+xml,*/*",
+  };
+  const isOkStatus = (code) => code < 400 || [401, 403, 405, 429].includes(code);
+  try {
+    const headRes = await fetch(targetUrl, {
+      method: "HEAD",
+      redirect: "follow",
+      signal: AbortSignal.timeout(10000),
+      headers,
+    });
+    if (isOkStatus(headRes.status) && headRes.status !== 403 && headRes.status !== 405) {
+      return { reachable: true, status: headRes.status, reason: "" };
+    }
+    if (headRes.status === 403 || headRes.status === 405 || headRes.status >= 400) {
+      const getRes = await fetch(targetUrl, {
+        method: "GET",
+        redirect: "follow",
+        signal: AbortSignal.timeout(10000),
+        headers,
+      });
+      if (isOkStatus(getRes.status)) {
+        return { reachable: true, status: getRes.status, reason: "" };
+      }
+      return { reachable: false, status: getRes.status, reason: `HTTP ${getRes.status}` };
+    }
+  } catch (headErr) {
+    try {
+      const getRes = await fetch(targetUrl, {
+        method: "GET",
+        redirect: "follow",
+        signal: AbortSignal.timeout(10000),
+        headers,
+      });
+      if (isOkStatus(getRes.status)) {
+        return { reachable: true, status: getRes.status, reason: "" };
+      }
+      return { reachable: false, status: getRes.status, reason: `HTTP ${getRes.status}` };
+    } catch (getErr) {
+      return { reachable: false, status: 0, reason: getErr.message || headErr.message || "Network error" };
+    }
+  }
+  return { reachable: false, status: 0, reason: "Unreachable" };
+}
+
+async function checkUserStarred(author) {
+  if (!author || author === "unknown" || author.endsWith("[bot]")) return false;
+  const target = author.toLowerCase();
+  const headers = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "ToolVane-Verifier/1.0",
+  };
+  if (process.env.GH_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
+  }
+  for (let page = 1; page <= 10; page++) {
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/stargazers?per_page=100&page=${page}`,
+        { signal: AbortSignal.timeout(10000), headers }
+      );
+      if (!res.ok) return false;
+      const users = await res.json();
+      if (!Array.isArray(users) || users.length === 0) return false;
+      if (users.some((u) => u && typeof u.login === "string" && u.login.toLowerCase() === target)) {
+        return true;
+      }
+      if (users.length < 100) return false;
+    } catch (err) {
+      console.warn(`Stargazer check skipped for ${author}: ${err.message}`);
+      return false;
+    }
+  }
+  return false;
+}
+
 function ensureLabelExists() {
   const res = run("gh", [
     "label",
@@ -476,6 +629,34 @@ async function processIssue(issue) {
     return { status: "failed", issueNum, error: errMsg };
   }
 
+  const rateLimit = checkRateLimit(author, issueNum);
+  if (!rateLimit.allowed) {
+    const rlMsg = `Rate limit reached: max ${MAX_SUBMISSIONS_PER_WEEK} tool submissions per ${RATE_LIMIT_WINDOW_DAYS} days per GitHub account (found ${rateLimit.count} recent submissions).`;
+    console.warn(`Rate-limited issue #${issueNum} by @${author}: ${rlMsg}`);
+    ensureLabel(RATE_LIMITED_LABEL, "D93F0B", "Exceeded weekly tool submission limit");
+    run("gh", ["issue", "edit", String(issueNum), "--add-label", RATE_LIMITED_LABEL]);
+    postComment(
+      issueNum,
+      `Thanks for your interest in ToolVane! To keep reviews manageable for a solo maintainer, we limit automated submissions to **${MAX_SUBMISSIONS_PER_WEEK} tools per ${RATE_LIMIT_WINDOW_DAYS} days** per GitHub account.\n\n> ${rlMsg}\n\nPlease try again in a few days!`,
+      "Rate limit reached"
+    );
+    return { status: "rate-limited", issueNum, error: rlMsg };
+  }
+
+  const urlCheck = await checkUrlReachable(url);
+  if (!urlCheck.reachable) {
+    const urlMsg = `Website URL "${url}" could not be reached (${urlCheck.reason}).`;
+    console.warn(`Unreachable URL on issue #${issueNum}: ${urlMsg}`);
+    ensureLabel(DEAD_URL_LABEL, "B60205", "Submitted website URL is unreachable");
+    run("gh", ["issue", "edit", String(issueNum), "--add-label", DEAD_URL_LABEL]);
+    postComment(
+      issueNum,
+      `Submission paused because we could not reach your website URL:\n\n> ${urlMsg}\n\nPlease verify the URL is live over \`https://\` and reopen or resubmit using the form.`,
+      urlMsg
+    );
+    return { status: "unreachable-url", issueNum, error: urlMsg };
+  }
+
   const branch = `tool/${slug}-issue-${issueNum}`;
   const existingRes = run("gh", [
     "pr",
@@ -523,7 +704,11 @@ async function processIssue(issue) {
       return { status: "failed", issueNum, error: errOut };
     }
 
-    const badgeResult = await verifyBadge(slug, url, repoUrl);
+    const [badgeResult, starred] = await Promise.all([
+      verifyBadge(slug, url, repoUrl),
+      checkUserStarred(author),
+    ]);
+    const isFastTrack = badgeResult.verified && starred;
 
     mustRun("git", ["checkout", "-B", branch]);
 
@@ -531,11 +716,15 @@ async function processIssue(issue) {
     mustRun("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
 
     mustRun("git", ["add", targetPath]);
-    let verifyNote = "Pending (embed the ToolVane badge anytime to get verified automatically)";
+    let verifyNote = "⬜ Pending (defaults to `nofollow`; embed the ToolVane badge for `dofollow` + Verified tick)";
     if (badgeResult.verified) {
       mustRun("git", ["add", path.join("data", "verified-badges.json")]);
-      verifyNote = `Verified via ${badgeResult.source} ✓`;
+      verifyNote = `✅ Verified via \`${badgeResult.source}\` (**dofollow** unlocked)`;
     }
+    const starNote = starred ? "✅ Starred" : `⬜ Not starred yet ([Star ${REPO_OWNER}/${REPO_NAME}](https://github.com/${REPO_OWNER}/${REPO_NAME}))`;
+    const queueNote = isFastTrack
+      ? "🚀 **Fast-Track** (~24h priority review + `dofollow`)"
+      : "Standard Queue (7–14 days)";
 
     mustRun("git", ["commit", "-m", `feat(tool): add ${slug} (from #${issueNum})`]);
     mustRun("git", ["push", "origin", `HEAD:refs/heads/${branch}`]);
@@ -547,7 +736,12 @@ async function processIssue(issue) {
       "",
       `- File: \`${repoRelTarget}\``,
       "- Validated with `go run ./cmd/build --validate-only`",
-      `- Instant Verification: ${verifyNote}`,
+      "",
+      "| Check | Status |",
+      "| :--- | :--- |",
+      `| GitHub Star | ${starNote} |`,
+      `| ToolVane Badge (\`dofollow\`) | ${verifyNote} |`,
+      `| Review Queue | ${queueNote} |`,
       "",
       `Closes #${issueNum}`,
     ].join("\n");
@@ -560,24 +754,57 @@ async function processIssue(issue) {
     const prUrl = prRes.stdout.trim();
     console.log(`Created PR for #${issueNum}: ${prUrl}`);
 
-    let statusLine;
+    const labelsToAdd = [];
     if (badgeResult.verified) {
-      statusLine = `✅ **Instant Verification:** Detected your ToolVane badge via \`${badgeResult.source}\` and included the green Verified checkmark in this PR!`;
-    } else if (verifyRequested) {
-      statusLine = [
-        "⏳ **Badge Check:** We didn't detect the badge on your site or README yet. Add this snippet anytime and our verification check will auto-verify your listing:",
+      ensureLabel(VERIFIED_LABEL, "0E8A16", "ToolVane badge verified on website or README (dofollow)");
+      labelsToAdd.push(VERIFIED_LABEL);
+    }
+    if (starred) {
+      ensureLabel(STARRED_LABEL, "FBCA04", "Submitter starred the ToolVane repository");
+      labelsToAdd.push(STARRED_LABEL);
+    }
+    if (isFastTrack) {
+      ensureLabel(FAST_TRACK_LABEL, "5319E7", "Starred + Verified badge — priority 24h review");
+      labelsToAdd.push(FAST_TRACK_LABEL);
+    } else if (!badgeResult.verified && !starred) {
+      ensureLabel(STANDARD_QUEUE_LABEL, "C5DEF5", "Standard review queue (nofollow until badge verified)");
+      labelsToAdd.push(STANDARD_QUEUE_LABEL);
+    }
+    if (labelsToAdd.length > 0) {
+      const labelArg = labelsToAdd.join(",");
+      run("gh", ["pr", "edit", prUrl, "--add-label", labelArg]);
+      run("gh", ["issue", "edit", String(issueNum), "--add-label", labelArg]);
+    }
+
+    const checklistLines = [
+      "| Check | Status |",
+      "| :--- | :--- |",
+      `| GitHub Star | ${starNote} |`,
+      `| ToolVane Badge (\`dofollow\`) | ${verifyNote} |`,
+      `| Review Queue | ${queueNote} |`,
+    ];
+    let upgradeNote = "";
+    if (!isFastTrack) {
+      upgradeNote = [
+        "",
+        "### Want Fast-Track (~24h) + a `dofollow` backlink?",
+        `1. ⭐ Star [${REPO_OWNER}/${REPO_NAME}](https://github.com/${REPO_OWNER}/${REPO_NAME}) on GitHub.`,
+        `2. Embed the [ToolVane badge](https://vane.toolsaid.com/badges/) on your site or README (unverified listings default to \`nofollow\`).`,
         "",
         "```markdown",
         `[![Featured on ToolVane](https://vane.toolsaid.com/static/badge.svg)](https://vane.toolsaid.com/tool/${slug}/)`,
         "```",
-      ].join("\n");
-    } else {
-      statusLine = "💡 Want a green Verified badge? Embed our badge anytime from https://vane.toolsaid.com/badges/.";
+        verifyRequested && !badgeResult.verified
+          ? "\n*(We checked your site/README just now and didn't detect the badge yet — once added, our daily verifier upgrades you automatically!)*"
+          : "",
+      ]
+        .filter((line) => line !== "")
+        .join("\n");
     }
 
     postComment(
       issueNum,
-      `Thanks for your submission! A Pull Request has been created and validated automatically: ${prUrl}\n\n${statusLine}`
+      `Thanks for your submission! A Pull Request has been created and validated automatically: ${prUrl}\n\n${checklistLines.join("\n")}${upgradeNote}`
     );
 
     return { status: "created", issueNum, prUrl };
@@ -623,7 +850,15 @@ async function main() {
   }
 }
 
-module.exports = { parseIssueBody, getMissingFormHeadings, checkPolicyCompliance, containsToolVaneBacklink };
+module.exports = {
+  parseIssueBody,
+  getMissingFormHeadings,
+  checkPolicyCompliance,
+  containsToolVaneBacklink,
+  checkUrlReachable,
+  checkUserStarred,
+  checkRateLimit,
+};
 
 if (require.main === module) {
   main().catch((err) => {

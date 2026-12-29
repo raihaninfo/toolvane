@@ -1,0 +1,20 @@
+{
+  "name": "AITools",
+  "slug": "allaitools",
+  "url": "https://allaitools.app/",
+  "tagline": "Editorially reviewed bilingual directory of 107+ AI tools across 18 categories with verified pricing and comparisons.",
+  "description": "AITools (allaitools.app) is a curated English and Chinese directory of 107+ AI tools, models, and creative apps organized across 18 categories. Every listing includes verified pricing tiers, side-by-side alternatives comparisons, and a local browser AI Stack builder with free maker submissions and no login required to browse.",
+  "category": "AI & ML",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-directory",
+    "ai-tools",
+    "comparisons",
+    "llm",
+    "productivity"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

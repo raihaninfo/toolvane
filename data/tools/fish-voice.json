@@ -1,0 +1,21 @@
+{
+  "name": "Fish Voice",
+  "slug": "fish-voice",
+  "url": "https://fishvoices.com/",
+  "tagline": "Browser AI voice studio for expressive multilingual TTS, prompt-driven voice design and permission-based private cloning.",
+  "description": "Fish Voice is a browser-based AI voice generator and text-to-speech studio for creators, educators, marketers and product teams. Paste a script, audition from 300+ public voice styles across English, Chinese, Japanese, Korean, Spanish and Portuguese, and preview rhythm, emphasis and pronunciation before rendering. The workspace combines multilingual TTS, prompt-driven voice design and permission-based private voice cloning with a consent checkpoint for authorized reference audio. Adjust speed and pauses, revisit earlier takes in history, and download finished audio for narration, YouTube and short-form video, ads, courses, accessibility, product prompts and prototypes. No desktop install is required. Start free with welcome credits and a 120-character test render; optional paid plans raise conversion limits up to 1,000 characters.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-voice-generator",
+    "text-to-speech",
+    "multilingual-tts",
+    "voice-cloning",
+    "voice-design",
+    "audio-export"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

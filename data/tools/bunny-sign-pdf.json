@@ -1,0 +1,19 @@
+{
+  "name": "Bunny Sign PDF",
+  "slug": "bunny-sign-pdf",
+  "url": "https://sign.bunnypdf.com/sign-pdf/",
+  "tagline": "Draw a signature and place it on a PDF without uploading the document.",
+  "description": "Open a PDF in your browser, draw a handwritten signature and position it on the page. Download the signed copy to return a form by email. This adds a visible mark rather than a certificate-based digital signature. No account or app install is required. Submitted by the maker of Bunny Sign.",
+  "category": "Productivity",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "pdf",
+    "signature",
+    "forms",
+    "browser"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}

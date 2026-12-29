@@ -1,0 +1,21 @@
+{
+  "name": "Fine Voice",
+  "slug": "fine-voice",
+  "url": "https://finevoice.org/",
+  "tagline": "Browser AI voice studio for natural multilingual TTS, instant voice cloning, speech-to-speech conversion and studio-grade audio cleanup.",
+  "description": "Fine Voice is a browser-based AI voice studio for creators who need natural voiceovers and cleaner audio without booking studio time. It combines lifelike multilingual text-to-speech across diverse accents and speaking styles with instant voice cloning from short audio samples, expressive speech-to-speech conversion, and studio-grade AI cleanup that removes background noise and sharpens vocal clarity. Fine-tune pacing, tone and delivery online, then export clean audio for YouTube and TikTok narration, multilingual product explainers and course localization, podcasts, audiobooks, e-learning and social reels. It is built for YouTubers, podcasters, educators, game developers and marketing teams, and also covers character voices for indie games and animations. Fine Voice runs entirely in the browser with no install or GPU required. A free tier is available to test text-to-speech and voice tools first, with optional paid plans. Official site: https://finevoice.org/",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-voice-generator",
+    "text-to-speech",
+    "voice-cloning",
+    "speech-to-speech",
+    "audio-cleanup",
+    "voiceover"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
