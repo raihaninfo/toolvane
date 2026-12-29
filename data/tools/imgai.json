@@ -1,0 +1,19 @@
+{
+  "name": "ImgAI",
+  "slug": "imgai",
+  "url": "https://imgai.ai/",
+  "tagline": "Create a product image from a reference photo, then use it as the starting frame for a short video.",
+  "description": "ImgAI is a browser workspace for editing photos and creating video. A seller can upload a product shot, describe a new setting and reuse a generated still for a clip. On supported models a second image guides the ending. Generation requires sign-in and uses credits. Users can earn credits at daily check-in or buy more.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "image-editing",
+    "product-photography",
+    "image-to-video",
+    "text-to-video"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
