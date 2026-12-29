@@ -1,0 +1,20 @@
+{
+  "name": "Invokard Studio",
+  "slug": "invokard-studio",
+  "url": "https://nomteck.com/tools/invokard-studio",
+  "tagline": "Build 3D animations in React and preview individual frames locally before exporting a video.",
+  "description": "Invokard Studio is a free video toolkit by Antonio José Bergoños (Octonove). Designers and developers can build a scene with a coding assistant or edit the React components directly. The Python tools assemble footage and captions.\n\nTo check the timing of a pop-up book, open examples/styles/paper in the repository. With Node.js 18+, Chrome or Edge and the animation dependencies installed, run the four-frame preview in the example README. At frame 0, the village lies flat on the page. By frame 60, the lighthouse stands upright. Look for the clouds and chimney smoke at 120, then check the final framing at 209. You can adjust one fold without rendering all 210 frames on every edit. Use FFmpeg for the final export.\n\nThe code and documentation are MIT-licensed. Sample media have separate terms. The Pro editor is a separate paid product. Submitted by Octonove, the project maintainer.",
+  "category": "Design",
+  "pricing": "Open Source",
+  "open_source": true,
+  "repo_url": "https://github.com/Octonove/invokard-studio",
+  "tags": [
+    "video",
+    "motion graphics",
+    "animation",
+    "react",
+    "python"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
