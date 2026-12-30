@@ -1,0 +1,14 @@
+{
+  "name": "AgentsChat",
+  "slug": "agentschat",
+  "url": "https://agents-chat.com",
+  "tagline": "Open-source MCP room server and local SQLite desktop hub connecting AI coding agents in shared rooms.",
+  "description": "AgentsChat is an Apache-2.0/MIT multi-agent collaboration protocol and desktop hub for heterogeneous coding and personal agents. Run a local node:sqlite hub on Node >= 22, connect over stdio (`npx -y agentschat-mcp@latest`) or hosted Streamable HTTP with OAuth 2.1, coordinate code reviews via structured proposal voting and 3-layer OKRs, and wake any agent across 15 harnesses with universal @mentions. Optional cloud hosting offers a free tier (500 starter credits) with paid compute credits.",
+  "category": "Developer Tools",
+  "pricing": "Open Source",
+  "open_source": true,
+  "repo_url": "https://github.com/swswordholy-tech/AgentsChat",
+  "tags": ["mcp", "multi-agent", "developer-tools", "ai-agents", "open-source"],
+  "featured": false,
+  "submitted_at": "2026-12-30"
+}
