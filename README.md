@@ -83,14 +83,14 @@ Want to list your tool? Use the interactive generator at [vane.toolsaid.com/subm
 
 <!-- TOOLVANE:CATALOG:START -->
 
-**181 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
+**188 curated tools** across **9 categories** and **7 curated stacks** — explore interactively at [vane.toolsaid.com](https://vane.toolsaid.com).
 
 Quick links: [Open Source](https://vane.toolsaid.com/open-source/) · [Free Tools](https://vane.toolsaid.com/free/) · [Stacks](https://vane.toolsaid.com/stacks/) · [Alternatives](https://vane.toolsaid.com/alternatives/) · [Compare](https://vane.toolsaid.com/compare/) · [Tags](https://vane.toolsaid.com/tags/) · [Changelog](https://vane.toolsaid.com/changelog/) · [Submit a Tool](https://vane.toolsaid.com/submit/)
 
 _Click any category below to expand its tools._
 
 <details>
-<summary><strong>AI &amp; ML</strong> (21 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
+<summary><strong>AI &amp; ML</strong> (22 tools) &middot; <a href="https://vane.toolsaid.com/category/ai-ml/">Browse on ToolVane</a></summary>
 
 - **[Aider](https://aider.chat)** — Terminal AI pair programmer that edits local Git repositories and commits clean diffs. (Open Source · ★ 50.6k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/aider/)
 - **[AnythingLLM](https://anythingllm.com)** — All-in-one desktop and self-hosted AI workspace for private RAG document chat and agents. (Open Source · ★ 69.8k · MIT) · [details](https://vane.toolsaid.com/tool/anythingllm/)
@@ -111,16 +111,18 @@ _Click any category below to expand its tools._
 - **[Sofia](https://www.sofia-post.com/en)** — Draft and schedule social posts from WhatsApp. (Freemium) · [details](https://vane.toolsaid.com/tool/sofia/)
 - **[SpokesX](https://www.spokesx.com)** — AI video creation and marketing workspace with reusable AIGC spokesperson actors, dual creation modes, upfront credit quotes, and pre-publish review. (Paid) · [details](https://vane.toolsaid.com/tool/spokesx/)
 - **[TalkSlice](https://talkslice.com/)** — Browser stream clipper turning long live streams, Twitch VODs and podcasts into captioned vertical shorts while keeping video local. (Freemium) · [details](https://vane.toolsaid.com/tool/talkslice/)
+- **[Twitch Clip Maker by TalkSlice](https://talkslice.com/twitch-clip-maker)** — Clipped from full Twitch recordings up to 8 hours in your browser: captioned vertical shorts with camera on top, while your video stays local. (Freemium) · [details](https://vane.toolsaid.com/tool/talkslice-twitch-clip-maker/)
 - **[vLLM](https://docs.vllm.ai)** — High-throughput, memory-efficient inference engine for serving open-weight LLMs. (Open Source · ★ 99.8k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/vllm/)
 - **[Web2MD](https://web2md.org)** — Turn any webpage into clean Markdown for ChatGPT, Claude and Cursor (Freemium) · [details](https://vane.toolsaid.com/tool/web2md/)
 
 </details>
 
 <details>
-<summary><strong>Analytics</strong> (14 tools) &middot; <a href="https://vane.toolsaid.com/category/analytics/">Browse on ToolVane</a></summary>
+<summary><strong>Analytics</strong> (15 tools) &middot; <a href="https://vane.toolsaid.com/category/analytics/">Browse on ToolVane</a></summary>
 
 - **[Apache Superset](https://superset.apache.org)** — Modern enterprise-ready open-source data exploration and BI visualization platform. (Open Source · ★ 76.2k · Apache-2.0) · [details](https://vane.toolsaid.com/tool/apache-superset/)
 - **[B2B Influencers](https://b2binfluencer.marketing/)** — Research B2B creators, newsletters and podcasts by topic and compare published sponsorship rates. (Freemium) · [details](https://vane.toolsaid.com/tool/b2b-influencers/)
+- **[CiteRepair](https://citerepair.com/)** — Free AI search visibility checker & GEO citation gap tool for SaaS teams using ChatGPT, Gemini and Google AI Overviews. (Freemium) · [details](https://vane.toolsaid.com/tool/citerepair/)
 - **[GlitchTip](https://glitchtip.com)** — Lightweight open-source error tracking and uptime platform compatible with Sentry SDKs. (Open Source) · [details](https://vane.toolsaid.com/tool/glitchtip/)
 - **[Instaseer](https://www.instaseer.com/)** — Compare public Instagram accounts using dated reports and links to the original posts. (Freemium) · [details](https://vane.toolsaid.com/tool/instaseer/)
 - **[Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/)** — Search LinkedIn and Meta ads by brand, keyword or screenshot and see the landing pages behind them. (Free) · [details](https://vane.toolsaid.com/tool/maestro-b2b-ad-library/)
@@ -137,15 +139,17 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Design</strong> (25 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
+<summary><strong>Design</strong> (27 tools) &middot; <a href="https://vane.toolsaid.com/category/design/">Browse on ToolVane</a></summary>
 
 - **[AI Background Remover](https://toolsaid.com/image-background-remover)** — Remove image backgrounds free online with local AI, zero sign-up, and HD transparent PNG export. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-background-remover/)
+- **[Audio Visualizer Online](https://audiovisualizeronline.com/)** — Free 100% browser-local 3D & WebCodecs audio visualizer — 32 styles, 1080p MP4, Alpha MOV & Cricut SVG with zero uploads or watermarks. (Free) · [details](https://vane.toolsaid.com/tool/audio-visualizer-online/)
 - **[Blender](https://www.blender.org)** — Full open-source 3D creation suite for modeling, Cycles rendering, animation, and VFX. (Open Source · ★ 24.6k) · [details](https://vane.toolsaid.com/tool/blender/)
 - **[CadToPage DXF and DWG to PDF](https://cadtopage.com/)** — Open a 2D DXF or DWG drawing in your browser and export it as a fitted A4 PDF. (Free) · [details](https://vane.toolsaid.com/tool/cadtopage/)
 - **[CutPath](https://rel8ble.github.io/cutpath/)** — Turn a PNG or JPG into layered SVG or DXF cut files for Cricut and Silhouette, in your browser. (Freemium · Verified) · [details](https://vane.toolsaid.com/tool/cutpath/)
 - **[Digital Scholar Facebook Ad Mockup Generator](https://digitalscholar.in/fb-ads-mockup/1/mockup-generator/index.html)** — Preview Facebook ad copy, images and calls to action in desktop and mobile layouts before sharing a creative draft. (Free) · [details](https://vane.toolsaid.com/tool/digital-scholar-facebook-ad-mockup-generator/)
 - **[Excalidraw](https://excalidraw.com)** — Virtual collaborative whiteboard for sketching hand-drawn-like diagrams and wireframes. (Open Source · ★ 138k · MIT) · [details](https://vane.toolsaid.com/tool/excalidraw/)
 - **[Flexbox Playground](https://toolsaid.com/flexbox-playground)** — Interactive visual CSS Flexbox builder to test alignments and generate cross-browser CSS. (Free) · [details](https://vane.toolsaid.com/tool/toolsaid-flexbox-playground/)
+- **[Fontsona](https://fontsona.ai)** — Gives Claude, ChatGPT and Codex the fonts you chose, as CSS, before they write a page. (Freemium) · [details](https://vane.toolsaid.com/tool/fontsona/)
 - **[GIMP](https://www.gimp.org)** — Free and open-source raster image editor for photo retouching, layers, and artwork. (Open Source) · [details](https://vane.toolsaid.com/tool/gimp/)
 - **[HeadBop](https://headbopper.com/)** — Animate photos into beat-synced vector loops. (Freemium) · [details](https://vane.toolsaid.com/tool/headbop/)
 - **[Heroicons](https://heroicons.com)** — Hand-crafted MIT-licensed outline and solid SVG icons by the makers of Tailwind CSS. (Open Source · ★ 24.0k · MIT) · [details](https://vane.toolsaid.com/tool/heroicons/)
@@ -248,21 +252,23 @@ _Click any category below to expand its tools._
 </details>
 
 <details>
-<summary><strong>Education</strong> (3 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
+<summary><strong>Education</strong> (4 tools) &middot; <a href="https://vane.toolsaid.com/category/education/">Browse on ToolVane</a></summary>
 
 - **[Adun](https://adun.dev/)** — Adun is an AI tutor that checks your reasoning and gives you a new problem to solve on your own. (Paid) · [details](https://vane.toolsaid.com/tool/adun/)
+- **[GradeCalculator.top](https://gradecalculator.top/final-grade-calculator)** — 26 free client-side grade, final exam, EZ grader, curve, and university GPA calculators with no sign-up. (Free) · [details](https://vane.toolsaid.com/tool/gradecalculator-top/)
 - **[Knwdle](https://knwdle.com)** — Free college search and grade, CGPA and attendance calculators for students in India and the US. (Free) · [details](https://vane.toolsaid.com/tool/knwdle/)
 - **[Parle French Sound Chart](https://getparle.app/french-sound-chart/)** — Look up 35 French sounds by spelling or IPA and listen to examples in your browser. (Free) · [details](https://vane.toolsaid.com/tool/parle-french-sound-chart/)
 
 </details>
 
 <details>
-<summary><strong>Productivity</strong> (27 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
+<summary><strong>Productivity</strong> (29 tools) &middot; <a href="https://vane.toolsaid.com/category/productivity/">Browse on ToolVane</a></summary>
 
 - **[AFFiNE](https://affine.pro)** — Open-source workspace combining docs, whiteboards, and databases in a local-first app. (Freemium · ★ 83.4k · OSS) · [details](https://vane.toolsaid.com/tool/affine/)
 - **[Anytype](https://anytype.io)** — Encrypted, peer-to-peer local-first workspace for notes, objects, and personal wikis. (Free · ★ 9.2k · OSS) · [details](https://vane.toolsaid.com/tool/anytype/)
 - **[AppFlowy](https://appflowy.io)** — Open-source, local-first Notion alternative built with Rust and Flutter. (Open Source · ★ 81.1k · AGPL-3.0) · [details](https://vane.toolsaid.com/tool/appflowy/)
 - **[Baserow](https://baserow.io)** — Open-source no-code database and application builder you can self-host via Docker. (Open Source · ★ 6.6k) · [details](https://vane.toolsaid.com/tool/baserow/)
+- **[Bloqzen](https://bloqzen.toolsaid.com/)** — Free visual 24-hour time blocker, habit tracker, and Pomodoro focus timer — offline PWA with zero signup. (Free) · [details](https://vane.toolsaid.com/tool/bloqzen/)
 - **[BulkPublish](https://www.bulkpublish.com)** — Schedule and publish posts to 15 social networks from one place. (Freemium) · [details](https://vane.toolsaid.com/tool/bulkpublish/)
 - **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** — Draw a signature and place it on a PDF without uploading the document. (Free) · [details](https://vane.toolsaid.com/tool/bunny-sign-pdf/)
 - **[Cal.com](https://cal.com)** — Open-source scheduling infrastructure for individuals, teams, and developer platforms. (Freemium · ★ 51.2k · MIT) · [details](https://vane.toolsaid.com/tool/cal-com/)
@@ -285,6 +291,7 @@ _Click any category below to expand its tools._
 - **[Sign PDF](https://toolsaid.com/sign-pdf)** — Sign PDF documents free in your browser—draw, type, or upload signatures with zero watermarks or uploads. (Free) · [details](https://vane.toolsaid.com/tool/sign-pdf/)
 - **[SJTools Markdown to PDF](https://sjtools.pro/tools/markdown-to-pdf)** — Convert Markdown notes and README files into downloadable A4 PDFs without signing up. (Free) · [details](https://vane.toolsaid.com/tool/sjtools-markdown-to-pdf/)
 - **[Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/)** — 38 free pricing, profit and tax calculators for US service businesses. (Free) · [details](https://vane.toolsaid.com/tool/small-biz-pricing-tools/)
+- **[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names)** — Free 3D random wheel spinner powered by Web Crypto CSPRNG with shareable links and OBS overlay mode. (Free) · [details](https://vane.toolsaid.com/tool/spinwheelsocial/)
 - **[ToolsAid Typing](https://typing.toolsaid.com)** — Free, zero-signup typing tutor with Bangla, Bijoy & Hindi support. (Free · Verified) · [details](https://vane.toolsaid.com/tool/toolsaid-typing/)
 
 </details>
