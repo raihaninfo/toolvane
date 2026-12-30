@@ -1,0 +1,29 @@
+{
+  "name": "Bloqzen",
+  "slug": "bloqzen",
+  "url": "https://bloqzen.toolsaid.com/",
+  "tagline": "Free visual 24-hour time blocker, habit tracker, and Pomodoro focus timer — offline PWA with zero signup.",
+  "description": "Bloqzen is a calm, privacy-first visual day planner and habit tracker that runs 100% locally in your browser with no account required. Drag and resize time blocks on a 24-hour timeline with automatic overlap splitting, link recurring daily or weekday habits with streak heatmaps, run a built-in Pomodoro focus timer, and export portable JSON backups or 1080x1080 PNG daily flow score cards. Installable as an offline PWA on desktop, Android, and iPhone.",
+  "category": "Productivity",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "logo": "https://vane.toolsaid.com/static/logos/bloqzen.svg",
+  "tags": [
+    "time-blocking",
+    "habit-tracker",
+    "pomodoro",
+    "daily-planner",
+    "local-first",
+    "pwa"
+  ],
+  "alternatives_to": [
+    "Sunsama",
+    "Akiflow",
+    "Structured",
+    "TickTick",
+    "Todoist"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-30"
+}
