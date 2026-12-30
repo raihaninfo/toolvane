@@ -1,0 +1,14 @@
+{
+  "name": "Folia for Mac",
+  "slug": "folia-for-mac",
+  "url": "https://www.foliapad.com/",
+  "tagline": "Edit Markdown in place and preview saved files in Finder with Quick Look.",
+  "description": "Folia opens a folder of notes or an existing Obsidian vault without importing the files. You can edit Markdown as it renders, switch to source, or keep a note above another app. Writing works offline without an account. Editing requires a one-time purchase after a three-day trial. Requires macOS 14 or later on Apple silicon.",
+  "category": "Productivity",
+  "pricing": "Paid",
+  "open_source": false,
+  "repo_url": "",
+  "tags": ["markdown", "notes", "macos", "quick-look"],
+  "featured": false,
+  "submitted_at": "2026-12-30"
+}
