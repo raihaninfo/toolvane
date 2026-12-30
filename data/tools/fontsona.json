@@ -1,0 +1,21 @@
+{
+  "name": "Fontsona",
+  "slug": "fontsona",
+  "url": "https://fontsona.ai",
+  "tagline": "Gives Claude, ChatGPT and Codex the fonts you chose, as CSS, before they write a page.",
+  "description": "Left alone, AI assistants often fall back on the same few fonts. In Fontsona you save your own choice once, as a preset of fonts, sizes and line heights, and the assistant asks for it over MCP before it writes a page or a deck. It gets CSS back, with a font matched to each script on the page: nine scripts, Chinese, Japanese and Arabic among them.\n\n123 ready-made presets with open-source fonts can be browsed and copied without an account. Seven font tools come with it; one reads which fonts a public web page uses, another finds the closest open-source font to the one you have.\n\nThe free plan holds 3 font families of your own and 3 presets. Requests from an assistant cost nothing, and three of the tools use credits. Paid plans are announced but not open yet. The server is hosted and its code isn't public; the command line tool is MIT. Submitted by its maintainer.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "fonts",
+    "typography",
+    "mcp",
+    "ai-agents",
+    "css",
+    "multilingual"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-30"
+}
