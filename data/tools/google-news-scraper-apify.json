@@ -1,0 +1,21 @@
+{
+  "name": "Google News Scraper (Apify)",
+  "slug": "google-news-scraper-apify",
+  "url": "https://apify.com/johnvc/googlenewsapi",
+  "tagline": "Search Google News by keyword, location and language, and get the articles as JSON over an API or MCP.",
+  "description": "Runs a Google News search and returns each article's title, link, source, snippet and date as JSON. You can filter by location, language and time range, call it from code, or give it to an AI agent as a hosted MCP tool. Useful for brand monitoring, market research and news alerts.\n\nIt is an unofficial scraper that runs on Apify, so you need an Apify account. A run costs $0.002 plus $0.008 per results page on the free plan. That plan includes $5 of usage a month with no card, or about 500 one-page searches. The code is not public. Submitted by its publisher.",
+  "category": "Developer Tools",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "news",
+    "api",
+    "mcp",
+    "ai-agents",
+    "monitoring",
+    "web-scraping"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-30"
+}
