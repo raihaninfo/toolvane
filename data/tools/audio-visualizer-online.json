@@ -1,0 +1,27 @@
+{
+  "name": "Audio Visualizer Online",
+  "slug": "audio-visualizer-online",
+  "url": "https://audiovisualizeronline.com/",
+  "tagline": "Free 100% browser-local 3D & WebCodecs audio visualizer — 32 styles, 1080p MP4, Alpha MOV & Cricut SVG with zero uploads or watermarks.",
+  "description": "Audio Visualizer Online is a free, 100% client-side browser studio powered by Web Audio API, WebGL2 shaders, Canvas 2D, and WebCodecs (zero uploads, zero signup, zero watermarks, zero ads). Musicians, podcasters, and video editors can drop MP3, WAV, FLAC, or M4A tracks to render 32 audio-reactive styles—including Ferrofluid 3D, Crystal Vinyl, Aurora WAVE, Retro Cassette, and Liquid Glass—into 1080p 60fps MP4 videos, 608x1080 Spotify Canvas loops, multi-speaker SRT podcast audiograms, synchronized lyric videos, lossless 32-bit RGBA PNG-in-MOV transparent overlays for Premiere/DaVinci/CapCut, and flat-fill Cricut soundwave SVGs. Also includes local voice pitch/range analyzers, an audio latency test, and a local Whisper audio transcriber. (Disclosure: I am the creator, rockyyang.)",
+  "category": "Design",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "audio-visualizer",
+    "music-visualizer",
+    "webcodecs",
+    "podcast-audiogram",
+    "browser-tool",
+    "no-signup"
+  ],
+  "alternatives_to": [
+    "Specterr",
+    "Headliner",
+    "Vizzy",
+    "Renderforest"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-27"
+}
