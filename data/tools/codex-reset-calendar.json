@@ -1,0 +1,20 @@
+{
+  "name": "Codex Reset by Antigravity Reset",
+  "slug": "codex-reset-calendar",
+  "url": "https://antigravityreset.org/codex-reset",
+  "tagline": "Follow public Codex usage resets with a calendar, source posts, and a Pacific time converter.",
+  "description": "Developers can check whether a reset was publicly announced before troubleshooting an individual usage limit. The calendar links to the original posts and shows announcement times in the local time zone. Planned resets appear separately while confirmation is pending. The time converter handles Pacific daylight saving changes and UTC. This free, independent web tool works without a Codex login or an API key.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "codex",
+    "usage limits",
+    "developer tools",
+    "time zones",
+    "calendar"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-31"
+}
