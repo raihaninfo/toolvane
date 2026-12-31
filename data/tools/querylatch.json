@@ -1,0 +1,21 @@
+{
+  "name": "QueryLatch",
+  "slug": "querylatch",
+  "url": "https://not1103.github.io/querylatch/?src=directory&t=partner",
+  "tagline": "Check which historical Google Ads searches a negative keyword list would block before making campaign changes.",
+  "description": "QueryLatch helps search marketers review proposed exclusions against a search terms report. Start with the built-in example or paste a table with search terms and conversions. Compare broad, phrase and exact negatives, turn a rule off and check which rows would change. For example, the word jobs can affect a search for a plumber for small jobs. This free GitHub Pages edition reads CSV and TSV files in the browser without a Google Ads connection. It does not edit campaigns or estimate future revenue. Paid offline editions are available separately.",
+  "category": "Analytics",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "google-ads",
+    "paid-search",
+    "ppc",
+    "negative-keywords",
+    "csv",
+    "analytics"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-31"
+}
