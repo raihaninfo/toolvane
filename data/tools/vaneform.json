@@ -1,0 +1,19 @@
+{
+  "name": "Vaneform",
+  "slug": "vaneform",
+  "url": "https://vaneform.com/",
+  "tagline": "Compare estimated monthly visits, traffic sources and top countries for public websites.",
+  "description": "Vaneform helps founders and analysts compare traffic across a shortlist of domains. Enter a domain to see available monthly visit estimates, referral channels and top countries. For competitor research, compare the same month across sites and leave domains without estimates out of the comparison. The website offers free lookups. Higher usage limits and API access are available through credit plans.",
+  "category": "Analytics",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "website traffic",
+    "competitor research",
+    "analytics",
+    "seo"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-31"
+}
