@@ -137,9 +137,9 @@
       <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Maintainer&rsquo;s picks</span>
     </div>
 
-    <div class="grid gap-4 sm:gap-5 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2">
       {{range .FeaturedTools}}
-      <article class="group relative flex flex-col justify-between rounded-2xl border border-indigo-200/80 bg-gradient-to-br from-white via-white to-indigo-50/50 p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md sm:p-6 dark:border-indigo-500/30 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/25 dark:hover:border-indigo-400/50">
+      <article class="min-w-0 group relative flex flex-col justify-between rounded-2xl border border-indigo-200/80 bg-gradient-to-br from-white via-white to-indigo-50/50 p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md sm:p-6 dark:border-indigo-500/30 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/25 dark:hover:border-indigo-400/50">
         <div>
           <div class="flex items-start justify-between gap-3">
             <div class="flex min-w-0 items-center gap-3.5">
@@ -154,7 +154,7 @@
               </div>
               {{end}}
               <div class="min-w-0">
-                <h3 class="flex items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">
+                <h3 class="flex min-w-0 items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">
                   <a href="{{.Path}}" class="min-w-0 truncate after:absolute after:inset-0 focus:outline-none">
                     {{.Name}}
                   </a>
@@ -267,7 +267,7 @@
       data-per-page="{{.Pagination.PerPage}}"
       data-current-page="{{.Pagination.CurrentPage}}"
       data-total-tools="{{.TotalCount}}"
-      class="mt-5 grid gap-4 sm:mt-6 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
+      class="mt-5 grid grid-cols-1 gap-4 sm:mt-6 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
     >
       {{range .Tools}}
       <article
@@ -281,11 +281,11 @@
         data-stars="{{.Stars}}"
         data-submitted="{{.SubmittedAt}}"
         data-search="{{.SearchText}}"
-        class="group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/50"
+        class="min-w-0 group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-4 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md sm:p-5 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/50"
       >
-        <div>
-          <div class="flex items-start justify-between gap-3">
-            <div class="flex min-w-0 items-center gap-3">
+        <div class="min-w-0">
+          <div class="flex items-start justify-between gap-2.5 sm:gap-3">
+            <div class="flex min-w-0 items-center gap-2.5 sm:gap-3">
               {{if .Logo}}
               <img src="{{.Logo}}" alt="{{.Name}} logo" width="40" height="40" class="h-10 w-10 shrink-0 rounded-xl border border-slate-200 bg-white object-contain p-1 dark:border-slate-700 dark:bg-slate-800" loading="lazy" referrerpolicy="no-referrer" decoding="async" onerror="this.classList.add('hidden');if(this.nextElementSibling)this.nextElementSibling.classList.remove('hidden')">
               <div class="hidden flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br {{.AvatarGradient}} text-xs font-extrabold text-white shadow-sm">
@@ -297,7 +297,7 @@
               </div>
               {{end}}
               <div class="min-w-0">
-                <h3 class="flex items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">
+                <h3 class="flex min-w-0 items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">
                   <a href="{{.Path}}" class="min-w-0 truncate after:absolute after:inset-0 focus:outline-none">
                     {{.Name}}
                   </a>
@@ -438,7 +438,7 @@
       </div>
       <a href="/stacks/" class="shrink-0 whitespace-nowrap text-xs font-bold text-indigo-600 hover:underline dark:text-indigo-400">View all {{.TotalStacks}} stacks &rarr;</a>
     </div>
-    <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {{range .Stacks}}
       <a href="{{.Path}}" class="group flex flex-col justify-between rounded-xl border border-slate-200/80 bg-slate-50/70 p-4 transition hover:border-indigo-300 hover:bg-white dark:border-slate-800 dark:bg-slate-950/50 dark:hover:border-indigo-500/50">
         <div>

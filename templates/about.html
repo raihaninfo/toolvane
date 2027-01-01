@@ -41,22 +41,22 @@
     </div>
   </header>
 
-  <section class="mt-8 grid gap-5 sm:grid-cols-3" aria-label="How ToolVane works">
-    <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+  <section class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-3" aria-label="How ToolVane works">
+    <article class="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
       <h2 class="text-base font-extrabold text-slate-900 dark:text-white">1. Pure Git Storage</h2>
       <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
         Every tool lives as a human-readable JSON file inside <code class="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs dark:bg-slate-800">data/tools/</code>. Anyone can inspect, update, or submit listings through transparent GitHub Pull Requests or our <a href="/submit/" class="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">interactive builder</a>.
       </p>
     </article>
 
-    <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <article class="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
       <h2 class="text-base font-extrabold text-slate-900 dark:text-white">2. Zero-Dependency Go SSG</h2>
       <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
         Compiled into static HTML, JSON APIs, <code class="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs dark:bg-slate-800">llms.txt</code>, and RSS using standard-library Go and edge-cached globally on Cloudflare with sub-second page loads.
       </p>
     </article>
 
-    <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <article class="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
       <h2 class="text-base font-extrabold text-slate-900 dark:text-white">3. Automated Health &amp; Verification</h2>
       <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
         Scheduled GitHub Actions sync live repository stars, licenses, recent commit activity, broken links, and <a href="/badges/" class="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">Verified Badge</a> backlinks automatically.
@@ -66,7 +66,7 @@
 
   <section class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
     <h2 class="text-xl font-extrabold text-slate-900 dark:text-white">Editorial Philosophy</h2>
-    <div class="mt-4 grid gap-4 sm:grid-cols-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+    <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
       <div>
         <h3 class="font-bold text-slate-900 dark:text-white">Always Free to Submit</h3>
         <p class="mt-1">We never charge listing fees or sell placement spots. Every tool goes through the same schema checks and URL deduplication.</p>
