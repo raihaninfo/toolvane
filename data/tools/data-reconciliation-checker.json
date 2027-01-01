@@ -1,0 +1,20 @@
+{
+  "name": "Data Reconciliation Checker",
+  "slug": "data-reconciliation-checker",
+  "url": "https://metricoak.com/tools/data-reconciliation-checker",
+  "tagline": "Compare two exports of the same table in your browser and see missing rows and changed values.",
+  "description": "Load the same table exported from two systems, as CSV or JSON up to 100 MB each. The checker lists missing rows and changed values, and separates real changes from formatting differences such as 10.50 and 10.5, TRUE and t, or an empty value and NULL. It is built for data engineers and analysts checking a database or warehouse migration. The comparison runs in your browser: files are not uploaded and no account is needed. Submitted by the maker, Metric Oak.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "csv",
+    "json",
+    "data-quality",
+    "data-migration",
+    "compare"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
