@@ -2,26 +2,31 @@
   "cutpath": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-29"
+    "checked_at": "2027-01-01"
+  },
+  "joinmask": {
+    "verified": true,
+    "source": "github-readme",
+    "checked_at": "2027-01-01"
   },
   "seotyde": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-29"
+    "checked_at": "2027-01-01"
   },
   "stencil-maker-with-bridges": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-29"
+    "checked_at": "2027-01-01"
   },
   "svg-to-dxf-for-silhouette": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-29"
+    "checked_at": "2027-01-01"
   },
   "toolsaid-typing": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-29"
+    "checked_at": "2027-01-01"
   }
 }
