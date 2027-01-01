@@ -1,0 +1,19 @@
+{
+  "name": "BestJSON",
+  "slug": "bestjson",
+  "url": "https://bestjson.com/",
+  "tagline": "Format and validate JSON locally in your browser without signup.",
+  "description": "BestJSON provides browser-based JSON formatting, validation, repair previews, structural comparison and conversion tools for developers, QA engineers and analysts. Tool input is processed locally without upload. The tools are free without an account. BestJSON is hosted and closed source; the website uses analytics.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "json",
+    "formatter",
+    "validator",
+    "developer-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2027-01-01"
+}
