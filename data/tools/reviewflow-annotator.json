@@ -1,0 +1,20 @@
+{
+  "name": "ReviewFlow Annotator",
+  "slug": "reviewflow-annotator",
+  "url": "https://app.frogse.com/annotate-screenshot",
+  "tagline": "Mark up a screenshot with boxes, arrows and labels, then copy it into a design review without uploading the image.",
+  "description": "A browser editor for designers and developers who need to show exactly which part of a webpage needs work. Try outlining the button in the built-in sample and adding a short note. Copy the result to a chat or download a PNG at the original dimensions. The standalone MIT app also supports single-frame screen capture on compatible browsers and can be served as static files. Editing requires no account or cloud workspace.",
+  "category": "Design",
+  "pricing": "Open Source",
+  "open_source": true,
+  "repo_url": "https://github.com/benweb3/reviewflow-annotator",
+  "tags": [
+    "screenshot",
+    "annotation",
+    "design review",
+    "browser",
+    "local-first"
+  ],
+  "featured": false,
+  "submitted_at": "2027-01-01"
+}
