@@ -377,13 +377,13 @@
       (entry.featured ? "1" : "0") +
       '" data-submitted="' +
       safeSubmitted +
-      '" class="group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/50">' +
-      "<div>" +
-      '<div class="flex items-start justify-between gap-3">' +
-      '<div class="flex min-w-0 items-center gap-3">' +
+      '" class="min-w-0 group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-4 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md sm:p-5 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/50">' +
+      '<div class="min-w-0">' +
+      '<div class="flex items-start justify-between gap-2.5 sm:gap-3">' +
+      '<div class="flex min-w-0 items-center gap-2.5 sm:gap-3">' +
       avatarHtml +
       '<div class="min-w-0">' +
-      '<h3 class="flex items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">' +
+      '<h3 class="flex min-w-0 items-center gap-1 text-base font-bold text-slate-900 transition-colors group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">' +
       '<a href="' +
       safePath +
       '" class="min-w-0 truncate after:absolute after:inset-0 focus:outline-none">' +
