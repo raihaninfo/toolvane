@@ -1,0 +1,18 @@
+{
+  "name": "HAR File Viewer",
+  "slug": "har-file-viewer",
+  "url": "https://harfileviewer.com/",
+  "tagline": "Inspect and redact HAR files locally in your browser.",
+  "description": "Open a HAR archive, inspect requests and timing, and export a separate redacted copy entirely in your browser. Built by Harry.",
+  "category": "Developer Tools",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "debugging",
+    "har",
+    "local-first"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
