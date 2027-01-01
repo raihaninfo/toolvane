@@ -1,0 +1,19 @@
+{
+  "name": "PassApprove",
+  "slug": "passapprove",
+  "url": "https://passapprove.com/",
+  "tagline": "On-device passport photo framing checks and print-sheet layout.",
+  "description": "Checks passport portrait framing locally in the browser. Checks and preview are free, with a one-time fee for clean exports.",
+  "category": "Utilities",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "photo",
+    "passport",
+    "canvas",
+    "privacy"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-29"
+}
