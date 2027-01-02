@@ -1,548 +1,562 @@
 {
   "affine": {
-    "stars": 83446,
+    "stars": 83540,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
+    "archived": false
+  },
+  "agentschat": {
+    "stars": 5,
+    "license": "Apache-2.0",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "aider": {
-    "stars": 50648,
+    "stars": 50678,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-05-22",
     "archived": false
   },
   "akii-seo-ai-search-optimizer": {
     "stars": 88,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-03",
     "archived": false
   },
   "akitty": {
-    "stars": 7,
+    "stars": 8,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "anythingllm": {
-    "stars": 69766,
+    "stars": 69900,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-24",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "anytype": {
-    "stars": 9246,
+    "stars": 9256,
     "license": "",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-17",
     "archived": false
   },
   "apache-superset": {
-    "stars": 76169,
+    "stars": 76164,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "appflowy": {
-    "stars": 81060,
+    "stars": 81174,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-23",
     "archived": false
   },
   "appwrite": {
-    "stars": 59557,
+    "stars": 59666,
     "license": "BSD-3-Clause",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "astro": {
-    "stars": 64996,
+    "stars": 65172,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "authentik": {
-    "stars": 26825,
+    "stars": 26875,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "baserow": {
-    "stars": 6624,
+    "stars": 6639,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "biome": {
-    "stars": 26607,
+    "stars": 26655,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "bitwarden": {
-    "stars": 14566,
+    "stars": 14599,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "blender": {
-    "stars": 24572,
+    "stars": 24840,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "bruno": {
-    "stars": 49073,
+    "stars": 49146,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "buidl-now": {
     "stars": 1,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-23",
     "archived": false
   },
   "bun": {
-    "stars": 97646,
+    "stars": 97778,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "byheart": {
     "stars": 0,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-27",
     "archived": false
   },
   "caddy": {
-    "stars": 80599,
+    "stars": 80702,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "cal-com": {
-    "stars": 51180,
+    "stars": 51228,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-25",
     "archived": false
   },
   "comfyui": {
-    "stars": 153743,
+    "stars": 154370,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "continue": {
-    "stars": 36753,
+    "stars": 36768,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "coolify": {
-    "stars": 68823,
+    "stars": 68920,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "cryptomator": {
-    "stars": 16796,
+    "stars": 16815,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-23",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "cyberchef": {
-    "stars": 36910,
+    "stars": 36951,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-25",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "dbeaver": {
-    "stars": 52839,
+    "stars": 52871,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "deno": {
-    "stars": 109142,
+    "stars": 109171,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-30",
     "archived": false
   },
   "devtoys": {
-    "stars": 32447,
+    "stars": 32454,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-09-29",
     "archived": false
   },
   "dify": {
-    "stars": 163936,
+    "stars": 164114,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "docker": {
-    "stars": 72551,
+    "stars": 72588,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-28",
     "archived": false
   },
   "dokploy": {
-    "stars": 39278,
+    "stars": 39376,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "excalidraw": {
-    "stars": 138296,
+    "stars": 138462,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "f-ck-data-brokers": {
-    "stars": 14210,
+    "stars": 15078,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "ghostty": {
-    "stars": 65550,
+    "stars": 65658,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "gitea": {
-    "stars": 59910,
+    "stars": 59989,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "grafana": {
-    "stars": 78639,
+    "stars": 78726,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "gsx": {
     "stars": 1,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-25",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "headscale": {
-    "stars": 47515,
+    "stars": 47648,
     "license": "BSD-3-Clause",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "hearl": {
     "stars": 1,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-10",
     "archived": false
   },
   "heroicons": {
-    "stars": 23983,
+    "stars": 23995,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-05-12",
     "archived": false
   },
   "hoppscotch": {
-    "stars": 81250,
+    "stars": 81302,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-30",
     "archived": false
   },
   "inplain": {
     "stars": 1,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-17",
     "archived": false
   },
   "invokard-studio": {
     "stars": 10,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "it-tools": {
-    "stars": 41625,
+    "stars": 41660,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "jan": {
-    "stars": 46942,
+    "stars": 47027,
     "license": "",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-28",
     "archived": false
   },
   "joinmask": {
     "stars": 0,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-26",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "joplin": {
-    "stars": 57876,
+    "stars": 57919,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "keepassxc": {
-    "stars": 30938,
+    "stars": 31075,
     "license": "",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-27",
     "archived": false
   },
   "krita": {
-    "stars": 11093,
+    "stars": 11141,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "langfuse": {
-    "stars": 39181,
+    "stars": 39296,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "laravel-go": {
-    "stars": 2674,
+    "stars": 2740,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-27",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-30",
     "archived": false
   },
   "localsend": {
-    "stars": 107136,
+    "stars": 107949,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-25",
     "archived": false
   },
   "logseq": {
-    "stars": 46115,
+    "stars": 46126,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "lucide": {
-    "stars": 26842,
+    "stars": 26955,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "matomo": {
-    "stars": 22139,
+    "stars": 22146,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "mattermost": {
-    "stars": 39988,
+    "stars": 40002,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "maxgrowth-ai-crawler-checker": {
     "stars": 0,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-16",
     "archived": false
   },
   "meilisearch": {
-    "stars": 60365,
+    "stars": 60402,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "metabase": {
-    "stars": 51183,
+    "stars": 51214,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "n8n": {
-    "stars": 215937,
+    "stars": 216277,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "neovim": {
-    "stars": 104644,
+    "stars": 104757,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "nginx-proxy-manager": {
-    "stars": 35129,
+    "stars": 35152,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "nocodb": {
-    "stars": 65865,
+    "stars": 65887,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "ollama": {
-    "stars": 191821,
+    "stars": 192202,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "open-webui": {
-    "stars": 162427,
+    "stars": 162726,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "orbi": {
-    "stars": 276,
+    "stars": 295,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-28",
     "archived": false
   },
   "orkas": {
-    "stars": 5527,
+    "stars": 5609,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "outline": {
-    "stars": 41728,
+    "stars": 41745,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "penpot": {
-    "stars": 63906,
+    "stars": 64057,
     "license": "MPL-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "plane": {
-    "stars": 64801,
+    "stars": 64931,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "plausible": {
-    "stars": 30263,
+    "stars": 30295,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "playwright": {
-    "stars": 103805,
+    "stars": 104188,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "pocketbase": {
-    "stars": 61648,
+    "stars": 61694,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-10-26",
     "archived": true
   },
   "podman": {
-    "stars": 33643,
+    "stars": 33656,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-26",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "portainer": {
-    "stars": 39089,
+    "stars": 39094,
     "license": "Zlib",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-23",
     "archived": false
   },
   "posthog": {
-    "stars": 41827,
+    "stars": 41883,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-22",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "prometheus": {
-    "stars": 68523,
+    "stars": 68637,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
+    "archived": false
+  },
+  "reviewflow-annotator": {
+    "stars": 0,
+    "license": "MIT",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-30",
     "archived": false
   },
   "soloknuckle": {
@@ -553,122 +567,122 @@
     "archived": false
   },
   "squoosh": {
-    "stars": 26350,
+    "stars": 26353,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-15",
     "archived": false
   },
   "stirling-pdf": {
-    "stars": 100198,
+    "stars": 100517,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "supabase": {
-    "stars": 116593,
+    "stars": 116785,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "syncthing": {
-    "stars": 92306,
+    "stars": 92447,
     "license": "MPL-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "tailscale": {
-    "stars": 41975,
+    "stars": 42272,
     "license": "BSD-3-Clause",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "tauri": {
-    "stars": 114353,
+    "stars": 114477,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "tldraw": {
-    "stars": 51988,
+    "stars": 52021,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-23",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "traefik": {
-    "stars": 66243,
+    "stars": 66320,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-24",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "trodden": {
     "stars": 0,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-27",
     "archived": false
   },
   "truedraft-cad": {
-    "stars": 17,
+    "stars": 22,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "umami": {
-    "stars": 41124,
+    "stars": 41197,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-24",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-01",
     "archived": false
   },
   "unsaid": {
-    "stars": 0,
+    "stars": 1,
     "license": "MIT",
-    "updated_at": "2026-12-29",
+    "updated_at": "2027-01-02",
     "pushed_at": "2026-12-27",
     "archived": false
   },
   "uptime-kuma": {
-    "stars": 96065,
+    "stars": 96197,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "vite": {
-    "stars": 85126,
+    "stars": 85232,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-28",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "vllm": {
-    "stars": 99824,
+    "stars": 100065,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   },
   "vscodium": {
-    "stars": 34646,
+    "stars": 34670,
     "license": "MIT",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-17",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2026-12-31",
     "archived": false
   },
   "zed": {
-    "stars": 97816,
+    "stars": 98035,
     "license": "",
-    "updated_at": "2026-12-29",
-    "pushed_at": "2026-12-29",
+    "updated_at": "2027-01-02",
+    "pushed_at": "2027-01-02",
     "archived": false
   }
 }
