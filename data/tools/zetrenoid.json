@@ -1,0 +1,20 @@
+{
+  "name": "Zetrenoid",
+  "slug": "zetrenoid",
+  "url": "https://zetrenoid.com/",
+  "tagline": "Free browser tools for cleaning, converting and viewing CSV, Excel, JSONL, Parquet and SQLite files.",
+  "description": "Zetrenoid is a set of free browser tools for data files. It cleans and validates CSV, removes duplicate rows in Excel workbooks, splits and merges CSV files, converts Excel to SQL and Parquet to CSV, converts JSONL to CSV, and opens CSV, Parquet and SQLite files for viewing. There is no signup, and most tools run in the browser; a few are labelled on the site as secure server processing.",
+  "category": "Utilities",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "csv",
+    "excel",
+    "parquet",
+    "sqlite",
+    "data-tools"
+  ],
+  "featured": false,
+  "submitted_at": "2027-01-02"
+}
